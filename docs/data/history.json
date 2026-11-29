@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T11:23:51.980Z",
+  "updatedAt": "2026-11-29T07:50:55.097Z",
   "ipos": {
     "1810": {
       "name": "Foodlink F&B Holdings",
@@ -60,6 +60,11 @@
           "t": "2026-11-28T11:23:51.980Z",
           "gmp": 3,
           "gmpPercent": 1.83
+        },
+        {
+          "t": "2026-11-29T07:50:55.097Z",
+          "gmp": 3,
+          "gmpPercent": 1.83
         }
       ],
       "alertedAbove": false,
@@ -69,7 +74,7 @@
     "2029": {
       "name": "Integris Medtech",
       "category": "Mainboard",
-      "close": "",
+      "close": "2026-12-08",
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
@@ -109,10 +114,15 @@
           "t": "2026-11-28T08:17:43.132Z",
           "gmp": 20,
           "gmpPercent": 30.77
+        },
+        {
+          "t": "2026-11-29T07:50:55.097Z",
+          "gmp": 18,
+          "gmpPercent": 27.69
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 30.77,
+      "lastGmpPercent": 27.69,
       "status": "Upcoming"
     },
     "2247": {
@@ -152,6 +162,11 @@
         },
         {
           "t": "2026-11-28T08:17:43.132Z",
+          "gmp": 24,
+          "gmpPercent": 13.33
+        },
+        {
+          "t": "2026-11-29T07:50:55.097Z",
           "gmp": 24,
           "gmpPercent": 13.33
         }
@@ -194,6 +209,11 @@
           "t": "2026-11-28T08:17:43.132Z",
           "gmp": 30,
           "gmpPercent": 17.44
+        },
+        {
+          "t": "2026-11-29T07:50:55.097Z",
+          "gmp": 30,
+          "gmpPercent": 17.44
         }
       ],
       "alertedAbove": true,
@@ -224,6 +244,11 @@
           "t": "2026-11-28T08:17:43.132Z",
           "gmp": 3,
           "gmpPercent": 3.03
+        },
+        {
+          "t": "2026-11-29T07:50:55.097Z",
+          "gmp": 3,
+          "gmpPercent": 3.03
         }
       ],
       "alertedAbove": false,
@@ -252,6 +277,11 @@
         },
         {
           "t": "2026-11-28T11:23:51.980Z",
+          "gmp": 1,
+          "gmpPercent": 1.35
+        },
+        {
+          "t": "2026-11-29T07:50:55.097Z",
           "gmp": 1,
           "gmpPercent": 1.35
         }
@@ -299,6 +329,11 @@
           "t": "2026-11-28T08:17:43.132Z",
           "gmp": 1,
           "gmpPercent": 0.7
+        },
+        {
+          "t": "2026-11-29T07:50:55.097Z",
+          "gmp": 1,
+          "gmpPercent": 0.7
         }
       ],
       "alertedAbove": false,
@@ -309,9 +344,15 @@
       "name": "Vishwas Refoils & Consumer",
       "category": "SME",
       "close": "2026-12-07",
-      "series": [],
+      "series": [
+        {
+          "t": "2026-11-29T07:50:55.097Z",
+          "gmp": 5,
+          "gmpPercent": 5.56
+        }
+      ],
       "alertedAbove": false,
-      "lastGmpPercent": null,
+      "lastGmpPercent": 5.56,
       "status": "Upcoming"
     }
   }
