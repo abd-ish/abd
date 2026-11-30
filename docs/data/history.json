@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:33:17.090Z",
+  "updatedAt": "2026-11-30T08:52:39.737Z",
   "ipos": {
     "1810": {
       "name": "Foodlink F&B Holdings",
@@ -65,19 +65,30 @@
           "t": "2026-11-29T07:50:55.097Z",
           "gmp": 3,
           "gmpPercent": 1.83
+        },
+        {
+          "t": "2026-11-30T08:52:39.737Z",
+          "gmp": 2,
+          "gmpPercent": 1.05
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 1.83,
-      "status": "Open"
+      "lastGmpPercent": 1.05,
+      "status": "Closing Today"
     },
     "2029": {
       "name": "Integris Medtech",
       "category": "Mainboard",
       "close": "2026-12-08",
-      "series": [],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
+      "series": [
+        {
+          "t": "2026-11-30T08:52:39.737Z",
+          "gmp": 80,
+          "gmpPercent": 16.91
+        }
+      ],
+      "alertedAbove": true,
+      "lastGmpPercent": 16.91,
       "status": "Upcoming"
     },
     "2232": {
@@ -119,10 +130,15 @@
           "t": "2026-11-29T07:50:55.097Z",
           "gmp": 18,
           "gmpPercent": 27.69
+        },
+        {
+          "t": "2026-11-30T08:52:39.737Z",
+          "gmp": 17,
+          "gmpPercent": 26.15
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 27.69,
+      "lastGmpPercent": 26.15,
       "status": "Upcoming"
     },
     "2247": {
@@ -169,10 +185,15 @@
           "t": "2026-11-29T07:50:55.097Z",
           "gmp": 24,
           "gmpPercent": 13.33
+        },
+        {
+          "t": "2026-11-30T08:52:39.737Z",
+          "gmp": 20,
+          "gmpPercent": 11.11
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 13.33,
+      "lastGmpPercent": 11.11,
       "status": "Upcoming"
     },
     "2290": {
@@ -214,10 +235,15 @@
           "t": "2026-11-29T07:50:55.097Z",
           "gmp": 30,
           "gmpPercent": 17.44
+        },
+        {
+          "t": "2026-11-30T08:52:39.737Z",
+          "gmp": 29,
+          "gmpPercent": 16.86
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 17.44,
+      "lastGmpPercent": 16.86,
       "status": "Upcoming"
     },
     "2316": {
@@ -247,6 +273,11 @@
         },
         {
           "t": "2026-11-29T07:50:55.097Z",
+          "gmp": 3,
+          "gmpPercent": 3.03
+        },
+        {
+          "t": "2026-11-30T08:52:39.737Z",
           "gmp": 3,
           "gmpPercent": 3.03
         }
@@ -282,6 +313,11 @@
         },
         {
           "t": "2026-11-29T07:50:55.097Z",
+          "gmp": 1,
+          "gmpPercent": 1.35
+        },
+        {
+          "t": "2026-11-30T08:52:39.737Z",
           "gmp": 1,
           "gmpPercent": 1.35
         }
@@ -334,11 +370,31 @@
           "t": "2026-11-29T07:50:55.097Z",
           "gmp": 1,
           "gmpPercent": 0.7
+        },
+        {
+          "t": "2026-11-30T08:52:39.737Z",
+          "gmp": 1,
+          "gmpPercent": 0.7
         }
       ],
       "alertedAbove": false,
       "lastGmpPercent": 0.7,
       "status": "Closed"
+    },
+    "2365": {
+      "name": "Encube Ethicals",
+      "category": "Mainboard",
+      "close": "2026-12-07",
+      "series": [
+        {
+          "t": "2026-11-30T08:52:39.737Z",
+          "gmp": 161,
+          "gmpPercent": 24.51
+        }
+      ],
+      "alertedAbove": true,
+      "lastGmpPercent": 24.51,
+      "status": "Upcoming"
     },
     "2384": {
       "name": "Vishwas Refoils & Consumer",
@@ -349,10 +405,15 @@
           "t": "2026-11-29T07:50:55.097Z",
           "gmp": 5,
           "gmpPercent": 5.56
+        },
+        {
+          "t": "2026-11-30T08:52:39.737Z",
+          "gmp": 3,
+          "gmpPercent": 3.33
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 5.56,
+      "lastGmpPercent": 3.33,
       "status": "Upcoming"
     }
   }
