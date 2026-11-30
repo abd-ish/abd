@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:52:39.737Z",
+  "updatedAt": "2026-11-30T12:58:50.263Z",
   "ipos": {
     "1810": {
       "name": "Foodlink F&B Holdings",
@@ -70,11 +70,16 @@
           "t": "2026-11-30T08:52:39.737Z",
           "gmp": 2,
           "gmpPercent": 1.05
+        },
+        {
+          "t": "2026-11-30T12:58:50.263Z",
+          "gmp": 1,
+          "gmpPercent": 0.52
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 1.05,
-      "status": "Closing Today"
+      "lastGmpPercent": 0.52,
+      "status": "Closed"
     },
     "2029": {
       "name": "Integris Medtech",
@@ -85,10 +90,15 @@
           "t": "2026-11-30T08:52:39.737Z",
           "gmp": 80,
           "gmpPercent": 16.91
+        },
+        {
+          "t": "2026-11-30T12:58:50.263Z",
+          "gmp": 50,
+          "gmpPercent": 10.57
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 16.91,
+      "lastGmpPercent": 10.57,
       "status": "Upcoming"
     },
     "2232": {
@@ -240,10 +250,15 @@
           "t": "2026-11-30T08:52:39.737Z",
           "gmp": 29,
           "gmpPercent": 16.86
+        },
+        {
+          "t": "2026-11-30T12:58:50.263Z",
+          "gmp": 28,
+          "gmpPercent": 16.28
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 16.86,
+      "lastGmpPercent": 16.28,
       "status": "Upcoming"
     },
     "2316": {
@@ -285,6 +300,15 @@
       "alertedAbove": false,
       "lastGmpPercent": 3.03,
       "status": "Open"
+    },
+    "2332": {
+      "name": "Tmc Transformers (India)",
+      "category": "Mainboard",
+      "close": "2026-12-08",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
     },
     "2340": {
       "name": "Swara Baby Products",

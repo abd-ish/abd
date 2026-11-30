@@ -1,27 +1,8 @@
 {
-  "generatedAt": "2026-11-30T08:52:39.737Z",
+  "generatedAt": "2026-11-30T12:58:50.263Z",
   "count": 25,
   "threshold": 10,
   "ipos": [
-    {
-      "id": "1810",
-      "name": "Foodlink F&B Holdings",
-      "category": "Mainboard",
-      "exchange": "IPO",
-      "status": "Closing Today",
-      "gmp": 2,
-      "gmpPercent": 1.05,
-      "price": 191,
-      "lot": 78,
-      "ipoSize": "₹360.76 Cr",
-      "open": "2026-11-26",
-      "close": "2026-11-30",
-      "listing": "2026-12-03",
-      "openDisplay": "26-Nov<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 7</b></small>",
-      "closeDisplay": "30-Nov<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 2</b></small>",
-      "url": "https://www.investorgain.com/gmp/foodlink-fb-ipo/1810/",
-      "updatedOn": "30-Nov 14:02"
-    },
     {
       "id": "2316",
       "name": "Airpro Technology",
@@ -39,7 +20,7 @@
       "openDisplay": "27-Nov<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 3</b></small>",
       "closeDisplay": "1-Dec",
       "url": "https://www.investorgain.com/gmp/airpro-technology-ipo/2316/",
-      "updatedOn": "30-Nov 14:02"
+      "updatedOn": "30-Nov 18:02"
     },
     {
       "id": "2232",
@@ -58,7 +39,7 @@
       "openDisplay": "2-Dec",
       "closeDisplay": "4-Dec",
       "url": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/",
-      "updatedOn": "30-Nov 14:02"
+      "updatedOn": "30-Nov 18:02"
     },
     {
       "id": "2365",
@@ -77,26 +58,7 @@
       "openDisplay": "3-Dec",
       "closeDisplay": "7-Dec",
       "url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
-      "updatedOn": "30-Nov 14:02"
-    },
-    {
-      "id": "2029",
-      "name": "Integris Medtech",
-      "category": "Mainboard",
-      "exchange": "IPO",
-      "status": "Upcoming",
-      "gmp": 80,
-      "gmpPercent": 16.91,
-      "price": 473,
-      "lot": 31,
-      "ipoSize": "₹1112.60 Cr",
-      "open": "2026-12-04",
-      "close": "2026-12-08",
-      "listing": "2026-12-11",
-      "openDisplay": "4-Dec",
-      "closeDisplay": "8-Dec",
-      "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-      "updatedOn": "30-Nov 14:02"
+      "updatedOn": "30-Nov 18:02"
     },
     {
       "id": "2290",
@@ -104,8 +66,8 @@
       "category": "Mainboard",
       "exchange": "IPO",
       "status": "Upcoming",
-      "gmp": 29,
-      "gmpPercent": 16.86,
+      "gmp": 28,
+      "gmpPercent": 16.28,
       "price": 172,
       "lot": 87,
       "ipoSize": "₹125.16 Cr",
@@ -115,7 +77,7 @@
       "openDisplay": "1-Dec",
       "closeDisplay": "3-Dec",
       "url": "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/",
-      "updatedOn": "30-Nov 14:02"
+      "updatedOn": "30-Nov 18:02"
     },
     {
       "id": "2247",
@@ -134,7 +96,26 @@
       "openDisplay": "1-Dec",
       "closeDisplay": "3-Dec",
       "url": "https://www.investorgain.com/gmp/a-j-packaging-ipo/2247/",
-      "updatedOn": "30-Nov 14:02"
+      "updatedOn": "30-Nov 18:02"
+    },
+    {
+      "id": "2029",
+      "name": "Integris Medtech",
+      "category": "Mainboard",
+      "exchange": "IPO",
+      "status": "Upcoming",
+      "gmp": 50,
+      "gmpPercent": 10.57,
+      "price": 473,
+      "lot": 31,
+      "ipoSize": "₹1112.60 Cr",
+      "open": "2026-12-04",
+      "close": "2026-12-08",
+      "listing": "2026-12-11",
+      "openDisplay": "4-Dec",
+      "closeDisplay": "8-Dec",
+      "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
+      "updatedOn": "30-Nov 18:02"
     },
     {
       "id": "2384",
@@ -153,7 +134,7 @@
       "openDisplay": "3-Dec",
       "closeDisplay": "7-Dec",
       "url": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/",
-      "updatedOn": "30-Nov 14:02"
+      "updatedOn": "30-Nov 18:02"
     },
     {
       "id": "2340",
@@ -172,7 +153,26 @@
       "openDisplay": "2-Dec",
       "closeDisplay": "4-Dec",
       "url": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/",
-      "updatedOn": "30-Nov 14:02"
+      "updatedOn": "30-Nov 18:02"
+    },
+    {
+      "id": "2332",
+      "name": "Tmc Transformers (India)",
+      "category": "Mainboard",
+      "exchange": "IPO",
+      "status": "Upcoming",
+      "gmp": null,
+      "gmpPercent": null,
+      "price": null,
+      "lot": null,
+      "ipoSize": "₹550.00 Cr",
+      "open": "2026-12-04",
+      "close": "2026-12-08",
+      "listing": "2026-12-11",
+      "openDisplay": "4-Dec",
+      "closeDisplay": "8-Dec",
+      "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
+      "updatedOn": "30-Nov 16:10"
     },
     {
       "id": "1965",
@@ -327,25 +327,6 @@
       "updatedOn": "4-Nov 9:37"
     },
     {
-      "id": "1642",
-      "name": "SFC Environmental Technologies",
-      "category": "Mainboard",
-      "exchange": "IPO",
-      "status": "Listed",
-      "gmp": 15,
-      "gmpPercent": 4.7,
-      "price": 330,
-      "lot": 45,
-      "ipoSize": "₹667.53 Cr",
-      "open": "2026-10-27",
-      "close": "2026-10-29",
-      "listing": "2026-11-03",
-      "openDisplay": "27-Oct<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 17</b></small>",
-      "closeDisplay": "29-Oct<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 19</b></small>",
-      "url": "https://www.investorgain.com/gmp/sfc-environmental-technologies-ipo/1642/",
-      "updatedOn": "3-Nov 9:37"
-    },
-    {
       "id": "2371",
       "name": "Johnsoncab Electricals",
       "category": "SME",
@@ -476,7 +457,26 @@
       "openDisplay": "25-Nov<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 25</b></small>",
       "closeDisplay": "27-Nov<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 1</b></small>",
       "url": "https://www.investorgain.com/gmp/shree-siddhivinayak-greentech-industries-ipo/2349/",
-      "updatedOn": "30-Nov 14:02"
+      "updatedOn": "30-Nov 18:02"
+    },
+    {
+      "id": "1810",
+      "name": "Foodlink F&B Holdings",
+      "category": "Mainboard",
+      "exchange": "IPO",
+      "status": "Closed",
+      "gmp": 1,
+      "gmpPercent": 0.52,
+      "price": 191,
+      "lot": 78,
+      "ipoSize": "₹360.76 Cr",
+      "open": "2026-11-26",
+      "close": "2026-11-30",
+      "listing": "2026-12-03",
+      "openDisplay": "26-Nov<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 7</b></small>",
+      "closeDisplay": "30-Nov<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 1</b></small>",
+      "url": "https://www.investorgain.com/gmp/foodlink-fb-ipo/1810/",
+      "updatedOn": "30-Nov 18:02"
     }
   ]
 }
