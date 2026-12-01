@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-11-30T12:58:50.263Z",
+  "updatedAt": "2026-12-01T16:29:08.887Z",
   "ipos": {
+    "1797": {
+      "name": "Shreyas Fabtech",
+      "category": "SME",
+      "close": "2026-12-09",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
+    },
     "1810": {
       "name": "Foodlink F&B Holdings",
       "category": "Mainboard",
@@ -75,10 +84,15 @@
           "t": "2026-11-30T12:58:50.263Z",
           "gmp": 1,
           "gmpPercent": 0.52
+        },
+        {
+          "t": "2026-12-01T16:29:08.887Z",
+          "gmp": 1,
+          "gmpPercent": 0.65
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.52,
+      "lastGmpPercent": 0.65,
       "status": "Closed"
     },
     "2029": {
@@ -95,10 +109,24 @@
           "t": "2026-11-30T12:58:50.263Z",
           "gmp": 50,
           "gmpPercent": 10.57
+        },
+        {
+          "t": "2026-12-01T16:29:08.887Z",
+          "gmp": 22,
+          "gmpPercent": 4.65
         }
       ],
-      "alertedAbove": true,
-      "lastGmpPercent": 10.57,
+      "alertedAbove": false,
+      "lastGmpPercent": 4.65,
+      "status": "Upcoming"
+    },
+    "2065": {
+      "name": "Travelstack Tech",
+      "category": "Mainboard",
+      "close": "2026-12-08",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
       "status": "Upcoming"
     },
     "2232": {
@@ -145,10 +173,15 @@
           "t": "2026-11-30T08:52:39.737Z",
           "gmp": 17,
           "gmpPercent": 26.15
+        },
+        {
+          "t": "2026-12-01T16:29:08.887Z",
+          "gmp": 15,
+          "gmpPercent": 23.08
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 26.15,
+      "lastGmpPercent": 23.08,
       "status": "Upcoming"
     },
     "2247": {
@@ -200,11 +233,16 @@
           "t": "2026-11-30T08:52:39.737Z",
           "gmp": 20,
           "gmpPercent": 11.11
+        },
+        {
+          "t": "2026-12-01T16:29:08.887Z",
+          "gmp": 26,
+          "gmpPercent": 14.44
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 11.11,
-      "status": "Upcoming"
+      "lastGmpPercent": 14.44,
+      "status": "Open"
     },
     "2290": {
       "name": "Matangi Rubber",
@@ -255,11 +293,16 @@
           "t": "2026-11-30T12:58:50.263Z",
           "gmp": 28,
           "gmpPercent": 16.28
+        },
+        {
+          "t": "2026-12-01T16:29:08.887Z",
+          "gmp": 34,
+          "gmpPercent": 19.77
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 16.28,
-      "status": "Upcoming"
+      "lastGmpPercent": 19.77,
+      "status": "Open"
     },
     "2316": {
       "name": "Airpro Technology",
@@ -298,16 +341,22 @@
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 3.03,
-      "status": "Open"
+      "lastGmpPercent": null,
+      "status": "Closed"
     },
     "2332": {
       "name": "Tmc Transformers (India)",
       "category": "Mainboard",
       "close": "2026-12-08",
-      "series": [],
+      "series": [
+        {
+          "t": "2026-12-01T16:29:08.887Z",
+          "gmp": 40,
+          "gmpPercent": 6.23
+        }
+      ],
       "alertedAbove": false,
-      "lastGmpPercent": null,
+      "lastGmpPercent": 6.23,
       "status": "Upcoming"
     },
     "2340": {
@@ -344,66 +393,16 @@
           "t": "2026-11-30T08:52:39.737Z",
           "gmp": 1,
           "gmpPercent": 1.35
+        },
+        {
+          "t": "2026-12-01T16:29:08.887Z",
+          "gmp": 1,
+          "gmpPercent": 0.9
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 1.35,
+      "lastGmpPercent": 0.9,
       "status": "Upcoming"
-    },
-    "2349": {
-      "name": "Shree Siddhivinayak Greentech Industries",
-      "category": "SME",
-      "close": "2026-11-27",
-      "series": [
-        {
-          "t": "2026-11-23T08:01:23.927Z",
-          "gmp": 5,
-          "gmpPercent": 3.52
-        },
-        {
-          "t": "2026-11-24T10:17:09.550Z",
-          "gmp": 10,
-          "gmpPercent": 7.04
-        },
-        {
-          "t": "2026-11-25T08:59:23.191Z",
-          "gmp": 20,
-          "gmpPercent": 14.08
-        },
-        {
-          "t": "2026-11-26T08:46:20.158Z",
-          "gmp": 18,
-          "gmpPercent": 12.68
-        },
-        {
-          "t": "2026-11-27T08:57:07.430Z",
-          "gmp": 1,
-          "gmpPercent": 1.06
-        },
-        {
-          "t": "2026-11-27T11:47:33.002Z",
-          "gmp": 1,
-          "gmpPercent": 0.7
-        },
-        {
-          "t": "2026-11-28T08:17:43.132Z",
-          "gmp": 1,
-          "gmpPercent": 0.7
-        },
-        {
-          "t": "2026-11-29T07:50:55.097Z",
-          "gmp": 1,
-          "gmpPercent": 0.7
-        },
-        {
-          "t": "2026-11-30T08:52:39.737Z",
-          "gmp": 1,
-          "gmpPercent": 0.7
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": 0.7,
-      "status": "Closed"
     },
     "2365": {
       "name": "Encube Ethicals",
@@ -414,10 +413,15 @@
           "t": "2026-11-30T08:52:39.737Z",
           "gmp": 161,
           "gmpPercent": 24.51
+        },
+        {
+          "t": "2026-12-01T16:29:08.887Z",
+          "gmp": 180,
+          "gmpPercent": 27.4
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 24.51,
+      "lastGmpPercent": 27.4,
       "status": "Upcoming"
     },
     "2384": {
@@ -434,10 +438,24 @@
           "t": "2026-11-30T08:52:39.737Z",
           "gmp": 3,
           "gmpPercent": 3.33
+        },
+        {
+          "t": "2026-12-01T16:29:08.887Z",
+          "gmp": 3,
+          "gmpPercent": 3.33
         }
       ],
       "alertedAbove": false,
       "lastGmpPercent": 3.33,
+      "status": "Upcoming"
+    },
+    "2386": {
+      "name": "Shree Balajee Tapes & Packaging",
+      "category": "SME",
+      "close": "2026-12-08",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
       "status": "Upcoming"
     }
   }
