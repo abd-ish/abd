@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T16:29:08.887Z",
+  "updatedAt": "2026-12-01T20:28:44.565Z",
   "ipos": {
     "1797": {
       "name": "Shreyas Fabtech",
@@ -184,6 +184,15 @@
       "lastGmpPercent": 23.08,
       "status": "Upcoming"
     },
+    "2237": {
+      "name": "Gujarat Victory Forging",
+      "category": "Mainboard",
+      "close": "2026-12-09",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
+    },
     "2247": {
       "name": "A J Packaging",
       "category": "SME",
@@ -353,10 +362,15 @@
           "t": "2026-12-01T16:29:08.887Z",
           "gmp": 40,
           "gmpPercent": 6.23
+        },
+        {
+          "t": "2026-12-01T20:28:44.565Z",
+          "gmp": 25,
+          "gmpPercent": 3.89
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 6.23,
+      "lastGmpPercent": 3.89,
       "status": "Upcoming"
     },
     "2340": {
