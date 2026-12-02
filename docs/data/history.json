@@ -1,13 +1,19 @@
 {
-  "updatedAt": "2026-12-01T20:28:44.565Z",
+  "updatedAt": "2026-12-02T21:54:54.575Z",
   "ipos": {
     "1797": {
       "name": "Shreyas Fabtech",
       "category": "SME",
       "close": "2026-12-09",
-      "series": [],
+      "series": [
+        {
+          "t": "2026-12-02T21:54:54.575Z",
+          "gmp": 3,
+          "gmpPercent": 4.29
+        }
+      ],
       "alertedAbove": false,
-      "lastGmpPercent": null,
+      "lastGmpPercent": 4.29,
       "status": "Upcoming"
     },
     "1810": {
@@ -89,10 +95,15 @@
           "t": "2026-12-01T16:29:08.887Z",
           "gmp": 1,
           "gmpPercent": 0.65
+        },
+        {
+          "t": "2026-12-02T21:54:54.575Z",
+          "gmp": 1,
+          "gmpPercent": 0.52
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.65,
+      "lastGmpPercent": 0.52,
       "status": "Closed"
     },
     "2029": {
@@ -114,19 +125,54 @@
           "t": "2026-12-01T16:29:08.887Z",
           "gmp": 22,
           "gmpPercent": 4.65
+        },
+        {
+          "t": "2026-12-02T21:54:54.575Z",
+          "gmp": 20,
+          "gmpPercent": 4.23
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 4.65,
+      "lastGmpPercent": 4.23,
+      "status": "Upcoming"
+    },
+    "2051": {
+      "name": "InCred Holdings",
+      "category": "Mainboard",
+      "close": "",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
       "status": "Upcoming"
     },
     "2065": {
       "name": "Travelstack Tech",
       "category": "Mainboard",
       "close": "2026-12-08",
-      "series": [],
+      "series": [
+        {
+          "t": "2026-12-02T21:54:54.575Z",
+          "gmp": 2,
+          "gmpPercent": 1.14
+        }
+      ],
       "alertedAbove": false,
-      "lastGmpPercent": null,
+      "lastGmpPercent": 1.14,
+      "status": "Upcoming"
+    },
+    "2086": {
+      "name": "Mehta Hitech",
+      "category": "Mainboard",
+      "close": "2026-12-10",
+      "series": [
+        {
+          "t": "2026-12-02T21:54:54.575Z",
+          "gmp": 24,
+          "gmpPercent": 0
+        }
+      ],
+      "alertedAbove": false,
+      "lastGmpPercent": 0,
       "status": "Upcoming"
     },
     "2232": {
@@ -178,19 +224,30 @@
           "t": "2026-12-01T16:29:08.887Z",
           "gmp": 15,
           "gmpPercent": 23.08
+        },
+        {
+          "t": "2026-12-02T21:54:54.575Z",
+          "gmp": 18,
+          "gmpPercent": 27.69
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 23.08,
-      "status": "Upcoming"
+      "lastGmpPercent": 27.69,
+      "status": "Open"
     },
     "2237": {
       "name": "Gujarat Victory Forging",
       "category": "Mainboard",
       "close": "2026-12-09",
-      "series": [],
+      "series": [
+        {
+          "t": "2026-12-02T21:54:54.575Z",
+          "gmp": 10,
+          "gmpPercent": 6.58
+        }
+      ],
       "alertedAbove": false,
-      "lastGmpPercent": null,
+      "lastGmpPercent": 6.58,
       "status": "Upcoming"
     },
     "2247": {
@@ -247,11 +304,25 @@
           "t": "2026-12-01T16:29:08.887Z",
           "gmp": 26,
           "gmpPercent": 14.44
+        },
+        {
+          "t": "2026-12-02T21:54:54.575Z",
+          "gmp": 21,
+          "gmpPercent": 11.67
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 14.44,
+      "lastGmpPercent": 11.67,
       "status": "Open"
+    },
+    "2258": {
+      "name": "Yogiraj Powertech",
+      "category": "SME",
+      "close": "2026-12-09",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
     },
     "2290": {
       "name": "Matangi Rubber",
@@ -307,11 +378,25 @@
           "t": "2026-12-01T16:29:08.887Z",
           "gmp": 34,
           "gmpPercent": 19.77
+        },
+        {
+          "t": "2026-12-02T21:54:54.575Z",
+          "gmp": 38,
+          "gmpPercent": 22.09
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 19.77,
+      "lastGmpPercent": 22.09,
       "status": "Open"
+    },
+    "2300": {
+      "name": "Cloud Interiors",
+      "category": "SME",
+      "close": "2026-12-09",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
     },
     "2316": {
       "name": "Airpro Technology",
@@ -367,10 +452,15 @@
           "t": "2026-12-01T20:28:44.565Z",
           "gmp": 25,
           "gmpPercent": 3.89
+        },
+        {
+          "t": "2026-12-02T21:54:54.575Z",
+          "gmp": 40,
+          "gmpPercent": 6.23
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 3.89,
+      "lastGmpPercent": 6.23,
       "status": "Upcoming"
     },
     "2340": {
@@ -412,11 +502,16 @@
           "t": "2026-12-01T16:29:08.887Z",
           "gmp": 1,
           "gmpPercent": 0.9
+        },
+        {
+          "t": "2026-12-02T21:54:54.575Z",
+          "gmp": 0,
+          "gmpPercent": 0.59
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.9,
-      "status": "Upcoming"
+      "lastGmpPercent": 0.59,
+      "status": "Open"
     },
     "2365": {
       "name": "Encube Ethicals",
@@ -432,10 +527,15 @@
           "t": "2026-12-01T16:29:08.887Z",
           "gmp": 180,
           "gmpPercent": 27.4
+        },
+        {
+          "t": "2026-12-02T21:54:54.575Z",
+          "gmp": 186,
+          "gmpPercent": 28.31
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 27.4,
+      "lastGmpPercent": 28.31,
       "status": "Upcoming"
     },
     "2384": {
@@ -455,6 +555,11 @@
         },
         {
           "t": "2026-12-01T16:29:08.887Z",
+          "gmp": 3,
+          "gmpPercent": 3.33
+        },
+        {
+          "t": "2026-12-02T21:54:54.575Z",
           "gmp": 3,
           "gmpPercent": 3.33
         }
