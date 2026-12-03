@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:54:54.575Z",
+  "updatedAt": "2026-12-03T01:40:00.716Z",
   "ipos": {
     "1797": {
       "name": "Shreyas Fabtech",
@@ -8,6 +8,11 @@
       "series": [
         {
           "t": "2026-12-02T21:54:54.575Z",
+          "gmp": 3,
+          "gmpPercent": 4.29
+        },
+        {
+          "t": "2026-12-03T01:40:00.716Z",
           "gmp": 3,
           "gmpPercent": 4.29
         }
@@ -100,11 +105,16 @@
           "t": "2026-12-02T21:54:54.575Z",
           "gmp": 1,
           "gmpPercent": 0.52
+        },
+        {
+          "t": "2026-12-03T01:40:00.716Z",
+          "gmp": 1,
+          "gmpPercent": 0.52
         }
       ],
       "alertedAbove": false,
       "lastGmpPercent": 0.52,
-      "status": "Closed"
+      "status": "Listed"
     },
     "2029": {
       "name": "Integris Medtech",
@@ -128,6 +138,11 @@
         },
         {
           "t": "2026-12-02T21:54:54.575Z",
+          "gmp": 20,
+          "gmpPercent": 4.23
+        },
+        {
+          "t": "2026-12-03T01:40:00.716Z",
           "gmp": 20,
           "gmpPercent": 4.23
         }
@@ -154,6 +169,11 @@
           "t": "2026-12-02T21:54:54.575Z",
           "gmp": 2,
           "gmpPercent": 1.14
+        },
+        {
+          "t": "2026-12-03T01:40:00.716Z",
+          "gmp": 2,
+          "gmpPercent": 1.14
         }
       ],
       "alertedAbove": false,
@@ -167,6 +187,11 @@
       "series": [
         {
           "t": "2026-12-02T21:54:54.575Z",
+          "gmp": 24,
+          "gmpPercent": 0
+        },
+        {
+          "t": "2026-12-03T01:40:00.716Z",
           "gmp": 24,
           "gmpPercent": 0
         }
@@ -229,6 +254,11 @@
           "t": "2026-12-02T21:54:54.575Z",
           "gmp": 18,
           "gmpPercent": 27.69
+        },
+        {
+          "t": "2026-12-03T01:40:00.716Z",
+          "gmp": 18,
+          "gmpPercent": 27.69
         }
       ],
       "alertedAbove": true,
@@ -242,6 +272,11 @@
       "series": [
         {
           "t": "2026-12-02T21:54:54.575Z",
+          "gmp": 10,
+          "gmpPercent": 6.58
+        },
+        {
+          "t": "2026-12-03T01:40:00.716Z",
           "gmp": 10,
           "gmpPercent": 6.58
         }
@@ -309,11 +344,16 @@
           "t": "2026-12-02T21:54:54.575Z",
           "gmp": 21,
           "gmpPercent": 11.67
+        },
+        {
+          "t": "2026-12-03T01:40:00.716Z",
+          "gmp": 21,
+          "gmpPercent": 11.67
         }
       ],
       "alertedAbove": true,
       "lastGmpPercent": 11.67,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "2258": {
       "name": "Yogiraj Powertech",
@@ -383,11 +423,16 @@
           "t": "2026-12-02T21:54:54.575Z",
           "gmp": 38,
           "gmpPercent": 22.09
+        },
+        {
+          "t": "2026-12-03T01:40:00.716Z",
+          "gmp": 38,
+          "gmpPercent": 22.09
         }
       ],
       "alertedAbove": true,
       "lastGmpPercent": 22.09,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "2300": {
       "name": "Cloud Interiors",
@@ -457,6 +502,11 @@
           "t": "2026-12-02T21:54:54.575Z",
           "gmp": 40,
           "gmpPercent": 6.23
+        },
+        {
+          "t": "2026-12-03T01:40:00.716Z",
+          "gmp": 40,
+          "gmpPercent": 6.23
         }
       ],
       "alertedAbove": false,
@@ -507,6 +557,11 @@
           "t": "2026-12-02T21:54:54.575Z",
           "gmp": 0,
           "gmpPercent": 0.59
+        },
+        {
+          "t": "2026-12-03T01:40:00.716Z",
+          "gmp": 0,
+          "gmpPercent": 0.59
         }
       ],
       "alertedAbove": false,
@@ -532,11 +587,16 @@
           "t": "2026-12-02T21:54:54.575Z",
           "gmp": 186,
           "gmpPercent": 28.31
+        },
+        {
+          "t": "2026-12-03T01:40:00.716Z",
+          "gmp": 186,
+          "gmpPercent": 28.31
         }
       ],
       "alertedAbove": true,
       "lastGmpPercent": 28.31,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "2384": {
       "name": "Vishwas Refoils & Consumer",
@@ -562,11 +622,16 @@
           "t": "2026-12-02T21:54:54.575Z",
           "gmp": 3,
           "gmpPercent": 3.33
+        },
+        {
+          "t": "2026-12-03T01:40:00.716Z",
+          "gmp": 3,
+          "gmpPercent": 3.33
         }
       ],
       "alertedAbove": false,
       "lastGmpPercent": 3.33,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "2386": {
       "name": "Shree Balajee Tapes & Packaging",
