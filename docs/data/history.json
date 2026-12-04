@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T01:40:00.716Z",
+  "updatedAt": "2026-12-04T01:21:48.336Z",
   "ipos": {
     "1797": {
       "name": "Shreyas Fabtech",
@@ -15,106 +15,16 @@
           "t": "2026-12-03T01:40:00.716Z",
           "gmp": 3,
           "gmpPercent": 4.29
+        },
+        {
+          "t": "2026-12-04T01:21:48.336Z",
+          "gmp": 3,
+          "gmpPercent": 4.29
         }
       ],
       "alertedAbove": false,
       "lastGmpPercent": 4.29,
       "status": "Upcoming"
-    },
-    "1810": {
-      "name": "Foodlink F&B Holdings",
-      "category": "Mainboard",
-      "close": "2026-11-30",
-      "series": [
-        {
-          "t": "2026-11-20T07:39:09.439Z",
-          "gmp": 12,
-          "gmpPercent": 0
-        },
-        {
-          "t": "2026-11-21T07:36:06.473Z",
-          "gmp": 12,
-          "gmpPercent": 0
-        },
-        {
-          "t": "2026-11-22T07:18:07.482Z",
-          "gmp": 12,
-          "gmpPercent": 0
-        },
-        {
-          "t": "2026-11-23T08:01:23.927Z",
-          "gmp": 12,
-          "gmpPercent": 6.28
-        },
-        {
-          "t": "2026-11-24T10:17:09.550Z",
-          "gmp": 16,
-          "gmpPercent": 8.38
-        },
-        {
-          "t": "2026-11-24T13:18:28.593Z",
-          "gmp": 17,
-          "gmpPercent": 8.9
-        },
-        {
-          "t": "2026-11-25T08:59:23.191Z",
-          "gmp": 27,
-          "gmpPercent": 14.14
-        },
-        {
-          "t": "2026-11-26T08:46:20.158Z",
-          "gmp": 14,
-          "gmpPercent": 7.33
-        },
-        {
-          "t": "2026-11-27T08:57:07.430Z",
-          "gmp": 4,
-          "gmpPercent": 2.09
-        },
-        {
-          "t": "2026-11-28T08:17:43.132Z",
-          "gmp": 4,
-          "gmpPercent": 2.09
-        },
-        {
-          "t": "2026-11-28T11:23:51.980Z",
-          "gmp": 3,
-          "gmpPercent": 1.83
-        },
-        {
-          "t": "2026-11-29T07:50:55.097Z",
-          "gmp": 3,
-          "gmpPercent": 1.83
-        },
-        {
-          "t": "2026-11-30T08:52:39.737Z",
-          "gmp": 2,
-          "gmpPercent": 1.05
-        },
-        {
-          "t": "2026-11-30T12:58:50.263Z",
-          "gmp": 1,
-          "gmpPercent": 0.52
-        },
-        {
-          "t": "2026-12-01T16:29:08.887Z",
-          "gmp": 1,
-          "gmpPercent": 0.65
-        },
-        {
-          "t": "2026-12-02T21:54:54.575Z",
-          "gmp": 1,
-          "gmpPercent": 0.52
-        },
-        {
-          "t": "2026-12-03T01:40:00.716Z",
-          "gmp": 1,
-          "gmpPercent": 0.52
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": 0.52,
-      "status": "Listed"
     },
     "2029": {
       "name": "Integris Medtech",
@@ -145,19 +55,39 @@
           "t": "2026-12-03T01:40:00.716Z",
           "gmp": 20,
           "gmpPercent": 4.23
+        },
+        {
+          "t": "2026-12-04T01:21:48.336Z",
+          "gmp": 26,
+          "gmpPercent": 5.5
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 4.23,
+      "lastGmpPercent": 5.5,
       "status": "Upcoming"
     },
     "2051": {
       "name": "InCred Holdings",
       "category": "Mainboard",
-      "close": "",
+      "close": "2026-12-11",
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
+      "status": "Upcoming"
+    },
+    "2053": {
+      "name": "Milestone Gears",
+      "category": "Mainboard",
+      "close": "2026-12-10",
+      "series": [
+        {
+          "t": "2026-12-04T01:21:48.336Z",
+          "gmp": 20,
+          "gmpPercent": 9.01
+        }
+      ],
+      "alertedAbove": false,
+      "lastGmpPercent": 9.01,
       "status": "Upcoming"
     },
     "2065": {
@@ -174,10 +104,24 @@
           "t": "2026-12-03T01:40:00.716Z",
           "gmp": 2,
           "gmpPercent": 1.14
+        },
+        {
+          "t": "2026-12-04T01:21:48.336Z",
+          "gmp": 2,
+          "gmpPercent": 1.14
         }
       ],
       "alertedAbove": false,
       "lastGmpPercent": 1.14,
+      "status": "Upcoming"
+    },
+    "2068": {
+      "name": "Mother Agri Food",
+      "category": "SME",
+      "close": "2026-12-10",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
       "status": "Upcoming"
     },
     "2086": {
@@ -194,10 +138,15 @@
           "t": "2026-12-03T01:40:00.716Z",
           "gmp": 24,
           "gmpPercent": 0
+        },
+        {
+          "t": "2026-12-04T01:21:48.336Z",
+          "gmp": 28,
+          "gmpPercent": 11.67
         }
       ],
-      "alertedAbove": false,
-      "lastGmpPercent": 0,
+      "alertedAbove": true,
+      "lastGmpPercent": 11.67,
       "status": "Upcoming"
     },
     "2232": {
@@ -259,6 +208,11 @@
           "t": "2026-12-03T01:40:00.716Z",
           "gmp": 18,
           "gmpPercent": 27.69
+        },
+        {
+          "t": "2026-12-04T01:21:48.336Z",
+          "gmp": 18,
+          "gmpPercent": 27.69
         }
       ],
       "alertedAbove": true,
@@ -279,10 +233,15 @@
           "t": "2026-12-03T01:40:00.716Z",
           "gmp": 10,
           "gmpPercent": 6.58
+        },
+        {
+          "t": "2026-12-04T01:21:48.336Z",
+          "gmp": 19,
+          "gmpPercent": 12.5
         }
       ],
-      "alertedAbove": false,
-      "lastGmpPercent": 6.58,
+      "alertedAbove": true,
+      "lastGmpPercent": 12.5,
       "status": "Upcoming"
     },
     "2247": {
@@ -349,11 +308,16 @@
           "t": "2026-12-03T01:40:00.716Z",
           "gmp": 21,
           "gmpPercent": 11.67
+        },
+        {
+          "t": "2026-12-04T01:21:48.336Z",
+          "gmp": 14,
+          "gmpPercent": 7.78
         }
       ],
-      "alertedAbove": true,
-      "lastGmpPercent": 11.67,
-      "status": "Closing Today"
+      "alertedAbove": false,
+      "lastGmpPercent": 7.78,
+      "status": "Closed"
     },
     "2258": {
       "name": "Yogiraj Powertech",
@@ -428,19 +392,30 @@
           "t": "2026-12-03T01:40:00.716Z",
           "gmp": 38,
           "gmpPercent": 22.09
+        },
+        {
+          "t": "2026-12-04T01:21:48.336Z",
+          "gmp": 30,
+          "gmpPercent": 17.44
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 22.09,
-      "status": "Closing Today"
+      "lastGmpPercent": 17.44,
+      "status": "Closed"
     },
     "2300": {
       "name": "Cloud Interiors",
       "category": "SME",
       "close": "2026-12-09",
-      "series": [],
+      "series": [
+        {
+          "t": "2026-12-04T01:21:48.336Z",
+          "gmp": 3,
+          "gmpPercent": 4.55
+        }
+      ],
       "alertedAbove": false,
-      "lastGmpPercent": null,
+      "lastGmpPercent": 4.55,
       "status": "Upcoming"
     },
     "2316": {
@@ -507,10 +482,15 @@
           "t": "2026-12-03T01:40:00.716Z",
           "gmp": 40,
           "gmpPercent": 6.23
+        },
+        {
+          "t": "2026-12-04T01:21:48.336Z",
+          "gmp": 35,
+          "gmpPercent": 5.45
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 6.23,
+      "lastGmpPercent": 5.45,
       "status": "Upcoming"
     },
     "2340": {
@@ -562,10 +542,15 @@
           "t": "2026-12-03T01:40:00.716Z",
           "gmp": 0,
           "gmpPercent": 0.59
+        },
+        {
+          "t": "2026-12-04T01:21:48.336Z",
+          "gmp": 0,
+          "gmpPercent": 0.45
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.59,
+      "lastGmpPercent": 0.45,
       "status": "Open"
     },
     "2365": {
@@ -592,10 +577,15 @@
           "t": "2026-12-03T01:40:00.716Z",
           "gmp": 186,
           "gmpPercent": 28.31
+        },
+        {
+          "t": "2026-12-04T01:21:48.336Z",
+          "gmp": 204,
+          "gmpPercent": 31.05
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 28.31,
+      "lastGmpPercent": 31.05,
       "status": "Open"
     },
     "2384": {
@@ -627,6 +617,11 @@
           "t": "2026-12-03T01:40:00.716Z",
           "gmp": 3,
           "gmpPercent": 3.33
+        },
+        {
+          "t": "2026-12-04T01:21:48.336Z",
+          "gmp": 3,
+          "gmpPercent": 3.33
         }
       ],
       "alertedAbove": false,
@@ -637,6 +632,15 @@
       "name": "Shree Balajee Tapes & Packaging",
       "category": "SME",
       "close": "2026-12-08",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
+    },
+    "2391": {
+      "name": "Aditya Creative Ornaments",
+      "category": "SME",
+      "close": "2026-12-11",
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
