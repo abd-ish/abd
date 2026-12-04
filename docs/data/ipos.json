@@ -1,8 +1,46 @@
 {
-  "generatedAt": "2026-12-04T01:21:48.336Z",
+  "generatedAt": "2026-12-04T03:55:48.345Z",
   "count": 25,
   "threshold": 10,
   "ipos": [
+    {
+      "id": "2232",
+      "name": "Monomark Engineering",
+      "category": "Mainboard",
+      "exchange": "IPO",
+      "status": "Closing Today",
+      "gmp": 18,
+      "gmpPercent": 27.69,
+      "price": 65,
+      "lot": 225,
+      "ipoSize": "₹175.50 Cr",
+      "open": "2026-12-02",
+      "close": "2026-12-04",
+      "listing": "2026-12-09",
+      "openDisplay": "2-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 18</b></small>",
+      "closeDisplay": "4-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 18</b></small>",
+      "url": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/",
+      "updatedOn": "4-Dec 9:02"
+    },
+    {
+      "id": "2340",
+      "name": "Swara Baby Products",
+      "category": "Mainboard",
+      "exchange": "IPO",
+      "status": "Closing Today",
+      "gmp": 0,
+      "gmpPercent": 0.45,
+      "price": 111,
+      "lot": 135,
+      "ipoSize": "₹799.88 Cr",
+      "open": "2026-12-02",
+      "close": "2026-12-04",
+      "listing": "2026-12-09",
+      "openDisplay": "2-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 0.65</b></small>",
+      "closeDisplay": "4-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 0.5</b></small>",
+      "url": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/",
+      "updatedOn": "4-Dec 9:02"
+    },
     {
       "id": "2365",
       "name": "Encube Ethicals",
@@ -20,26 +58,45 @@
       "openDisplay": "3-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 204</b></small>",
       "closeDisplay": "7-Dec",
       "url": "https://www.investorgain.com/gmp/encube-ethicals-ipo/2365/",
-      "updatedOn": "3-Dec 23:37"
+      "updatedOn": "4-Dec 9:02"
     },
     {
-      "id": "2232",
-      "name": "Monomark Engineering",
+      "id": "2029",
+      "name": "Integris Medtech",
       "category": "Mainboard",
       "exchange": "IPO",
       "status": "Open",
-      "gmp": 18,
-      "gmpPercent": 27.69,
-      "price": 65,
-      "lot": 225,
-      "ipoSize": "₹175.50 Cr",
-      "open": "2026-12-02",
-      "close": "2026-12-04",
-      "listing": "2026-12-09",
-      "openDisplay": "2-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 18</b></small>",
-      "closeDisplay": "4-Dec",
-      "url": "https://www.investorgain.com/gmp/monomark-engineering-ipo/2232/",
-      "updatedOn": "3-Dec 23:37"
+      "gmp": 26,
+      "gmpPercent": 5.5,
+      "price": 473,
+      "lot": 31,
+      "ipoSize": "₹1112.60 Cr",
+      "open": "2026-12-04",
+      "close": "2026-12-08",
+      "listing": "2026-12-11",
+      "openDisplay": "4-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 26</b></small>",
+      "closeDisplay": "8-Dec",
+      "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
+      "updatedOn": "4-Dec 9:02"
+    },
+    {
+      "id": "2332",
+      "name": "Tmc Transformers (India)",
+      "category": "Mainboard",
+      "exchange": "IPO",
+      "status": "Open",
+      "gmp": 35,
+      "gmpPercent": 5.45,
+      "price": 642,
+      "lot": 23,
+      "ipoSize": "₹550.00 Cr",
+      "open": "2026-12-04",
+      "close": "2026-12-08",
+      "listing": "2026-12-11",
+      "openDisplay": "4-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 35</b></small>",
+      "closeDisplay": "8-Dec",
+      "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
+      "updatedOn": "4-Dec 9:02"
     },
     {
       "id": "2384",
@@ -58,26 +115,45 @@
       "openDisplay": "3-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 3</b></small>",
       "closeDisplay": "7-Dec",
       "url": "https://www.investorgain.com/gmp/vishwas-refoils-consumer-ipo/2384/",
-      "updatedOn": "3-Dec 23:37"
+      "updatedOn": "4-Dec 9:02"
     },
     {
-      "id": "2340",
-      "name": "Swara Baby Products",
+      "id": "2065",
+      "name": "Travelstack Tech",
       "category": "Mainboard",
       "exchange": "IPO",
       "status": "Open",
-      "gmp": 0,
-      "gmpPercent": 0.45,
-      "price": 111,
-      "lot": 135,
-      "ipoSize": "₹799.88 Cr",
-      "open": "2026-12-02",
-      "close": "2026-12-04",
-      "listing": "2026-12-09",
-      "openDisplay": "2-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 0.65</b></small>",
-      "closeDisplay": "4-Dec",
-      "url": "https://www.investorgain.com/gmp/swara-baby-products-ipo/2340/",
-      "updatedOn": "3-Dec 23:37"
+      "gmp": 2,
+      "gmpPercent": 1.14,
+      "price": 175,
+      "lot": 85,
+      "ipoSize": "₹662.65 Cr",
+      "open": "2026-12-04",
+      "close": "2026-12-08",
+      "listing": "2026-12-11",
+      "openDisplay": "4-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 2</b></small>",
+      "closeDisplay": "8-Dec",
+      "url": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
+      "updatedOn": "4-Dec 9:02"
+    },
+    {
+      "id": "2386",
+      "name": "Shree Balajee Tapes & Packaging",
+      "category": "SME",
+      "exchange": "NSE SME",
+      "status": "Open",
+      "gmp": null,
+      "gmpPercent": null,
+      "price": 114,
+      "lot": 1200,
+      "ipoSize": "₹16.54 Cr",
+      "open": "2026-12-04",
+      "close": "2026-12-08",
+      "listing": "2026-12-11",
+      "openDisplay": "4-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 0</b></small>",
+      "closeDisplay": "8-Dec",
+      "url": "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/",
+      "updatedOn": "4-Dec 8:59"
     },
     {
       "id": "2237",
@@ -96,7 +172,7 @@
       "openDisplay": "7-Dec",
       "closeDisplay": "9-Dec",
       "url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
-      "updatedOn": "3-Dec 23:37"
+      "updatedOn": "4-Dec 9:02"
     },
     {
       "id": "2086",
@@ -115,7 +191,7 @@
       "openDisplay": "8-Dec",
       "closeDisplay": "10-Dec",
       "url": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/",
-      "updatedOn": "3-Dec 23:37"
+      "updatedOn": "4-Dec 9:02"
     },
     {
       "id": "2053",
@@ -134,45 +210,7 @@
       "openDisplay": "8-Dec",
       "closeDisplay": "10-Dec",
       "url": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/",
-      "updatedOn": "3-Dec 23:37"
-    },
-    {
-      "id": "2029",
-      "name": "Integris Medtech",
-      "category": "Mainboard",
-      "exchange": "IPO",
-      "status": "Upcoming",
-      "gmp": 26,
-      "gmpPercent": 5.5,
-      "price": 473,
-      "lot": 31,
-      "ipoSize": "₹1112.60 Cr",
-      "open": "2026-12-04",
-      "close": "2026-12-08",
-      "listing": "2026-12-11",
-      "openDisplay": "4-Dec",
-      "closeDisplay": "8-Dec",
-      "url": "https://www.investorgain.com/gmp/integris-medtech-ipo/2029/",
-      "updatedOn": "3-Dec 23:37"
-    },
-    {
-      "id": "2332",
-      "name": "Tmc Transformers (India)",
-      "category": "Mainboard",
-      "exchange": "IPO",
-      "status": "Upcoming",
-      "gmp": 35,
-      "gmpPercent": 5.45,
-      "price": 642,
-      "lot": 23,
-      "ipoSize": "₹550.00 Cr",
-      "open": "2026-12-04",
-      "close": "2026-12-08",
-      "listing": "2026-12-11",
-      "openDisplay": "4-Dec",
-      "closeDisplay": "8-Dec",
-      "url": "https://www.investorgain.com/gmp/tmc-transformers-india-ipo/2332/",
-      "updatedOn": "3-Dec 23:37"
+      "updatedOn": "4-Dec 9:02"
     },
     {
       "id": "2300",
@@ -191,7 +229,7 @@
       "openDisplay": "7-Dec",
       "closeDisplay": "9-Dec",
       "url": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/",
-      "updatedOn": "3-Dec 23:37"
+      "updatedOn": "4-Dec 9:02"
     },
     {
       "id": "1797",
@@ -210,26 +248,26 @@
       "openDisplay": "7-Dec",
       "closeDisplay": "9-Dec",
       "url": "https://www.investorgain.com/gmp/shreyas-fabtech-ipo/1797/",
-      "updatedOn": "3-Dec 23:37"
+      "updatedOn": "4-Dec 9:02"
     },
     {
-      "id": "2065",
-      "name": "Travelstack Tech",
+      "id": "1614",
+      "name": "Veritas Finance",
       "category": "Mainboard",
       "exchange": "IPO",
       "status": "Upcoming",
-      "gmp": 2,
-      "gmpPercent": 1.14,
-      "price": 175,
-      "lot": 85,
-      "ipoSize": "₹662.65 Cr",
-      "open": "2026-12-04",
-      "close": "2026-12-08",
-      "listing": "2026-12-11",
-      "openDisplay": "4-Dec",
-      "closeDisplay": "8-Dec",
-      "url": "https://www.investorgain.com/gmp/travelstack-tech-ipo/2065/",
-      "updatedOn": "3-Dec 23:37"
+      "gmp": null,
+      "gmpPercent": null,
+      "price": 351,
+      "lot": 42,
+      "ipoSize": "₹1183.57 Cr",
+      "open": "2026-12-09",
+      "close": "2026-12-11",
+      "listing": "2026-12-16",
+      "openDisplay": "9-Dec",
+      "closeDisplay": "11-Dec",
+      "url": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/",
+      "updatedOn": "4-Dec 8:59"
     },
     {
       "id": "2391",
@@ -248,7 +286,7 @@
       "openDisplay": "9-Dec",
       "closeDisplay": "11-Dec",
       "url": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/",
-      "updatedOn": "3-Dec 23:29"
+      "updatedOn": "4-Dec 8:54"
     },
     {
       "id": "2051",
@@ -258,16 +296,16 @@
       "status": "Upcoming",
       "gmp": null,
       "gmpPercent": null,
-      "price": null,
-      "lot": null,
-      "ipoSize": "",
+      "price": 130,
+      "lot": 115,
+      "ipoSize": "₹1494.05 Cr",
       "open": "2026-12-09",
       "close": "2026-12-11",
       "listing": "2026-12-16",
       "openDisplay": "9-Dec",
       "closeDisplay": "11-Dec",
       "url": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
-      "updatedOn": "3-Dec 5:55"
+      "updatedOn": "4-Dec 8:55"
     },
     {
       "id": "2068",
@@ -286,7 +324,7 @@
       "openDisplay": "8-Dec",
       "closeDisplay": "10-Dec",
       "url": "https://www.investorgain.com/gmp/mother-agri-food-ipo/2068/",
-      "updatedOn": "3-Dec 23:28"
+      "updatedOn": "4-Dec 8:55"
     },
     {
       "id": "2258",
@@ -305,26 +343,7 @@
       "openDisplay": "7-Dec",
       "closeDisplay": "9-Dec",
       "url": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/",
-      "updatedOn": "3-Dec 23:32"
-    },
-    {
-      "id": "2386",
-      "name": "Shree Balajee Tapes & Packaging",
-      "category": "SME",
-      "exchange": "NSE SME",
-      "status": "Upcoming",
-      "gmp": null,
-      "gmpPercent": null,
-      "price": 114,
-      "lot": 1200,
-      "ipoSize": "₹16.54 Cr",
-      "open": "2026-12-04",
-      "close": "2026-12-08",
-      "listing": "2026-12-11",
-      "openDisplay": "4-Dec",
-      "closeDisplay": "8-Dec",
-      "url": "https://www.investorgain.com/gmp/shree-balajee-tapes-packaging-ipo/2386/",
-      "updatedOn": "3-Dec 23:33"
+      "updatedOn": "4-Dec 8:59"
     },
     {
       "id": "1818",
@@ -344,25 +363,6 @@
       "closeDisplay": "23-Nov<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 40</b></small>",
       "url": "https://www.investorgain.com/gmp/watrana-rentals-ipo/1818/",
       "updatedOn": "27-Nov 9:37"
-    },
-    {
-      "id": "2067",
-      "name": "Crystal Crop Protection",
-      "category": "Mainboard",
-      "exchange": "IPO",
-      "status": "Listed",
-      "gmp": 17,
-      "gmpPercent": 6.25,
-      "price": 272,
-      "lot": 55,
-      "ipoSize": "₹455.72 Cr",
-      "open": "2026-11-18",
-      "close": "2026-11-20",
-      "listing": "2026-11-26",
-      "openDisplay": "18-Nov<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 18</b></small>",
-      "closeDisplay": "20-Nov<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 14.5</b></small>",
-      "url": "https://www.investorgain.com/gmp/crystal-crop-protection-ipo/2067/",
-      "updatedOn": "26-Nov 9:37"
     },
     {
       "id": "1810",
@@ -422,6 +422,25 @@
       "updatedOn": "27-Nov 9:37"
     },
     {
+      "id": "2316",
+      "name": "Airpro Technology",
+      "category": "SME",
+      "exchange": "NSE SME",
+      "status": "Listed",
+      "gmp": null,
+      "gmpPercent": null,
+      "price": 99,
+      "lot": 1200,
+      "ipoSize": "₹35.64 Cr",
+      "open": "2026-11-27",
+      "close": "2026-12-01",
+      "listing": "2026-12-04",
+      "openDisplay": "27-Nov<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 3</b></small>",
+      "closeDisplay": "1-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 0</b></small>",
+      "url": "https://www.investorgain.com/gmp/airpro-technology-ipo/2316/",
+      "updatedOn": "4-Dec 9:02"
+    },
+    {
       "id": "2290",
       "name": "Matangi Rubber",
       "category": "Mainboard",
@@ -438,7 +457,7 @@
       "openDisplay": "1-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 34</b></small>",
       "closeDisplay": "3-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 30</b></small>",
       "url": "https://www.investorgain.com/gmp/matangi-rubber-ipo/2290/",
-      "updatedOn": "3-Dec 23:37"
+      "updatedOn": "4-Dec 9:02"
     },
     {
       "id": "2247",
@@ -457,26 +476,7 @@
       "openDisplay": "1-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 26</b></small>",
       "closeDisplay": "3-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 14</b></small>",
       "url": "https://www.investorgain.com/gmp/a-j-packaging-ipo/2247/",
-      "updatedOn": "3-Dec 23:37"
-    },
-    {
-      "id": "2316",
-      "name": "Airpro Technology",
-      "category": "SME",
-      "exchange": "NSE SME",
-      "status": "Closed",
-      "gmp": null,
-      "gmpPercent": null,
-      "price": 99,
-      "lot": 1200,
-      "ipoSize": "₹35.64 Cr",
-      "open": "2026-11-27",
-      "close": "2026-12-01",
-      "listing": "2026-12-04",
-      "openDisplay": "27-Nov<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 3</b></small>",
-      "closeDisplay": "1-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 0</b></small>",
-      "url": "https://www.investorgain.com/gmp/airpro-technology-ipo/2316/",
-      "updatedOn": "3-Dec 23:37"
+      "updatedOn": "4-Dec 9:02"
     }
   ]
 }

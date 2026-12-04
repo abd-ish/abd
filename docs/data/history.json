@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-04T01:21:48.336Z",
+  "updatedAt": "2026-12-04T03:55:48.345Z",
   "ipos": {
+    "1614": {
+      "name": "Veritas Finance",
+      "category": "Mainboard",
+      "close": "2026-12-11",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
+    },
     "1797": {
       "name": "Shreyas Fabtech",
       "category": "SME",
@@ -64,7 +73,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": 5.5,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "2051": {
       "name": "InCred Holdings",
@@ -113,7 +122,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": 1.14,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "2068": {
       "name": "Mother Agri Food",
@@ -217,7 +226,7 @@
       ],
       "alertedAbove": true,
       "lastGmpPercent": 27.69,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "2237": {
       "name": "Gujarat Victory Forging",
@@ -456,7 +465,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closed"
+      "status": "Listed"
     },
     "2332": {
       "name": "Tmc Transformers (India)",
@@ -491,7 +500,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": 5.45,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "2340": {
       "name": "Swara Baby Products",
@@ -551,7 +560,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": 0.45,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "2365": {
       "name": "Encube Ethicals",
@@ -635,7 +644,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "2391": {
       "name": "Aditya Creative Ornaments",
