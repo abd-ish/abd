@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:15:07.335Z",
+  "updatedAt": "2026-12-05T11:31:22.168Z",
   "ipos": {
     "1614": {
       "name": "Veritas Finance",
@@ -104,10 +104,15 @@
           "t": "2026-12-05T08:15:07.335Z",
           "gmp": 14,
           "gmpPercent": 3.07
+        },
+        {
+          "t": "2026-12-05T11:31:22.168Z",
+          "gmp": 14,
+          "gmpPercent": 2.96
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 3.07,
+      "lastGmpPercent": 2.96,
       "status": "Open"
     },
     "2051": {
@@ -149,10 +154,15 @@
           "t": "2026-12-05T08:15:07.335Z",
           "gmp": 8,
           "gmpPercent": 3.6
+        },
+        {
+          "t": "2026-12-05T11:31:22.168Z",
+          "gmp": 4,
+          "gmpPercent": 1.8
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 3.6,
+      "lastGmpPercent": 1.8,
       "status": "Upcoming"
     },
     "2065": {
@@ -228,10 +238,15 @@
           "t": "2026-12-05T08:15:07.335Z",
           "gmp": 30,
           "gmpPercent": 12.5
+        },
+        {
+          "t": "2026-12-05T11:31:22.168Z",
+          "gmp": 29,
+          "gmpPercent": 12.08
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 12.5,
+      "lastGmpPercent": 12.08,
       "status": "Upcoming"
     },
     "2232": {
@@ -343,10 +358,15 @@
           "t": "2026-12-05T08:15:07.335Z",
           "gmp": 18,
           "gmpPercent": 11.84
+        },
+        {
+          "t": "2026-12-05T11:31:22.168Z",
+          "gmp": 17,
+          "gmpPercent": 11.18
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 11.84,
+      "lastGmpPercent": 11.18,
       "status": "Upcoming"
     },
     "2247": {
@@ -428,10 +448,15 @@
           "t": "2026-12-05T08:15:07.335Z",
           "gmp": 8,
           "gmpPercent": 4.44
+        },
+        {
+          "t": "2026-12-05T11:31:22.168Z",
+          "gmp": 7,
+          "gmpPercent": 3.89
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 4.44,
+      "lastGmpPercent": 3.89,
       "status": "Closed"
     },
     "2258": {
@@ -523,10 +548,15 @@
           "t": "2026-12-05T08:15:07.335Z",
           "gmp": 22,
           "gmpPercent": 12.79
+        },
+        {
+          "t": "2026-12-05T11:31:22.168Z",
+          "gmp": 17,
+          "gmpPercent": 9.88
         }
       ],
-      "alertedAbove": true,
-      "lastGmpPercent": 12.79,
+      "alertedAbove": false,
+      "lastGmpPercent": 9.88,
       "status": "Closed"
     },
     "2300": {
@@ -693,10 +723,15 @@
           "t": "2026-12-05T08:15:07.335Z",
           "gmp": 225,
           "gmpPercent": 34.25
+        },
+        {
+          "t": "2026-12-05T11:31:22.168Z",
+          "gmp": 226,
+          "gmpPercent": 34.4
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 34.25,
+      "lastGmpPercent": 34.4,
       "status": "Open"
     },
     "2384": {
