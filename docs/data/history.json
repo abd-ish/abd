@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:31:22.168Z",
+  "updatedAt": "2026-12-06T07:59:50.373Z",
   "ipos": {
     "1614": {
       "name": "Veritas Finance",
@@ -10,10 +10,15 @@
           "t": "2026-12-05T08:15:07.335Z",
           "gmp": 7,
           "gmpPercent": 1.99
+        },
+        {
+          "t": "2026-12-06T07:59:50.373Z",
+          "gmp": 5,
+          "gmpPercent": 1.42
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 1.99,
+      "lastGmpPercent": 1.42,
       "status": "Upcoming"
     },
     "1797": {
@@ -45,10 +50,24 @@
           "t": "2026-12-05T08:15:07.335Z",
           "gmp": 2,
           "gmpPercent": 2.86
+        },
+        {
+          "t": "2026-12-06T07:59:50.373Z",
+          "gmp": 2,
+          "gmpPercent": 2.86
         }
       ],
       "alertedAbove": false,
       "lastGmpPercent": 2.86,
+      "status": "Upcoming"
+    },
+    "1929": {
+      "name": "Lalbaba Engineering",
+      "category": "Mainboard",
+      "close": "2026-12-14",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
       "status": "Upcoming"
     },
     "1976": {
@@ -109,6 +128,11 @@
           "t": "2026-12-05T11:31:22.168Z",
           "gmp": 14,
           "gmpPercent": 2.96
+        },
+        {
+          "t": "2026-12-06T07:59:50.373Z",
+          "gmp": 14,
+          "gmpPercent": 2.96
         }
       ],
       "alertedAbove": false,
@@ -129,10 +153,15 @@
           "t": "2026-12-05T08:15:07.335Z",
           "gmp": 3,
           "gmpPercent": 2.31
+        },
+        {
+          "t": "2026-12-06T07:59:50.373Z",
+          "gmp": 2,
+          "gmpPercent": 1.92
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 2.31,
+      "lastGmpPercent": 1.92,
       "status": "Upcoming"
     },
     "2053": {
@@ -157,6 +186,11 @@
         },
         {
           "t": "2026-12-05T11:31:22.168Z",
+          "gmp": 4,
+          "gmpPercent": 1.8
+        },
+        {
+          "t": "2026-12-06T07:59:50.373Z",
           "gmp": 4,
           "gmpPercent": 1.8
         }
@@ -192,6 +226,11 @@
         },
         {
           "t": "2026-12-05T08:15:07.335Z",
+          "gmp": 2,
+          "gmpPercent": 1.43
+        },
+        {
+          "t": "2026-12-06T07:59:50.373Z",
           "gmp": 2,
           "gmpPercent": 1.43
         }
@@ -241,6 +280,11 @@
         },
         {
           "t": "2026-12-05T11:31:22.168Z",
+          "gmp": 29,
+          "gmpPercent": 12.08
+        },
+        {
+          "t": "2026-12-06T07:59:50.373Z",
           "gmp": 29,
           "gmpPercent": 12.08
         }
@@ -323,6 +367,11 @@
           "t": "2026-12-05T08:15:07.335Z",
           "gmp": 18,
           "gmpPercent": 27.69
+        },
+        {
+          "t": "2026-12-06T07:59:50.373Z",
+          "gmp": 18,
+          "gmpPercent": 27.69
         }
       ],
       "alertedAbove": true,
@@ -361,6 +410,11 @@
         },
         {
           "t": "2026-12-05T11:31:22.168Z",
+          "gmp": 17,
+          "gmpPercent": 11.18
+        },
+        {
+          "t": "2026-12-06T07:59:50.373Z",
           "gmp": 17,
           "gmpPercent": 11.18
         }
@@ -453,10 +507,15 @@
           "t": "2026-12-05T11:31:22.168Z",
           "gmp": 7,
           "gmpPercent": 3.89
+        },
+        {
+          "t": "2026-12-06T07:59:50.373Z",
+          "gmp": 8,
+          "gmpPercent": 4.44
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 3.89,
+      "lastGmpPercent": 4.44,
       "status": "Closed"
     },
     "2258": {
@@ -468,10 +527,15 @@
           "t": "2026-12-05T08:15:07.335Z",
           "gmp": 4,
           "gmpPercent": 4.94
+        },
+        {
+          "t": "2026-12-06T07:59:50.373Z",
+          "gmp": 8,
+          "gmpPercent": 9.88
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 4.94,
+      "lastGmpPercent": 9.88,
       "status": "Upcoming"
     },
     "2290": {
@@ -553,6 +617,11 @@
           "t": "2026-12-05T11:31:22.168Z",
           "gmp": 17,
           "gmpPercent": 9.88
+        },
+        {
+          "t": "2026-12-06T07:59:50.373Z",
+          "gmp": 17,
+          "gmpPercent": 9.88
         }
       ],
       "alertedAbove": false,
@@ -570,6 +639,15 @@
           "gmpPercent": 4.55
         }
       ],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
+    },
+    "2319": {
+      "name": "Social Worth Technologies",
+      "category": "Mainboard",
+      "close": "2026-12-14",
+      "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
       "status": "Upcoming"
@@ -613,10 +691,15 @@
           "t": "2026-12-05T08:15:07.335Z",
           "gmp": 31,
           "gmpPercent": 4.91
+        },
+        {
+          "t": "2026-12-06T07:59:50.373Z",
+          "gmp": 32,
+          "gmpPercent": 4.98
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 4.91,
+      "lastGmpPercent": 4.98,
       "status": "Open"
     },
     "2340": {
@@ -678,10 +761,15 @@
           "t": "2026-12-05T08:15:07.335Z",
           "gmp": 0,
           "gmpPercent": 0.81
+        },
+        {
+          "t": "2026-12-06T07:59:50.373Z",
+          "gmp": 1,
+          "gmpPercent": 0.9
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.81,
+      "lastGmpPercent": 0.9,
       "status": "Closed"
     },
     "2365": {
@@ -728,10 +816,15 @@
           "t": "2026-12-05T11:31:22.168Z",
           "gmp": 226,
           "gmpPercent": 34.4
+        },
+        {
+          "t": "2026-12-06T07:59:50.373Z",
+          "gmp": 229,
+          "gmpPercent": 34.86
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 34.4,
+      "lastGmpPercent": 34.86,
       "status": "Open"
     },
     "2384": {
@@ -771,6 +864,11 @@
         },
         {
           "t": "2026-12-05T08:15:07.335Z",
+          "gmp": 3,
+          "gmpPercent": 3.33
+        },
+        {
+          "t": "2026-12-06T07:59:50.373Z",
           "gmp": 3,
           "gmpPercent": 3.33
         }
