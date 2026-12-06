@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:59:50.373Z",
+  "updatedAt": "2026-12-06T11:25:59.827Z",
   "ipos": {
     "1614": {
       "name": "Veritas Finance",
@@ -512,10 +512,15 @@
           "t": "2026-12-06T07:59:50.373Z",
           "gmp": 8,
           "gmpPercent": 4.44
+        },
+        {
+          "t": "2026-12-06T11:25:59.827Z",
+          "gmp": 10,
+          "gmpPercent": 5.56
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 4.44,
+      "lastGmpPercent": 5.56,
       "status": "Closed"
     },
     "2258": {
@@ -622,10 +627,15 @@
           "t": "2026-12-06T07:59:50.373Z",
           "gmp": 17,
           "gmpPercent": 9.88
+        },
+        {
+          "t": "2026-12-06T11:25:59.827Z",
+          "gmp": 16,
+          "gmpPercent": 9.3
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 9.88,
+      "lastGmpPercent": 9.3,
       "status": "Closed"
     },
     "2300": {
@@ -821,10 +831,15 @@
           "t": "2026-12-06T07:59:50.373Z",
           "gmp": 229,
           "gmpPercent": 34.86
+        },
+        {
+          "t": "2026-12-06T11:25:59.827Z",
+          "gmp": 220,
+          "gmpPercent": 33.49
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 34.86,
+      "lastGmpPercent": 33.49,
       "status": "Open"
     },
     "2384": {
