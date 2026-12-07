@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:25:59.827Z",
+  "updatedAt": "2026-12-07T08:47:24.144Z",
   "ipos": {
     "1614": {
       "name": "Veritas Finance",
@@ -13,6 +13,11 @@
         },
         {
           "t": "2026-12-06T07:59:50.373Z",
+          "gmp": 5,
+          "gmpPercent": 1.42
+        },
+        {
+          "t": "2026-12-07T08:47:24.144Z",
           "gmp": 5,
           "gmpPercent": 1.42
         }
@@ -55,19 +60,30 @@
           "t": "2026-12-06T07:59:50.373Z",
           "gmp": 2,
           "gmpPercent": 2.86
+        },
+        {
+          "t": "2026-12-07T08:47:24.144Z",
+          "gmp": 3,
+          "gmpPercent": 4.29
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 2.86,
-      "status": "Upcoming"
+      "lastGmpPercent": 4.29,
+      "status": "Open"
     },
     "1929": {
       "name": "Lalbaba Engineering",
       "category": "Mainboard",
       "close": "2026-12-14",
-      "series": [],
+      "series": [
+        {
+          "t": "2026-12-07T08:47:24.144Z",
+          "gmp": 26,
+          "gmpPercent": 6.16
+        }
+      ],
       "alertedAbove": false,
-      "lastGmpPercent": null,
+      "lastGmpPercent": 6.16,
       "status": "Upcoming"
     },
     "1976": {
@@ -133,10 +149,15 @@
           "t": "2026-12-06T07:59:50.373Z",
           "gmp": 14,
           "gmpPercent": 2.96
+        },
+        {
+          "t": "2026-12-07T08:47:24.144Z",
+          "gmp": 13,
+          "gmpPercent": 2.75
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 2.96,
+      "lastGmpPercent": 2.75,
       "status": "Open"
     },
     "2051": {
@@ -156,6 +177,11 @@
         },
         {
           "t": "2026-12-06T07:59:50.373Z",
+          "gmp": 2,
+          "gmpPercent": 1.92
+        },
+        {
+          "t": "2026-12-07T08:47:24.144Z",
           "gmp": 2,
           "gmpPercent": 1.92
         }
@@ -191,6 +217,11 @@
         },
         {
           "t": "2026-12-06T07:59:50.373Z",
+          "gmp": 4,
+          "gmpPercent": 1.8
+        },
+        {
+          "t": "2026-12-07T08:47:24.144Z",
           "gmp": 4,
           "gmpPercent": 1.8
         }
@@ -236,7 +267,7 @@
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 1.43,
+      "lastGmpPercent": null,
       "status": "Open"
     },
     "2068": {
@@ -287,10 +318,30 @@
           "t": "2026-12-06T07:59:50.373Z",
           "gmp": 29,
           "gmpPercent": 12.08
+        },
+        {
+          "t": "2026-12-07T08:47:24.144Z",
+          "gmp": 28,
+          "gmpPercent": 11.88
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 12.08,
+      "lastGmpPercent": 11.88,
+      "status": "Upcoming"
+    },
+    "2095": {
+      "name": "OYO",
+      "category": "Mainboard",
+      "close": "2026-12-15",
+      "series": [
+        {
+          "t": "2026-12-07T08:47:24.144Z",
+          "gmp": 0,
+          "gmpPercent": 7.31
+        }
+      ],
+      "alertedAbove": false,
+      "lastGmpPercent": 7.31,
       "status": "Upcoming"
     },
     "2232": {
@@ -372,10 +423,15 @@
           "t": "2026-12-06T07:59:50.373Z",
           "gmp": 18,
           "gmpPercent": 27.69
+        },
+        {
+          "t": "2026-12-07T08:47:24.144Z",
+          "gmp": 16,
+          "gmpPercent": 24.62
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 27.69,
+      "lastGmpPercent": 24.62,
       "status": "Closed"
     },
     "2237": {
@@ -417,111 +473,16 @@
           "t": "2026-12-06T07:59:50.373Z",
           "gmp": 17,
           "gmpPercent": 11.18
-        }
-      ],
-      "alertedAbove": true,
-      "lastGmpPercent": 11.18,
-      "status": "Upcoming"
-    },
-    "2247": {
-      "name": "A J Packaging",
-      "category": "SME",
-      "close": "2026-12-03",
-      "series": [
-        {
-          "t": "2026-11-23T08:01:23.927Z",
-          "gmp": 20,
-          "gmpPercent": 11.11
         },
         {
-          "t": "2026-11-24T10:17:09.550Z",
-          "gmp": 20,
-          "gmpPercent": 11.11
-        },
-        {
-          "t": "2026-11-25T08:59:23.191Z",
-          "gmp": 18,
-          "gmpPercent": 10
-        },
-        {
-          "t": "2026-11-25T12:10:22.025Z",
-          "gmp": 24,
-          "gmpPercent": 13.33
-        },
-        {
-          "t": "2026-11-26T08:46:20.158Z",
-          "gmp": 24,
-          "gmpPercent": 13.33
-        },
-        {
-          "t": "2026-11-27T08:57:07.430Z",
-          "gmp": 24,
-          "gmpPercent": 13.33
-        },
-        {
-          "t": "2026-11-28T08:17:43.132Z",
-          "gmp": 24,
-          "gmpPercent": 13.33
-        },
-        {
-          "t": "2026-11-29T07:50:55.097Z",
-          "gmp": 24,
-          "gmpPercent": 13.33
-        },
-        {
-          "t": "2026-11-30T08:52:39.737Z",
-          "gmp": 20,
-          "gmpPercent": 11.11
-        },
-        {
-          "t": "2026-12-01T16:29:08.887Z",
-          "gmp": 26,
-          "gmpPercent": 14.44
-        },
-        {
-          "t": "2026-12-02T21:54:54.575Z",
-          "gmp": 21,
-          "gmpPercent": 11.67
-        },
-        {
-          "t": "2026-12-03T01:40:00.716Z",
-          "gmp": 21,
-          "gmpPercent": 11.67
-        },
-        {
-          "t": "2026-12-04T01:21:48.336Z",
-          "gmp": 14,
-          "gmpPercent": 7.78
-        },
-        {
-          "t": "2026-12-04T14:23:01.552Z",
-          "gmp": 10,
-          "gmpPercent": 5.56
-        },
-        {
-          "t": "2026-12-05T08:15:07.335Z",
-          "gmp": 8,
-          "gmpPercent": 4.44
-        },
-        {
-          "t": "2026-12-05T11:31:22.168Z",
-          "gmp": 7,
-          "gmpPercent": 3.89
-        },
-        {
-          "t": "2026-12-06T07:59:50.373Z",
-          "gmp": 8,
-          "gmpPercent": 4.44
-        },
-        {
-          "t": "2026-12-06T11:25:59.827Z",
-          "gmp": 10,
-          "gmpPercent": 5.56
+          "t": "2026-12-07T08:47:24.144Z",
+          "gmp": 13,
+          "gmpPercent": 8.55
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 5.56,
-      "status": "Closed"
+      "lastGmpPercent": 8.55,
+      "status": "Open"
     },
     "2258": {
       "name": "Yogiraj Powertech",
@@ -537,106 +498,16 @@
           "t": "2026-12-06T07:59:50.373Z",
           "gmp": 8,
           "gmpPercent": 9.88
+        },
+        {
+          "t": "2026-12-07T08:47:24.144Z",
+          "gmp": 8,
+          "gmpPercent": 9.88
         }
       ],
       "alertedAbove": false,
       "lastGmpPercent": 9.88,
-      "status": "Upcoming"
-    },
-    "2290": {
-      "name": "Matangi Rubber",
-      "category": "Mainboard",
-      "close": "2026-12-03",
-      "series": [
-        {
-          "t": "2026-11-23T11:51:19.479Z",
-          "gmp": 21,
-          "gmpPercent": 12.21
-        },
-        {
-          "t": "2026-11-24T10:17:09.550Z",
-          "gmp": 21,
-          "gmpPercent": 12.5
-        },
-        {
-          "t": "2026-11-25T08:59:23.191Z",
-          "gmp": 21,
-          "gmpPercent": 12.5
-        },
-        {
-          "t": "2026-11-26T08:46:20.158Z",
-          "gmp": 27,
-          "gmpPercent": 15.7
-        },
-        {
-          "t": "2026-11-27T08:57:07.430Z",
-          "gmp": 31,
-          "gmpPercent": 18.02
-        },
-        {
-          "t": "2026-11-28T08:17:43.132Z",
-          "gmp": 30,
-          "gmpPercent": 17.44
-        },
-        {
-          "t": "2026-11-29T07:50:55.097Z",
-          "gmp": 30,
-          "gmpPercent": 17.44
-        },
-        {
-          "t": "2026-11-30T08:52:39.737Z",
-          "gmp": 29,
-          "gmpPercent": 16.86
-        },
-        {
-          "t": "2026-11-30T12:58:50.263Z",
-          "gmp": 28,
-          "gmpPercent": 16.28
-        },
-        {
-          "t": "2026-12-01T16:29:08.887Z",
-          "gmp": 34,
-          "gmpPercent": 19.77
-        },
-        {
-          "t": "2026-12-02T21:54:54.575Z",
-          "gmp": 38,
-          "gmpPercent": 22.09
-        },
-        {
-          "t": "2026-12-03T01:40:00.716Z",
-          "gmp": 38,
-          "gmpPercent": 22.09
-        },
-        {
-          "t": "2026-12-04T01:21:48.336Z",
-          "gmp": 30,
-          "gmpPercent": 17.44
-        },
-        {
-          "t": "2026-12-05T08:15:07.335Z",
-          "gmp": 22,
-          "gmpPercent": 12.79
-        },
-        {
-          "t": "2026-12-05T11:31:22.168Z",
-          "gmp": 17,
-          "gmpPercent": 9.88
-        },
-        {
-          "t": "2026-12-06T07:59:50.373Z",
-          "gmp": 17,
-          "gmpPercent": 9.88
-        },
-        {
-          "t": "2026-12-06T11:25:59.827Z",
-          "gmp": 16,
-          "gmpPercent": 9.3
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": 9.3,
-      "status": "Closed"
+      "status": "Open"
     },
     "2300": {
       "name": "Cloud Interiors",
@@ -651,7 +522,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "2319": {
       "name": "Social Worth Technologies",
@@ -706,10 +577,15 @@
           "t": "2026-12-06T07:59:50.373Z",
           "gmp": 32,
           "gmpPercent": 4.98
+        },
+        {
+          "t": "2026-12-07T08:47:24.144Z",
+          "gmp": 29,
+          "gmpPercent": 4.52
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 4.98,
+      "lastGmpPercent": 4.52,
       "status": "Open"
     },
     "2340": {
@@ -776,6 +652,11 @@
           "t": "2026-12-06T07:59:50.373Z",
           "gmp": 1,
           "gmpPercent": 0.9
+        },
+        {
+          "t": "2026-12-07T08:47:24.144Z",
+          "gmp": 1,
+          "gmpPercent": 0.9
         }
       ],
       "alertedAbove": false,
@@ -836,11 +717,25 @@
           "t": "2026-12-06T11:25:59.827Z",
           "gmp": 220,
           "gmpPercent": 33.49
+        },
+        {
+          "t": "2026-12-07T08:47:24.144Z",
+          "gmp": 230,
+          "gmpPercent": 35.01
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 33.49,
-      "status": "Open"
+      "lastGmpPercent": 35.01,
+      "status": "Closing Today"
+    },
+    "2381": {
+      "name": "Atomberg Technologies",
+      "category": "Mainboard",
+      "close": "2026-12-15",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
     },
     "2384": {
       "name": "Vishwas Refoils & Consumer",
@@ -886,11 +781,16 @@
           "t": "2026-12-06T07:59:50.373Z",
           "gmp": 3,
           "gmpPercent": 3.33
+        },
+        {
+          "t": "2026-12-07T08:47:24.144Z",
+          "gmp": 1,
+          "gmpPercent": 1.11
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 3.33,
-      "status": "Open"
+      "lastGmpPercent": 1.11,
+      "status": "Closing Today"
     },
     "2386": {
       "name": "Shree Balajee Tapes & Packaging",
