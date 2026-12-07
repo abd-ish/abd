@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:47:24.144Z",
+  "updatedAt": "2026-12-07T12:43:59.175Z",
   "ipos": {
     "1614": {
       "name": "Veritas Finance",
@@ -80,10 +80,15 @@
           "t": "2026-12-07T08:47:24.144Z",
           "gmp": 26,
           "gmpPercent": 6.16
+        },
+        {
+          "t": "2026-12-07T12:43:59.175Z",
+          "gmp": 25,
+          "gmpPercent": 5.92
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 6.16,
+      "lastGmpPercent": 5.92,
       "status": "Upcoming"
     },
     "1976": {
@@ -154,10 +159,15 @@
           "t": "2026-12-07T08:47:24.144Z",
           "gmp": 13,
           "gmpPercent": 2.75
+        },
+        {
+          "t": "2026-12-07T12:43:59.175Z",
+          "gmp": 7,
+          "gmpPercent": 1.48
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 2.75,
+      "lastGmpPercent": 1.48,
       "status": "Open"
     },
     "2051": {
@@ -224,10 +234,15 @@
           "t": "2026-12-07T08:47:24.144Z",
           "gmp": 4,
           "gmpPercent": 1.8
+        },
+        {
+          "t": "2026-12-07T12:43:59.175Z",
+          "gmp": 5,
+          "gmpPercent": 2.25
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 1.8,
+      "lastGmpPercent": 2.25,
       "status": "Upcoming"
     },
     "2065": {
@@ -338,10 +353,15 @@
           "t": "2026-12-07T08:47:24.144Z",
           "gmp": 0,
           "gmpPercent": 7.31
+        },
+        {
+          "t": "2026-12-07T12:43:59.175Z",
+          "gmp": 0,
+          "gmpPercent": 3.85
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 7.31,
+      "lastGmpPercent": 3.85,
       "status": "Upcoming"
     },
     "2232": {
@@ -428,10 +448,15 @@
           "t": "2026-12-07T08:47:24.144Z",
           "gmp": 16,
           "gmpPercent": 24.62
+        },
+        {
+          "t": "2026-12-07T12:43:59.175Z",
+          "gmp": 17,
+          "gmpPercent": 26.15
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 24.62,
+      "lastGmpPercent": 26.15,
       "status": "Closed"
     },
     "2237": {
@@ -528,9 +553,15 @@
       "name": "Social Worth Technologies",
       "category": "Mainboard",
       "close": "2026-12-14",
-      "series": [],
+      "series": [
+        {
+          "t": "2026-12-07T12:43:59.175Z",
+          "gmp": 8,
+          "gmpPercent": 4.75
+        }
+      ],
       "alertedAbove": false,
-      "lastGmpPercent": null,
+      "lastGmpPercent": 4.75,
       "status": "Upcoming"
     },
     "2332": {
@@ -582,10 +613,15 @@
           "t": "2026-12-07T08:47:24.144Z",
           "gmp": 29,
           "gmpPercent": 4.52
+        },
+        {
+          "t": "2026-12-07T12:43:59.175Z",
+          "gmp": 27,
+          "gmpPercent": 4.21
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 4.52,
+      "lastGmpPercent": 4.21,
       "status": "Open"
     },
     "2340": {
@@ -722,10 +758,15 @@
           "t": "2026-12-07T08:47:24.144Z",
           "gmp": 230,
           "gmpPercent": 35.01
+        },
+        {
+          "t": "2026-12-07T12:43:59.175Z",
+          "gmp": 234,
+          "gmpPercent": 35.62
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 35.01,
+      "lastGmpPercent": 35.62,
       "status": "Closing Today"
     },
     "2381": {
