@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:43:59.175Z",
+  "updatedAt": "2026-12-08T11:09:17.201Z",
   "ipos": {
     "1614": {
       "name": "Veritas Finance",
@@ -18,6 +18,11 @@
         },
         {
           "t": "2026-12-07T08:47:24.144Z",
+          "gmp": 5,
+          "gmpPercent": 1.42
+        },
+        {
+          "t": "2026-12-08T11:09:17.201Z",
           "gmp": 5,
           "gmpPercent": 1.42
         }
@@ -65,6 +70,11 @@
           "t": "2026-12-07T08:47:24.144Z",
           "gmp": 3,
           "gmpPercent": 4.29
+        },
+        {
+          "t": "2026-12-08T11:09:17.201Z",
+          "gmp": 3,
+          "gmpPercent": 4.29
         }
       ],
       "alertedAbove": false,
@@ -85,16 +95,30 @@
           "t": "2026-12-07T12:43:59.175Z",
           "gmp": 25,
           "gmpPercent": 5.92
+        },
+        {
+          "t": "2026-12-08T11:09:17.201Z",
+          "gmp": 34,
+          "gmpPercent": 8.06
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 5.92,
+      "lastGmpPercent": 8.06,
       "status": "Upcoming"
     },
     "1976": {
       "name": "Sobo Films Holdings",
       "category": "SME",
       "close": "2026-12-11",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
+    },
+    "2002": {
+      "name": "Govindah Nutrition",
+      "category": "SME",
+      "close": "2026-12-15",
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
@@ -164,11 +188,16 @@
           "t": "2026-12-07T12:43:59.175Z",
           "gmp": 7,
           "gmpPercent": 1.48
+        },
+        {
+          "t": "2026-12-08T11:09:17.201Z",
+          "gmp": 4,
+          "gmpPercent": 0.85
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 1.48,
-      "status": "Open"
+      "lastGmpPercent": 0.85,
+      "status": "Closing Today"
     },
     "2051": {
       "name": "InCred Holdings",
@@ -194,10 +223,15 @@
           "t": "2026-12-07T08:47:24.144Z",
           "gmp": 2,
           "gmpPercent": 1.92
+        },
+        {
+          "t": "2026-12-08T11:09:17.201Z",
+          "gmp": 2,
+          "gmpPercent": 1.54
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 1.92,
+      "lastGmpPercent": 1.54,
       "status": "Upcoming"
     },
     "2053": {
@@ -239,11 +273,16 @@
           "t": "2026-12-07T12:43:59.175Z",
           "gmp": 5,
           "gmpPercent": 2.25
+        },
+        {
+          "t": "2026-12-08T11:09:17.201Z",
+          "gmp": 5,
+          "gmpPercent": 2.25
         }
       ],
       "alertedAbove": false,
       "lastGmpPercent": 2.25,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "2065": {
       "name": "Travelstack Tech",
@@ -283,7 +322,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "2068": {
       "name": "Mother Agri Food",
@@ -292,7 +331,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "2086": {
       "name": "Mehta Hitech",
@@ -338,11 +377,16 @@
           "t": "2026-12-07T08:47:24.144Z",
           "gmp": 28,
           "gmpPercent": 11.88
+        },
+        {
+          "t": "2026-12-08T11:09:17.201Z",
+          "gmp": 25,
+          "gmpPercent": 10.42
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 11.88,
-      "status": "Upcoming"
+      "lastGmpPercent": 10.42,
+      "status": "Open"
     },
     "2095": {
       "name": "OYO",
@@ -358,106 +402,16 @@
           "t": "2026-12-07T12:43:59.175Z",
           "gmp": 0,
           "gmpPercent": 3.85
+        },
+        {
+          "t": "2026-12-08T11:09:17.201Z",
+          "gmp": 0,
+          "gmpPercent": 3.08
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 3.85,
+      "lastGmpPercent": 3.08,
       "status": "Upcoming"
-    },
-    "2232": {
-      "name": "Monomark Engineering",
-      "category": "Mainboard",
-      "close": "2026-12-04",
-      "series": [
-        {
-          "t": "2026-11-23T08:01:23.927Z",
-          "gmp": 23,
-          "gmpPercent": 0
-        },
-        {
-          "t": "2026-11-24T10:17:09.550Z",
-          "gmp": 23,
-          "gmpPercent": 0
-        },
-        {
-          "t": "2026-11-25T08:59:23.191Z",
-          "gmp": 21,
-          "gmpPercent": 32.31
-        },
-        {
-          "t": "2026-11-26T08:46:20.158Z",
-          "gmp": 24,
-          "gmpPercent": 36.92
-        },
-        {
-          "t": "2026-11-27T08:57:07.430Z",
-          "gmp": 20,
-          "gmpPercent": 30.77
-        },
-        {
-          "t": "2026-11-28T08:17:43.132Z",
-          "gmp": 20,
-          "gmpPercent": 30.77
-        },
-        {
-          "t": "2026-11-29T07:50:55.097Z",
-          "gmp": 18,
-          "gmpPercent": 27.69
-        },
-        {
-          "t": "2026-11-30T08:52:39.737Z",
-          "gmp": 17,
-          "gmpPercent": 26.15
-        },
-        {
-          "t": "2026-12-01T16:29:08.887Z",
-          "gmp": 15,
-          "gmpPercent": 23.08
-        },
-        {
-          "t": "2026-12-02T21:54:54.575Z",
-          "gmp": 18,
-          "gmpPercent": 27.69
-        },
-        {
-          "t": "2026-12-03T01:40:00.716Z",
-          "gmp": 18,
-          "gmpPercent": 27.69
-        },
-        {
-          "t": "2026-12-04T01:21:48.336Z",
-          "gmp": 18,
-          "gmpPercent": 27.69
-        },
-        {
-          "t": "2026-12-04T14:23:01.552Z",
-          "gmp": 20,
-          "gmpPercent": 30.77
-        },
-        {
-          "t": "2026-12-05T08:15:07.335Z",
-          "gmp": 18,
-          "gmpPercent": 27.69
-        },
-        {
-          "t": "2026-12-06T07:59:50.373Z",
-          "gmp": 18,
-          "gmpPercent": 27.69
-        },
-        {
-          "t": "2026-12-07T08:47:24.144Z",
-          "gmp": 16,
-          "gmpPercent": 24.62
-        },
-        {
-          "t": "2026-12-07T12:43:59.175Z",
-          "gmp": 17,
-          "gmpPercent": 26.15
-        }
-      ],
-      "alertedAbove": true,
-      "lastGmpPercent": 26.15,
-      "status": "Closed"
     },
     "2237": {
       "name": "Gujarat Victory Forging",
@@ -503,10 +457,15 @@
           "t": "2026-12-07T08:47:24.144Z",
           "gmp": 13,
           "gmpPercent": 8.55
+        },
+        {
+          "t": "2026-12-08T11:09:17.201Z",
+          "gmp": 6,
+          "gmpPercent": 3.95
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 8.55,
+      "lastGmpPercent": 3.95,
       "status": "Open"
     },
     "2258": {
@@ -528,10 +487,15 @@
           "t": "2026-12-07T08:47:24.144Z",
           "gmp": 8,
           "gmpPercent": 9.88
+        },
+        {
+          "t": "2026-12-08T11:09:17.201Z",
+          "gmp": 15,
+          "gmpPercent": 18.52
         }
       ],
-      "alertedAbove": false,
-      "lastGmpPercent": 9.88,
+      "alertedAbove": true,
+      "lastGmpPercent": 18.52,
       "status": "Open"
     },
     "2300": {
@@ -543,10 +507,15 @@
           "t": "2026-12-04T01:21:48.336Z",
           "gmp": 3,
           "gmpPercent": 4.55
+        },
+        {
+          "t": "2026-12-08T11:09:17.201Z",
+          "gmp": 3,
+          "gmpPercent": 4.55
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": null,
+      "lastGmpPercent": 4.55,
       "status": "Open"
     },
     "2319": {
@@ -558,10 +527,15 @@
           "t": "2026-12-07T12:43:59.175Z",
           "gmp": 8,
           "gmpPercent": 4.75
+        },
+        {
+          "t": "2026-12-08T11:09:17.201Z",
+          "gmp": 8,
+          "gmpPercent": 4.47
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 4.75,
+      "lastGmpPercent": 4.47,
       "status": "Upcoming"
     },
     "2332": {
@@ -618,86 +592,16 @@
           "t": "2026-12-07T12:43:59.175Z",
           "gmp": 27,
           "gmpPercent": 4.21
+        },
+        {
+          "t": "2026-12-08T11:09:17.201Z",
+          "gmp": 6,
+          "gmpPercent": 0.93
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 4.21,
-      "status": "Open"
-    },
-    "2340": {
-      "name": "Swara Baby Products",
-      "category": "Mainboard",
-      "close": "2026-12-04",
-      "series": [
-        {
-          "t": "2026-11-27T08:57:07.430Z",
-          "gmp": 7,
-          "gmpPercent": 6.31
-        },
-        {
-          "t": "2026-11-27T11:47:33.002Z",
-          "gmp": 3,
-          "gmpPercent": 2.7
-        },
-        {
-          "t": "2026-11-28T08:17:43.132Z",
-          "gmp": 3,
-          "gmpPercent": 2.7
-        },
-        {
-          "t": "2026-11-28T11:23:51.980Z",
-          "gmp": 1,
-          "gmpPercent": 1.35
-        },
-        {
-          "t": "2026-11-29T07:50:55.097Z",
-          "gmp": 1,
-          "gmpPercent": 1.35
-        },
-        {
-          "t": "2026-11-30T08:52:39.737Z",
-          "gmp": 1,
-          "gmpPercent": 1.35
-        },
-        {
-          "t": "2026-12-01T16:29:08.887Z",
-          "gmp": 1,
-          "gmpPercent": 0.9
-        },
-        {
-          "t": "2026-12-02T21:54:54.575Z",
-          "gmp": 0,
-          "gmpPercent": 0.59
-        },
-        {
-          "t": "2026-12-03T01:40:00.716Z",
-          "gmp": 0,
-          "gmpPercent": 0.59
-        },
-        {
-          "t": "2026-12-04T01:21:48.336Z",
-          "gmp": 0,
-          "gmpPercent": 0.45
-        },
-        {
-          "t": "2026-12-05T08:15:07.335Z",
-          "gmp": 0,
-          "gmpPercent": 0.81
-        },
-        {
-          "t": "2026-12-06T07:59:50.373Z",
-          "gmp": 1,
-          "gmpPercent": 0.9
-        },
-        {
-          "t": "2026-12-07T08:47:24.144Z",
-          "gmp": 1,
-          "gmpPercent": 0.9
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": 0.9,
-      "status": "Closed"
+      "lastGmpPercent": 0.93,
+      "status": "Closing Today"
     },
     "2365": {
       "name": "Encube Ethicals",
@@ -763,19 +667,39 @@
           "t": "2026-12-07T12:43:59.175Z",
           "gmp": 234,
           "gmpPercent": 35.62
+        },
+        {
+          "t": "2026-12-08T11:09:17.201Z",
+          "gmp": 235,
+          "gmpPercent": 35.77
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 35.62,
-      "status": "Closing Today"
+      "lastGmpPercent": 35.77,
+      "status": "Closed"
+    },
+    "2374": {
+      "name": "Svatantra Microfin",
+      "category": "Mainboard",
+      "close": "",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
     },
     "2381": {
       "name": "Atomberg Technologies",
       "category": "Mainboard",
       "close": "2026-12-15",
-      "series": [],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
+      "series": [
+        {
+          "t": "2026-12-08T11:09:17.201Z",
+          "gmp": 19,
+          "gmpPercent": 14.96
+        }
+      ],
+      "alertedAbove": true,
+      "lastGmpPercent": 14.96,
       "status": "Upcoming"
     },
     "2384": {
@@ -827,11 +751,16 @@
           "t": "2026-12-07T08:47:24.144Z",
           "gmp": 1,
           "gmpPercent": 1.11
+        },
+        {
+          "t": "2026-12-08T11:09:17.201Z",
+          "gmp": 1,
+          "gmpPercent": 1.11
         }
       ],
       "alertedAbove": false,
       "lastGmpPercent": 1.11,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "2386": {
       "name": "Shree Balajee Tapes & Packaging",
@@ -840,7 +769,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "2391": {
       "name": "Aditya Creative Ornaments",
