@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T13:57:50.538Z",
+  "updatedAt": "2026-12-09T11:52:03.384Z",
   "ipos": {
     "1614": {
       "name": "Veritas Finance",
@@ -25,11 +25,16 @@
           "t": "2026-12-08T11:09:17.201Z",
           "gmp": 5,
           "gmpPercent": 1.42
+        },
+        {
+          "t": "2026-12-09T11:52:03.384Z",
+          "gmp": 3,
+          "gmpPercent": 0.85
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 1.42,
-      "status": "Upcoming"
+      "lastGmpPercent": 0.85,
+      "status": "Open"
     },
     "1797": {
       "name": "Shreyas Fabtech",
@@ -75,11 +80,16 @@
           "t": "2026-12-08T11:09:17.201Z",
           "gmp": 3,
           "gmpPercent": 4.29
+        },
+        {
+          "t": "2026-12-09T11:52:03.384Z",
+          "gmp": 3,
+          "gmpPercent": 4.29
         }
       ],
       "alertedAbove": false,
       "lastGmpPercent": 4.29,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "1929": {
       "name": "Lalbaba Engineering",
@@ -105,20 +115,31 @@
           "t": "2026-12-08T13:57:50.538Z",
           "gmp": 42,
           "gmpPercent": 9.95
+        },
+        {
+          "t": "2026-12-09T11:52:03.384Z",
+          "gmp": 55,
+          "gmpPercent": 13.03
         }
       ],
-      "alertedAbove": false,
-      "lastGmpPercent": 9.95,
+      "alertedAbove": true,
+      "lastGmpPercent": 13.03,
       "status": "Upcoming"
     },
     "1976": {
       "name": "Sobo Films Holdings",
       "category": "SME",
       "close": "2026-12-11",
-      "series": [],
+      "series": [
+        {
+          "t": "2026-12-09T11:52:03.384Z",
+          "gmp": 7,
+          "gmpPercent": 8.64
+        }
+      ],
       "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Upcoming"
+      "lastGmpPercent": 8.64,
+      "status": "Open"
     },
     "2002": {
       "name": "Govindah Nutrition",
@@ -198,10 +219,15 @@
           "t": "2026-12-08T11:09:17.201Z",
           "gmp": 4,
           "gmpPercent": 0.85
+        },
+        {
+          "t": "2026-12-09T11:52:03.384Z",
+          "gmp": 3,
+          "gmpPercent": 0.63
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.85,
+      "lastGmpPercent": 0.63,
       "status": "Closed"
     },
     "2051": {
@@ -238,11 +264,16 @@
           "t": "2026-12-08T13:57:50.538Z",
           "gmp": 2,
           "gmpPercent": 1.92
+        },
+        {
+          "t": "2026-12-09T11:52:03.384Z",
+          "gmp": 2,
+          "gmpPercent": 1.54
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 1.92,
-      "status": "Upcoming"
+      "lastGmpPercent": 1.54,
+      "status": "Open"
     },
     "2053": {
       "name": "Milestone Gears",
@@ -286,6 +317,11 @@
         },
         {
           "t": "2026-12-08T11:09:17.201Z",
+          "gmp": 5,
+          "gmpPercent": 2.25
+        },
+        {
+          "t": "2026-12-09T11:52:03.384Z",
           "gmp": 5,
           "gmpPercent": 2.25
         }
@@ -392,10 +428,15 @@
           "t": "2026-12-08T11:09:17.201Z",
           "gmp": 25,
           "gmpPercent": 10.42
+        },
+        {
+          "t": "2026-12-09T11:52:03.384Z",
+          "gmp": 24,
+          "gmpPercent": 10
         }
       ],
-      "alertedAbove": true,
-      "lastGmpPercent": 10.42,
+      "alertedAbove": false,
+      "lastGmpPercent": 10,
       "status": "Open"
     },
     "2095": {
@@ -417,10 +458,15 @@
           "t": "2026-12-08T11:09:17.201Z",
           "gmp": 0,
           "gmpPercent": 3.08
+        },
+        {
+          "t": "2026-12-09T11:52:03.384Z",
+          "gmp": 0,
+          "gmpPercent": 1.92
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 3.08,
+      "lastGmpPercent": 1.92,
       "status": "Upcoming"
     },
     "2237": {
@@ -477,11 +523,16 @@
           "t": "2026-12-08T13:57:50.538Z",
           "gmp": 5,
           "gmpPercent": 3.62
+        },
+        {
+          "t": "2026-12-09T11:52:03.384Z",
+          "gmp": 1,
+          "gmpPercent": 0.66
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 3.62,
-      "status": "Open"
+      "lastGmpPercent": 0.66,
+      "status": "Closing Today"
     },
     "2258": {
       "name": "Yogiraj Powertech",
@@ -507,11 +558,16 @@
           "t": "2026-12-08T11:09:17.201Z",
           "gmp": 15,
           "gmpPercent": 18.52
+        },
+        {
+          "t": "2026-12-09T11:52:03.384Z",
+          "gmp": 1,
+          "gmpPercent": 1.23
         }
       ],
-      "alertedAbove": true,
-      "lastGmpPercent": 18.52,
-      "status": "Open"
+      "alertedAbove": false,
+      "lastGmpPercent": 1.23,
+      "status": "Closing Today"
     },
     "2300": {
       "name": "Cloud Interiors",
@@ -530,8 +586,8 @@
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 4.55,
-      "status": "Open"
+      "lastGmpPercent": null,
+      "status": "Closing Today"
     },
     "2319": {
       "name": "Social Worth Technologies",
@@ -550,6 +606,11 @@
         },
         {
           "t": "2026-12-08T13:57:50.538Z",
+          "gmp": 7,
+          "gmpPercent": 3.91
+        },
+        {
+          "t": "2026-12-09T11:52:03.384Z",
           "gmp": 7,
           "gmpPercent": 3.91
         }
@@ -620,6 +681,11 @@
         },
         {
           "t": "2026-12-08T13:57:50.538Z",
+          "gmp": 5,
+          "gmpPercent": 0.78
+        },
+        {
+          "t": "2026-12-09T11:52:03.384Z",
           "gmp": 5,
           "gmpPercent": 0.78
         }
@@ -702,10 +768,15 @@
           "t": "2026-12-08T13:57:50.538Z",
           "gmp": 225,
           "gmpPercent": 34.25
+        },
+        {
+          "t": "2026-12-09T11:52:03.384Z",
+          "gmp": 223,
+          "gmpPercent": 33.94
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 34.25,
+      "lastGmpPercent": 33.94,
       "status": "Closed"
     },
     "2374": {
@@ -731,10 +802,15 @@
           "t": "2026-12-08T13:57:50.538Z",
           "gmp": 24,
           "gmpPercent": 18.9
+        },
+        {
+          "t": "2026-12-09T11:52:03.384Z",
+          "gmp": 26,
+          "gmpPercent": 20.47
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 18.9,
+      "lastGmpPercent": 20.47,
       "status": "Upcoming"
     },
     "2384": {
@@ -791,6 +867,11 @@
           "t": "2026-12-08T11:09:17.201Z",
           "gmp": 1,
           "gmpPercent": 1.11
+        },
+        {
+          "t": "2026-12-09T11:52:03.384Z",
+          "gmp": 1,
+          "gmpPercent": 1.11
         }
       ],
       "alertedAbove": false,
@@ -810,10 +891,16 @@
       "name": "Aditya Creative Ornaments",
       "category": "SME",
       "close": "2026-12-11",
-      "series": [],
+      "series": [
+        {
+          "t": "2026-12-09T11:52:03.384Z",
+          "gmp": 2,
+          "gmpPercent": 1.89
+        }
+      ],
       "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Upcoming"
+      "lastGmpPercent": 1.89,
+      "status": "Open"
     }
   }
 }
