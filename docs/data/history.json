@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:52:03.384Z",
+  "updatedAt": "2026-12-09T15:58:16.734Z",
   "ipos": {
     "1614": {
       "name": "Veritas Finance",
@@ -89,7 +89,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": 4.29,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "1929": {
       "name": "Lalbaba Engineering",
@@ -120,10 +120,15 @@
           "t": "2026-12-09T11:52:03.384Z",
           "gmp": 55,
           "gmpPercent": 13.03
+        },
+        {
+          "t": "2026-12-09T15:58:16.734Z",
+          "gmp": 75,
+          "gmpPercent": 17.77
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 13.03,
+      "lastGmpPercent": 17.77,
       "status": "Upcoming"
     },
     "1976": {
@@ -224,10 +229,15 @@
           "t": "2026-12-09T11:52:03.384Z",
           "gmp": 3,
           "gmpPercent": 0.63
+        },
+        {
+          "t": "2026-12-09T15:58:16.734Z",
+          "gmp": 3,
+          "gmpPercent": 0.74
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.63,
+      "lastGmpPercent": 0.74,
       "status": "Closed"
     },
     "2051": {
@@ -463,10 +473,15 @@
           "t": "2026-12-09T11:52:03.384Z",
           "gmp": 0,
           "gmpPercent": 1.92
+        },
+        {
+          "t": "2026-12-09T15:58:16.734Z",
+          "gmp": 0,
+          "gmpPercent": 2.69
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 1.92,
+      "lastGmpPercent": 2.69,
       "status": "Upcoming"
     },
     "2237": {
@@ -528,11 +543,16 @@
           "t": "2026-12-09T11:52:03.384Z",
           "gmp": 1,
           "gmpPercent": 0.66
+        },
+        {
+          "t": "2026-12-09T15:58:16.734Z",
+          "gmp": 0,
+          "gmpPercent": 0.33
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.66,
-      "status": "Closing Today"
+      "lastGmpPercent": 0.33,
+      "status": "Closed"
     },
     "2258": {
       "name": "Yogiraj Powertech",
@@ -567,7 +587,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": 1.23,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "2300": {
       "name": "Cloud Interiors",
@@ -587,7 +607,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "2319": {
       "name": "Social Worth Technologies",
@@ -773,10 +793,15 @@
           "t": "2026-12-09T11:52:03.384Z",
           "gmp": 223,
           "gmpPercent": 33.94
+        },
+        {
+          "t": "2026-12-09T15:58:16.734Z",
+          "gmp": 222,
+          "gmpPercent": 33.79
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 33.94,
+      "lastGmpPercent": 33.79,
       "status": "Closed"
     },
     "2374": {
@@ -807,10 +832,15 @@
           "t": "2026-12-09T11:52:03.384Z",
           "gmp": 26,
           "gmpPercent": 20.47
+        },
+        {
+          "t": "2026-12-09T15:58:16.734Z",
+          "gmp": 29,
+          "gmpPercent": 22.83
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 20.47,
+      "lastGmpPercent": 22.83,
       "status": "Upcoming"
     },
     "2384": {
@@ -872,10 +902,15 @@
           "t": "2026-12-09T11:52:03.384Z",
           "gmp": 1,
           "gmpPercent": 1.11
+        },
+        {
+          "t": "2026-12-09T15:58:16.734Z",
+          "gmp": 2,
+          "gmpPercent": 2.78
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 1.11,
+      "lastGmpPercent": 2.78,
       "status": "Closed"
     },
     "2386": {
