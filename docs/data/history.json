@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:58:16.734Z",
+  "updatedAt": "2026-12-10T14:45:24.454Z",
   "ipos": {
     "1614": {
       "name": "Veritas Finance",
@@ -30,11 +30,25 @@
           "t": "2026-12-09T11:52:03.384Z",
           "gmp": 3,
           "gmpPercent": 0.85
+        },
+        {
+          "t": "2026-12-10T14:45:24.454Z",
+          "gmp": 3,
+          "gmpPercent": 0.85
         }
       ],
       "alertedAbove": false,
       "lastGmpPercent": 0.85,
       "status": "Open"
+    },
+    "1680": {
+      "name": "Dasra Healthcare",
+      "category": "SME",
+      "close": "2026-12-17",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
     },
     "1797": {
       "name": "Shreyas Fabtech",
@@ -85,6 +99,11 @@
           "t": "2026-12-09T11:52:03.384Z",
           "gmp": 3,
           "gmpPercent": 4.29
+        },
+        {
+          "t": "2026-12-10T14:45:24.454Z",
+          "gmp": 3,
+          "gmpPercent": 4.29
         }
       ],
       "alertedAbove": false,
@@ -125,11 +144,16 @@
           "t": "2026-12-09T15:58:16.734Z",
           "gmp": 75,
           "gmpPercent": 17.77
+        },
+        {
+          "t": "2026-12-10T14:45:24.454Z",
+          "gmp": 77,
+          "gmpPercent": 18.25
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 17.77,
-      "status": "Upcoming"
+      "lastGmpPercent": 18.25,
+      "status": "Open"
     },
     "1976": {
       "name": "Sobo Films Holdings",
@@ -140,19 +164,30 @@
           "t": "2026-12-09T11:52:03.384Z",
           "gmp": 7,
           "gmpPercent": 8.64
+        },
+        {
+          "t": "2026-12-10T14:45:24.454Z",
+          "gmp": 11,
+          "gmpPercent": 13.58
         }
       ],
-      "alertedAbove": false,
-      "lastGmpPercent": 8.64,
+      "alertedAbove": true,
+      "lastGmpPercent": 13.58,
       "status": "Open"
     },
     "2002": {
       "name": "Govindah Nutrition",
       "category": "SME",
       "close": "2026-12-15",
-      "series": [],
+      "series": [
+        {
+          "t": "2026-12-10T14:45:24.454Z",
+          "gmp": 10,
+          "gmpPercent": 5.62
+        }
+      ],
       "alertedAbove": false,
-      "lastGmpPercent": null,
+      "lastGmpPercent": 5.62,
       "status": "Upcoming"
     },
     "2029": {
@@ -234,10 +269,15 @@
           "t": "2026-12-09T15:58:16.734Z",
           "gmp": 3,
           "gmpPercent": 0.74
+        },
+        {
+          "t": "2026-12-10T14:45:24.454Z",
+          "gmp": 14,
+          "gmpPercent": 2.96
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.74,
+      "lastGmpPercent": 2.96,
       "status": "Closed"
     },
     "2051": {
@@ -279,10 +319,15 @@
           "t": "2026-12-09T11:52:03.384Z",
           "gmp": 2,
           "gmpPercent": 1.54
+        },
+        {
+          "t": "2026-12-10T14:45:24.454Z",
+          "gmp": 1,
+          "gmpPercent": 0.96
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 1.54,
+      "lastGmpPercent": 0.96,
       "status": "Open"
     },
     "2053": {
@@ -334,11 +379,16 @@
           "t": "2026-12-09T11:52:03.384Z",
           "gmp": 5,
           "gmpPercent": 2.25
+        },
+        {
+          "t": "2026-12-10T14:45:24.454Z",
+          "gmp": 1,
+          "gmpPercent": 0.45
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 2.25,
-      "status": "Open"
+      "lastGmpPercent": 0.45,
+      "status": "Closed"
     },
     "2065": {
       "name": "Travelstack Tech",
@@ -387,7 +437,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closed"
     },
     "2086": {
       "name": "Mehta Hitech",
@@ -443,11 +493,16 @@
           "t": "2026-12-09T11:52:03.384Z",
           "gmp": 24,
           "gmpPercent": 10
+        },
+        {
+          "t": "2026-12-10T14:45:24.454Z",
+          "gmp": 21,
+          "gmpPercent": 8.75
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 10,
-      "status": "Open"
+      "lastGmpPercent": 8.75,
+      "status": "Closed"
     },
     "2095": {
       "name": "OYO",
@@ -478,10 +533,15 @@
           "t": "2026-12-09T15:58:16.734Z",
           "gmp": 0,
           "gmpPercent": 2.69
+        },
+        {
+          "t": "2026-12-10T14:45:24.454Z",
+          "gmp": 0,
+          "gmpPercent": 5.77
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 2.69,
+      "lastGmpPercent": 5.77,
       "status": "Upcoming"
     },
     "2237": {
@@ -548,6 +608,11 @@
           "t": "2026-12-09T15:58:16.734Z",
           "gmp": 0,
           "gmpPercent": 0.33
+        },
+        {
+          "t": "2026-12-10T14:45:24.454Z",
+          "gmp": 0,
+          "gmpPercent": 0.33
         }
       ],
       "alertedAbove": false,
@@ -581,6 +646,11 @@
         },
         {
           "t": "2026-12-09T11:52:03.384Z",
+          "gmp": 1,
+          "gmpPercent": 1.23
+        },
+        {
+          "t": "2026-12-10T14:45:24.454Z",
           "gmp": 1,
           "gmpPercent": 1.23
         }
@@ -633,11 +703,16 @@
           "t": "2026-12-09T11:52:03.384Z",
           "gmp": 7,
           "gmpPercent": 3.91
+        },
+        {
+          "t": "2026-12-10T14:45:24.454Z",
+          "gmp": 2,
+          "gmpPercent": 1.12
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 3.91,
-      "status": "Upcoming"
+      "lastGmpPercent": 1.12,
+      "status": "Open"
     },
     "2332": {
       "name": "Tmc Transformers (India)",
@@ -708,11 +783,25 @@
           "t": "2026-12-09T11:52:03.384Z",
           "gmp": 5,
           "gmpPercent": 0.78
+        },
+        {
+          "t": "2026-12-10T14:45:24.454Z",
+          "gmp": 14,
+          "gmpPercent": 2.18
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.78,
+      "lastGmpPercent": 2.18,
       "status": "Closed"
+    },
+    "2363": {
+      "name": "Meta Tech Ventures",
+      "category": "SME",
+      "close": "2026-12-17",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
     },
     "2365": {
       "name": "Encube Ethicals",
@@ -798,11 +887,16 @@
           "t": "2026-12-09T15:58:16.734Z",
           "gmp": 222,
           "gmpPercent": 33.79
+        },
+        {
+          "t": "2026-12-10T14:45:24.454Z",
+          "gmp": 213,
+          "gmpPercent": 32.42
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 33.79,
-      "status": "Closed"
+      "lastGmpPercent": 32.42,
+      "status": "Listed"
     },
     "2374": {
       "name": "Svatantra Microfin",
@@ -837,10 +931,15 @@
           "t": "2026-12-09T15:58:16.734Z",
           "gmp": 29,
           "gmpPercent": 22.83
+        },
+        {
+          "t": "2026-12-10T14:45:24.454Z",
+          "gmp": 36,
+          "gmpPercent": 28.35
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 22.83,
+      "lastGmpPercent": 28.35,
       "status": "Upcoming"
     },
     "2384": {
@@ -907,11 +1006,16 @@
           "t": "2026-12-09T15:58:16.734Z",
           "gmp": 2,
           "gmpPercent": 2.78
+        },
+        {
+          "t": "2026-12-10T14:45:24.454Z",
+          "gmp": 2,
+          "gmpPercent": 2.78
         }
       ],
       "alertedAbove": false,
       "lastGmpPercent": 2.78,
-      "status": "Closed"
+      "status": "Listed"
     },
     "2386": {
       "name": "Shree Balajee Tapes & Packaging",
@@ -931,11 +1035,25 @@
           "t": "2026-12-09T11:52:03.384Z",
           "gmp": 2,
           "gmpPercent": 1.89
+        },
+        {
+          "t": "2026-12-10T14:45:24.454Z",
+          "gmp": 2,
+          "gmpPercent": 1.89
         }
       ],
       "alertedAbove": false,
       "lastGmpPercent": 1.89,
       "status": "Open"
+    },
+    "2514": {
+      "name": "Alps Digital Devices",
+      "category": "SME",
+      "close": "2026-12-17",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
     }
   }
 }
