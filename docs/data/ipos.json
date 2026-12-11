@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:36:04.042Z",
+  "generatedAt": "2026-12-11T19:01:55.361Z",
   "count": 40,
   "threshold": 10,
   "ipos": [
@@ -9,18 +9,18 @@
       "category": "Mainboard",
       "exchange": "IPO",
       "status": "Open",
-      "gmp": 52,
-      "gmpPercent": 41.34,
+      "gmp": 50,
+      "gmpPercent": 39.37,
       "price": 127,
       "lot": 118,
       "ipoSize": "₹1329.57 Cr",
       "open": "2026-12-11",
       "close": "2026-12-15",
       "listing": "2026-12-18",
-      "openDisplay": "11-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 52.5</b></small>",
+      "openDisplay": "11-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 50</b></small>",
       "closeDisplay": "15-Dec",
       "url": "https://www.investorgain.com/gmp/atomberg-technologies-ipo/2381/",
-      "updatedOn": "11-Dec 21:02"
+      "updatedOn": "11-Dec 23:37"
     },
     {
       "id": "1929",
@@ -28,8 +28,8 @@
       "category": "Mainboard",
       "exchange": "IPO",
       "status": "Open",
-      "gmp": 84,
-      "gmpPercent": 19.91,
+      "gmp": 80,
+      "gmpPercent": 18.96,
       "price": 422,
       "lot": 35,
       "ipoSize": "₹967.00 Cr",
@@ -39,7 +39,7 @@
       "openDisplay": "10-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 83</b></small>",
       "closeDisplay": "14-Dec",
       "url": "https://www.investorgain.com/gmp/lalbaba-engineering-ipo/1929/",
-      "updatedOn": "11-Dec 21:02"
+      "updatedOn": "11-Dec 23:37"
     },
     {
       "id": "2002",
@@ -58,7 +58,7 @@
       "openDisplay": "11-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 20</b></small>",
       "closeDisplay": "15-Dec",
       "url": "https://www.investorgain.com/gmp/govindah-nutrition-ipo/2002/",
-      "updatedOn": "11-Dec 21:02"
+      "updatedOn": "11-Dec 23:37"
     },
     {
       "id": "2095",
@@ -77,7 +77,7 @@
       "openDisplay": "11-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 0.45</b></small>",
       "closeDisplay": "15-Dec",
       "url": "https://www.investorgain.com/gmp/oyo-ipo/2095/",
-      "updatedOn": "11-Dec 20:53"
+      "updatedOn": "11-Dec 23:32"
     },
     {
       "id": "2319",
@@ -96,7 +96,7 @@
       "openDisplay": "10-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 2</b></small>",
       "closeDisplay": "14-Dec",
       "url": "https://www.investorgain.com/gmp/social-worth-technologies-ipo/2319/",
-      "updatedOn": "11-Dec 21:02"
+      "updatedOn": "11-Dec 23:37"
     },
     {
       "id": "1814",
@@ -115,7 +115,7 @@
       "openDisplay": "16-Dec",
       "closeDisplay": "18-Dec",
       "url": "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/",
-      "updatedOn": "11-Dec 21:02"
+      "updatedOn": "11-Dec 23:37"
     },
     {
       "id": "2374",
@@ -134,7 +134,7 @@
       "openDisplay": "16-Dec",
       "closeDisplay": "18-Dec",
       "url": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
-      "updatedOn": "11-Dec 21:02"
+      "updatedOn": "11-Dec 23:37"
     },
     {
       "id": "1918",
@@ -210,7 +210,7 @@
       "openDisplay": "17-Dec",
       "closeDisplay": "21-Dec",
       "url": "https://www.investorgain.com/gmp/appl-containers-ipo/1913/",
-      "updatedOn": "11-Dec 20:54"
+      "updatedOn": "11-Dec 23:32"
     },
     {
       "id": "2514",
@@ -229,7 +229,7 @@
       "openDisplay": "15-Dec",
       "closeDisplay": "17-Dec",
       "url": "https://www.investorgain.com/gmp/alps-digital-devices-ipo/2514/",
-      "updatedOn": "11-Dec 21:01"
+      "updatedOn": "11-Dec 23:33"
     },
     {
       "id": "2404",
@@ -248,7 +248,7 @@
       "openDisplay": "15-Dec",
       "closeDisplay": "17-Dec",
       "url": "https://www.investorgain.com/gmp/paptech-corp-ipo/2404/",
-      "updatedOn": "11-Dec 20:56"
+      "updatedOn": "11-Dec 23:35"
     },
     {
       "id": "1680",
@@ -267,7 +267,7 @@
       "openDisplay": "15-Dec",
       "closeDisplay": "17-Dec",
       "url": "https://www.investorgain.com/gmp/dasra-healthcare-ipo/1680/",
-      "updatedOn": "11-Dec 20:58"
+      "updatedOn": "11-Dec 23:34"
     },
     {
       "id": "2363",
@@ -286,7 +286,7 @@
       "openDisplay": "15-Dec",
       "closeDisplay": "17-Dec",
       "url": "https://www.investorgain.com/gmp/meta-tech-ventures-ipo/2363/",
-      "updatedOn": "11-Dec 20:58"
+      "updatedOn": "11-Dec 23:36"
     },
     {
       "id": "2365",
@@ -560,8 +560,8 @@
       "category": "Mainboard",
       "exchange": "IPO",
       "status": "Closed",
-      "gmp": 20,
-      "gmpPercent": 8.54,
+      "gmp": 24,
+      "gmpPercent": 10,
       "price": 240,
       "lot": 60,
       "ipoSize": "₹153.24 Cr",
@@ -571,7 +571,7 @@
       "openDisplay": "8-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 23</b></small>",
       "closeDisplay": "10-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 21</b></small>",
       "url": "https://www.investorgain.com/gmp/mehta-hitech-ipo/2086/",
-      "updatedOn": "11-Dec 21:02"
+      "updatedOn": "11-Dec 23:37"
     },
     {
       "id": "1797",
@@ -590,7 +590,7 @@
       "openDisplay": "7-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 3</b></small>",
       "closeDisplay": "9-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 3</b></small>",
       "url": "https://www.investorgain.com/gmp/shreyas-fabtech-ipo/1797/",
-      "updatedOn": "11-Dec 21:02"
+      "updatedOn": "11-Dec 23:37"
     },
     {
       "id": "1976",
@@ -609,7 +609,7 @@
       "openDisplay": "9-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 7</b></small>",
       "closeDisplay": "11-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 1</b></small>",
       "url": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/",
-      "updatedOn": "11-Dec 21:02"
+      "updatedOn": "11-Dec 23:37"
     },
     {
       "id": "2258",
@@ -628,7 +628,7 @@
       "openDisplay": "7-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 15</b></small>",
       "closeDisplay": "9-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 1</b></small>",
       "url": "https://www.investorgain.com/gmp/yogiraj-powertech-ipo/2258/",
-      "updatedOn": "11-Dec 21:02"
+      "updatedOn": "11-Dec 23:37"
     },
     {
       "id": "2051",
@@ -647,7 +647,7 @@
       "openDisplay": "9-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 2</b></small>",
       "closeDisplay": "11-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 0.85</b></small>",
       "url": "https://www.investorgain.com/gmp/incred-holdings-ipo/2051/",
-      "updatedOn": "11-Dec 21:02"
+      "updatedOn": "11-Dec 23:37"
     },
     {
       "id": "2391",
@@ -666,26 +666,7 @@
       "openDisplay": "9-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 2</b></small>",
       "closeDisplay": "11-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 0.5</b></small>",
       "url": "https://www.investorgain.com/gmp/aditya-creative-ornaments-ipo/2391/",
-      "updatedOn": "11-Dec 21:02"
-    },
-    {
-      "id": "2053",
-      "name": "Milestone Gears",
-      "category": "Mainboard",
-      "exchange": "IPO",
-      "status": "Closed",
-      "gmp": 1,
-      "gmpPercent": 0.45,
-      "price": 222,
-      "lot": 67,
-      "ipoSize": "₹975.00 Cr",
-      "open": "2026-12-08",
-      "close": "2026-12-10",
-      "listing": "2026-12-15",
-      "openDisplay": "8-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 5</b></small>",
-      "closeDisplay": "10-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 1</b></small>",
-      "url": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/",
-      "updatedOn": "11-Dec 21:02"
+      "updatedOn": "11-Dec 23:37"
     },
     {
       "id": "2237",
@@ -704,7 +685,26 @@
       "openDisplay": "7-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 8</b></small>",
       "closeDisplay": "9-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 0.5</b></small>",
       "url": "https://www.investorgain.com/gmp/gujarat-victory-forging-ipo/2237/",
-      "updatedOn": "11-Dec 21:02"
+      "updatedOn": "11-Dec 23:37"
+    },
+    {
+      "id": "2053",
+      "name": "Milestone Gears",
+      "category": "Mainboard",
+      "exchange": "IPO",
+      "status": "Closed",
+      "gmp": 0,
+      "gmpPercent": 0.23,
+      "price": 222,
+      "lot": 67,
+      "ipoSize": "₹975.00 Cr",
+      "open": "2026-12-08",
+      "close": "2026-12-10",
+      "listing": "2026-12-15",
+      "openDisplay": "8-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 5</b></small>",
+      "closeDisplay": "10-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 1</b></small>",
+      "url": "https://www.investorgain.com/gmp/milestone-gears-ipo/2053/",
+      "updatedOn": "11-Dec 23:37"
     },
     {
       "id": "1614",
@@ -723,7 +723,7 @@
       "openDisplay": "9-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 3</b></small>",
       "closeDisplay": "11-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 0</b></small>",
       "url": "https://www.investorgain.com/gmp/veritas-finance-ipo/1614/",
-      "updatedOn": "11-Dec 21:02"
+      "updatedOn": "11-Dec 23:37"
     },
     {
       "id": "2068",
@@ -742,7 +742,7 @@
       "openDisplay": "8-Dec",
       "closeDisplay": "10-Dec",
       "url": "https://www.investorgain.com/gmp/mother-agri-food-ipo/2068/",
-      "updatedOn": "11-Dec 21:00"
+      "updatedOn": "11-Dec 23:32"
     },
     {
       "id": "2300",
@@ -761,7 +761,7 @@
       "openDisplay": "7-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 0</b></small>",
       "closeDisplay": "9-Dec<br><small style=\"font-size: 12px; color: #007BFF;\"\"><b>GMP: 0</b></small>",
       "url": "https://www.investorgain.com/gmp/cloud-interiors-ipo/2300/",
-      "updatedOn": "11-Dec 21:02"
+      "updatedOn": "11-Dec 23:37"
     }
   ]
 }

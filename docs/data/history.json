@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:36:04.042Z",
+  "updatedAt": "2026-12-11T19:01:55.361Z",
   "ipos": {
     "1614": {
       "name": "Veritas Finance",
@@ -197,10 +197,15 @@
           "t": "2026-12-11T15:36:04.042Z",
           "gmp": 84,
           "gmpPercent": 19.91
+        },
+        {
+          "t": "2026-12-11T19:01:55.361Z",
+          "gmp": 80,
+          "gmpPercent": 18.96
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 19.91,
+      "lastGmpPercent": 18.96,
       "status": "Open"
     },
     "1976": {
@@ -471,10 +476,15 @@
           "t": "2026-12-11T15:36:04.042Z",
           "gmp": 1,
           "gmpPercent": 0.45
+        },
+        {
+          "t": "2026-12-11T19:01:55.361Z",
+          "gmp": 0,
+          "gmpPercent": 0.23
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.45,
+      "lastGmpPercent": 0.23,
       "status": "Closed"
     },
     "2065": {
@@ -590,10 +600,15 @@
           "t": "2026-12-11T15:36:04.042Z",
           "gmp": 20,
           "gmpPercent": 8.54
+        },
+        {
+          "t": "2026-12-11T19:01:55.361Z",
+          "gmp": 24,
+          "gmpPercent": 10
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 8.54,
+      "lastGmpPercent": 10,
       "status": "Closed"
     },
     "2095": {
@@ -974,10 +989,15 @@
           "t": "2026-12-11T15:36:04.042Z",
           "gmp": 52,
           "gmpPercent": 41.34
+        },
+        {
+          "t": "2026-12-11T19:01:55.361Z",
+          "gmp": 50,
+          "gmpPercent": 39.37
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 41.34,
+      "lastGmpPercent": 39.37,
       "status": "Open"
     },
     "2386": {
