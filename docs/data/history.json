@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:01:55.361Z",
+  "updatedAt": "2026-12-12T14:59:43.688Z",
   "ipos": {
     "1614": {
       "name": "Veritas Finance",
@@ -109,10 +109,15 @@
           "t": "2026-12-11T15:36:04.042Z",
           "gmp": 2,
           "gmpPercent": 2.86
+        },
+        {
+          "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 3,
+          "gmpPercent": 4.29
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 2.86,
+      "lastGmpPercent": 4.29,
       "status": "Closed"
     },
     "1814": {
@@ -124,25 +129,36 @@
           "t": "2026-12-11T15:36:04.042Z",
           "gmp": 10,
           "gmpPercent": 13.89
+        },
+        {
+          "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 7,
+          "gmpPercent": 9.72
         }
       ],
-      "alertedAbove": true,
-      "lastGmpPercent": 13.89,
+      "alertedAbove": false,
+      "lastGmpPercent": 9.72,
       "status": "Upcoming"
     },
     "1913": {
       "name": "Appl Containers",
       "category": "Mainboard",
       "close": "2026-12-21",
-      "series": [],
+      "series": [
+        {
+          "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 18,
+          "gmpPercent": 2.2
+        }
+      ],
       "alertedAbove": false,
-      "lastGmpPercent": null,
+      "lastGmpPercent": 2.2,
       "status": "Upcoming"
     },
     "1918": {
       "name": "Hotel Polo Towers",
       "category": "Mainboard",
-      "close": "",
+      "close": "2026-12-21",
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
@@ -202,10 +218,15 @@
           "t": "2026-12-11T19:01:55.361Z",
           "gmp": 80,
           "gmpPercent": 18.96
+        },
+        {
+          "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 83,
+          "gmpPercent": 19.67
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 18.96,
+      "lastGmpPercent": 19.67,
       "status": "Open"
     },
     "1976": {
@@ -225,6 +246,11 @@
         },
         {
           "t": "2026-12-11T15:36:04.042Z",
+          "gmp": 1,
+          "gmpPercent": 1.23
+        },
+        {
+          "t": "2026-12-12T14:59:43.688Z",
           "gmp": 1,
           "gmpPercent": 1.23
         }
@@ -247,111 +273,16 @@
           "t": "2026-12-11T15:36:04.042Z",
           "gmp": 20,
           "gmpPercent": 11.24
+        },
+        {
+          "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 20,
+          "gmpPercent": 11.24
         }
       ],
       "alertedAbove": true,
       "lastGmpPercent": 11.24,
       "status": "Open"
-    },
-    "2029": {
-      "name": "Integris Medtech",
-      "category": "Mainboard",
-      "close": "2026-12-08",
-      "series": [
-        {
-          "t": "2026-11-30T08:52:39.737Z",
-          "gmp": 80,
-          "gmpPercent": 16.91
-        },
-        {
-          "t": "2026-11-30T12:58:50.263Z",
-          "gmp": 50,
-          "gmpPercent": 10.57
-        },
-        {
-          "t": "2026-12-01T16:29:08.887Z",
-          "gmp": 22,
-          "gmpPercent": 4.65
-        },
-        {
-          "t": "2026-12-02T21:54:54.575Z",
-          "gmp": 20,
-          "gmpPercent": 4.23
-        },
-        {
-          "t": "2026-12-03T01:40:00.716Z",
-          "gmp": 20,
-          "gmpPercent": 4.23
-        },
-        {
-          "t": "2026-12-04T01:21:48.336Z",
-          "gmp": 26,
-          "gmpPercent": 5.5
-        },
-        {
-          "t": "2026-12-04T14:23:01.552Z",
-          "gmp": 15,
-          "gmpPercent": 3.17
-        },
-        {
-          "t": "2026-12-05T08:15:07.335Z",
-          "gmp": 14,
-          "gmpPercent": 3.07
-        },
-        {
-          "t": "2026-12-05T11:31:22.168Z",
-          "gmp": 14,
-          "gmpPercent": 2.96
-        },
-        {
-          "t": "2026-12-06T07:59:50.373Z",
-          "gmp": 14,
-          "gmpPercent": 2.96
-        },
-        {
-          "t": "2026-12-07T08:47:24.144Z",
-          "gmp": 13,
-          "gmpPercent": 2.75
-        },
-        {
-          "t": "2026-12-07T12:43:59.175Z",
-          "gmp": 7,
-          "gmpPercent": 1.48
-        },
-        {
-          "t": "2026-12-08T11:09:17.201Z",
-          "gmp": 4,
-          "gmpPercent": 0.85
-        },
-        {
-          "t": "2026-12-09T11:52:03.384Z",
-          "gmp": 3,
-          "gmpPercent": 0.63
-        },
-        {
-          "t": "2026-12-09T15:58:16.734Z",
-          "gmp": 3,
-          "gmpPercent": 0.74
-        },
-        {
-          "t": "2026-12-10T14:45:24.454Z",
-          "gmp": 14,
-          "gmpPercent": 2.96
-        },
-        {
-          "t": "2026-12-10T17:45:14.980Z",
-          "gmp": 12,
-          "gmpPercent": 2.54
-        },
-        {
-          "t": "2026-12-11T15:36:04.042Z",
-          "gmp": 12,
-          "gmpPercent": 2.54
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": 2.54,
-      "status": "Listed"
     },
     "2040": {
       "name": "Anjali Labtech",
@@ -411,10 +342,15 @@
           "t": "2026-12-11T15:36:04.042Z",
           "gmp": 0,
           "gmpPercent": 0.65
+        },
+        {
+          "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 0,
+          "gmpPercent": 0.58
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.65,
+      "lastGmpPercent": 0.58,
       "status": "Closed"
     },
     "2053": {
@@ -481,51 +417,16 @@
           "t": "2026-12-11T19:01:55.361Z",
           "gmp": 0,
           "gmpPercent": 0.23
+        },
+        {
+          "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 2,
+          "gmpPercent": 0.9
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.23,
+      "lastGmpPercent": 0.9,
       "status": "Closed"
-    },
-    "2065": {
-      "name": "Travelstack Tech",
-      "category": "Mainboard",
-      "close": "2026-12-08",
-      "series": [
-        {
-          "t": "2026-12-02T21:54:54.575Z",
-          "gmp": 2,
-          "gmpPercent": 1.14
-        },
-        {
-          "t": "2026-12-03T01:40:00.716Z",
-          "gmp": 2,
-          "gmpPercent": 1.14
-        },
-        {
-          "t": "2026-12-04T01:21:48.336Z",
-          "gmp": 2,
-          "gmpPercent": 1.14
-        },
-        {
-          "t": "2026-12-04T14:23:01.552Z",
-          "gmp": 2,
-          "gmpPercent": 1.43
-        },
-        {
-          "t": "2026-12-05T08:15:07.335Z",
-          "gmp": 2,
-          "gmpPercent": 1.43
-        },
-        {
-          "t": "2026-12-06T07:59:50.373Z",
-          "gmp": 2,
-          "gmpPercent": 1.43
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Listed"
     },
     "2068": {
       "name": "Mother Agri Food",
@@ -605,10 +506,15 @@
           "t": "2026-12-11T19:01:55.361Z",
           "gmp": 24,
           "gmpPercent": 10
+        },
+        {
+          "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 25,
+          "gmpPercent": 10.62
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 10,
+      "lastGmpPercent": 10.62,
       "status": "Closed"
     },
     "2095": {
@@ -650,10 +556,15 @@
           "t": "2026-12-11T15:36:04.042Z",
           "gmp": 0,
           "gmpPercent": 3.46
+        },
+        {
+          "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 0,
+          "gmpPercent": 4.23
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 3.46,
+      "lastGmpPercent": 4.23,
       "status": "Open"
     },
     "2237": {
@@ -730,6 +641,11 @@
           "t": "2026-12-11T15:36:04.042Z",
           "gmp": 0,
           "gmpPercent": 0.33
+        },
+        {
+          "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 0,
+          "gmpPercent": 0.33
         }
       ],
       "alertedAbove": false,
@@ -775,6 +691,11 @@
           "t": "2026-12-11T15:36:04.042Z",
           "gmp": 1,
           "gmpPercent": 1.23
+        },
+        {
+          "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 1,
+          "gmpPercent": 1.23
         }
       ],
       "alertedAbove": false,
@@ -800,6 +721,15 @@
       "alertedAbove": false,
       "lastGmpPercent": null,
       "status": "Closed"
+    },
+    "2308": {
+      "name": "Ujin Pharma",
+      "category": "Mainboard",
+      "close": "2026-12-21",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
     },
     "2319": {
       "name": "Social Worth Technologies",
@@ -835,96 +765,31 @@
           "t": "2026-12-11T15:36:04.042Z",
           "gmp": 4,
           "gmpPercent": 2.23
+        },
+        {
+          "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 4,
+          "gmpPercent": 2.65
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 2.23,
+      "lastGmpPercent": 2.65,
       "status": "Open"
     },
-    "2332": {
-      "name": "Tmc Transformers (India)",
+    "2343": {
+      "name": "Carlsberg India",
       "category": "Mainboard",
-      "close": "2026-12-08",
+      "close": "2026-12-21",
       "series": [
         {
-          "t": "2026-12-01T16:29:08.887Z",
-          "gmp": 40,
-          "gmpPercent": 6.23
-        },
-        {
-          "t": "2026-12-01T20:28:44.565Z",
-          "gmp": 25,
-          "gmpPercent": 3.89
-        },
-        {
-          "t": "2026-12-02T21:54:54.575Z",
-          "gmp": 40,
-          "gmpPercent": 6.23
-        },
-        {
-          "t": "2026-12-03T01:40:00.716Z",
-          "gmp": 40,
-          "gmpPercent": 6.23
-        },
-        {
-          "t": "2026-12-04T01:21:48.336Z",
-          "gmp": 35,
-          "gmpPercent": 5.45
-        },
-        {
-          "t": "2026-12-04T14:23:01.552Z",
-          "gmp": 29,
-          "gmpPercent": 4.52
-        },
-        {
-          "t": "2026-12-05T08:15:07.335Z",
-          "gmp": 31,
-          "gmpPercent": 4.91
-        },
-        {
-          "t": "2026-12-06T07:59:50.373Z",
-          "gmp": 32,
-          "gmpPercent": 4.98
-        },
-        {
-          "t": "2026-12-07T08:47:24.144Z",
-          "gmp": 29,
-          "gmpPercent": 4.52
-        },
-        {
-          "t": "2026-12-07T12:43:59.175Z",
-          "gmp": 27,
-          "gmpPercent": 4.21
-        },
-        {
-          "t": "2026-12-08T11:09:17.201Z",
-          "gmp": 6,
-          "gmpPercent": 0.93
-        },
-        {
-          "t": "2026-12-08T13:57:50.538Z",
-          "gmp": 5,
-          "gmpPercent": 0.78
-        },
-        {
-          "t": "2026-12-09T11:52:03.384Z",
-          "gmp": 5,
-          "gmpPercent": 0.78
-        },
-        {
-          "t": "2026-12-10T14:45:24.454Z",
-          "gmp": 14,
-          "gmpPercent": 2.18
-        },
-        {
-          "t": "2026-12-11T15:36:04.042Z",
-          "gmp": 14,
-          "gmpPercent": 2.18
+          "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 72,
+          "gmpPercent": 0
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 2.18,
-      "status": "Listed"
+      "lastGmpPercent": 0,
+      "status": "Upcoming"
     },
     "2363": {
       "name": "Meta Tech Ventures",
@@ -944,10 +809,15 @@
           "t": "2026-12-11T15:36:04.042Z",
           "gmp": 6,
           "gmpPercent": 5.45
+        },
+        {
+          "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 5,
+          "gmpPercent": 4.55
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 5.45,
+      "lastGmpPercent": 4.55,
       "status": "Upcoming"
     },
     "2381": {
@@ -994,20 +864,16 @@
           "t": "2026-12-11T19:01:55.361Z",
           "gmp": 50,
           "gmpPercent": 39.37
+        },
+        {
+          "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 63,
+          "gmpPercent": 49.61
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 39.37,
+      "lastGmpPercent": 49.61,
       "status": "Open"
-    },
-    "2386": {
-      "name": "Shree Balajee Tapes & Packaging",
-      "category": "SME",
-      "close": "2026-12-08",
-      "series": [],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Listed"
     },
     "2390": {
       "name": "NDR InvIT Trust InvIT",
@@ -1035,6 +901,11 @@
         },
         {
           "t": "2026-12-11T15:36:04.042Z",
+          "gmp": 0,
+          "gmpPercent": 0.47
+        },
+        {
+          "t": "2026-12-12T14:59:43.688Z",
           "gmp": 0,
           "gmpPercent": 0.47
         }
