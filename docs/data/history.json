@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T17:45:37.169Z",
+  "updatedAt": "2026-12-13T13:44:45.176Z",
   "ipos": {
     "1614": {
       "name": "Veritas Finance",
@@ -50,76 +50,6 @@
       "lastGmpPercent": null,
       "status": "Upcoming"
     },
-    "1797": {
-      "name": "Shreyas Fabtech",
-      "category": "SME",
-      "close": "2026-12-09",
-      "series": [
-        {
-          "t": "2026-12-02T21:54:54.575Z",
-          "gmp": 3,
-          "gmpPercent": 4.29
-        },
-        {
-          "t": "2026-12-03T01:40:00.716Z",
-          "gmp": 3,
-          "gmpPercent": 4.29
-        },
-        {
-          "t": "2026-12-04T01:21:48.336Z",
-          "gmp": 3,
-          "gmpPercent": 4.29
-        },
-        {
-          "t": "2026-12-04T14:23:01.552Z",
-          "gmp": 2,
-          "gmpPercent": 2.86
-        },
-        {
-          "t": "2026-12-05T08:15:07.335Z",
-          "gmp": 2,
-          "gmpPercent": 2.86
-        },
-        {
-          "t": "2026-12-06T07:59:50.373Z",
-          "gmp": 2,
-          "gmpPercent": 2.86
-        },
-        {
-          "t": "2026-12-07T08:47:24.144Z",
-          "gmp": 3,
-          "gmpPercent": 4.29
-        },
-        {
-          "t": "2026-12-08T11:09:17.201Z",
-          "gmp": 3,
-          "gmpPercent": 4.29
-        },
-        {
-          "t": "2026-12-09T11:52:03.384Z",
-          "gmp": 3,
-          "gmpPercent": 4.29
-        },
-        {
-          "t": "2026-12-10T14:45:24.454Z",
-          "gmp": 3,
-          "gmpPercent": 4.29
-        },
-        {
-          "t": "2026-12-11T15:36:04.042Z",
-          "gmp": 2,
-          "gmpPercent": 2.86
-        },
-        {
-          "t": "2026-12-12T14:59:43.688Z",
-          "gmp": 3,
-          "gmpPercent": 4.29
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": 4.29,
-      "status": "Closed"
-    },
     "1814": {
       "name": "Sillverton Industries",
       "category": "Mainboard",
@@ -132,6 +62,11 @@
         },
         {
           "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 7,
+          "gmpPercent": 9.72
+        },
+        {
+          "t": "2026-12-13T13:44:45.176Z",
           "gmp": 7,
           "gmpPercent": 9.72
         }
@@ -147,6 +82,11 @@
       "series": [
         {
           "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 18,
+          "gmpPercent": 2.2
+        },
+        {
+          "t": "2026-12-13T13:44:45.176Z",
           "gmp": 18,
           "gmpPercent": 2.2
         }
@@ -223,10 +163,15 @@
           "t": "2026-12-12T14:59:43.688Z",
           "gmp": 83,
           "gmpPercent": 19.67
+        },
+        {
+          "t": "2026-12-13T13:44:45.176Z",
+          "gmp": 82,
+          "gmpPercent": 19.43
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 19.67,
+      "lastGmpPercent": 19.43,
       "status": "Open"
     },
     "1976": {
@@ -251,6 +196,11 @@
         },
         {
           "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 1,
+          "gmpPercent": 1.23
+        },
+        {
+          "t": "2026-12-13T13:44:45.176Z",
           "gmp": 1,
           "gmpPercent": 1.23
         }
@@ -278,10 +228,15 @@
           "t": "2026-12-12T14:59:43.688Z",
           "gmp": 20,
           "gmpPercent": 11.24
+        },
+        {
+          "t": "2026-12-13T13:44:45.176Z",
+          "gmp": 30,
+          "gmpPercent": 16.85
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 11.24,
+      "lastGmpPercent": 16.85,
       "status": "Open"
     },
     "2040": {
@@ -347,10 +302,15 @@
           "t": "2026-12-12T14:59:43.688Z",
           "gmp": 0,
           "gmpPercent": 0.58
+        },
+        {
+          "t": "2026-12-13T13:44:45.176Z",
+          "gmp": 0,
+          "gmpPercent": 0.38
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.58,
+      "lastGmpPercent": 0.38,
       "status": "Closed"
     },
     "2053": {
@@ -422,10 +382,15 @@
           "t": "2026-12-12T14:59:43.688Z",
           "gmp": 2,
           "gmpPercent": 0.9
+        },
+        {
+          "t": "2026-12-13T13:44:45.176Z",
+          "gmp": 4,
+          "gmpPercent": 1.91
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.9,
+      "lastGmpPercent": 1.91,
       "status": "Closed"
     },
     "2068": {
@@ -516,6 +481,11 @@
           "t": "2026-12-12T17:45:37.169Z",
           "gmp": 25,
           "gmpPercent": 10.42
+        },
+        {
+          "t": "2026-12-13T13:44:45.176Z",
+          "gmp": 25,
+          "gmpPercent": 10.42
         }
       ],
       "alertedAbove": false,
@@ -566,166 +536,16 @@
           "t": "2026-12-12T14:59:43.688Z",
           "gmp": 0,
           "gmpPercent": 4.23
+        },
+        {
+          "t": "2026-12-13T13:44:45.176Z",
+          "gmp": 0,
+          "gmpPercent": 3.85
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 4.23,
+      "lastGmpPercent": 3.85,
       "status": "Open"
-    },
-    "2237": {
-      "name": "Gujarat Victory Forging",
-      "category": "Mainboard",
-      "close": "2026-12-09",
-      "series": [
-        {
-          "t": "2026-12-02T21:54:54.575Z",
-          "gmp": 10,
-          "gmpPercent": 6.58
-        },
-        {
-          "t": "2026-12-03T01:40:00.716Z",
-          "gmp": 10,
-          "gmpPercent": 6.58
-        },
-        {
-          "t": "2026-12-04T01:21:48.336Z",
-          "gmp": 19,
-          "gmpPercent": 12.5
-        },
-        {
-          "t": "2026-12-04T14:23:01.552Z",
-          "gmp": 21,
-          "gmpPercent": 13.82
-        },
-        {
-          "t": "2026-12-05T08:15:07.335Z",
-          "gmp": 18,
-          "gmpPercent": 11.84
-        },
-        {
-          "t": "2026-12-05T11:31:22.168Z",
-          "gmp": 17,
-          "gmpPercent": 11.18
-        },
-        {
-          "t": "2026-12-06T07:59:50.373Z",
-          "gmp": 17,
-          "gmpPercent": 11.18
-        },
-        {
-          "t": "2026-12-07T08:47:24.144Z",
-          "gmp": 13,
-          "gmpPercent": 8.55
-        },
-        {
-          "t": "2026-12-08T11:09:17.201Z",
-          "gmp": 6,
-          "gmpPercent": 3.95
-        },
-        {
-          "t": "2026-12-08T13:57:50.538Z",
-          "gmp": 5,
-          "gmpPercent": 3.62
-        },
-        {
-          "t": "2026-12-09T11:52:03.384Z",
-          "gmp": 1,
-          "gmpPercent": 0.66
-        },
-        {
-          "t": "2026-12-09T15:58:16.734Z",
-          "gmp": 0,
-          "gmpPercent": 0.33
-        },
-        {
-          "t": "2026-12-10T14:45:24.454Z",
-          "gmp": 0,
-          "gmpPercent": 0.33
-        },
-        {
-          "t": "2026-12-11T15:36:04.042Z",
-          "gmp": 0,
-          "gmpPercent": 0.33
-        },
-        {
-          "t": "2026-12-12T14:59:43.688Z",
-          "gmp": 0,
-          "gmpPercent": 0.33
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": 0.33,
-      "status": "Closed"
-    },
-    "2258": {
-      "name": "Yogiraj Powertech",
-      "category": "SME",
-      "close": "2026-12-09",
-      "series": [
-        {
-          "t": "2026-12-05T08:15:07.335Z",
-          "gmp": 4,
-          "gmpPercent": 4.94
-        },
-        {
-          "t": "2026-12-06T07:59:50.373Z",
-          "gmp": 8,
-          "gmpPercent": 9.88
-        },
-        {
-          "t": "2026-12-07T08:47:24.144Z",
-          "gmp": 8,
-          "gmpPercent": 9.88
-        },
-        {
-          "t": "2026-12-08T11:09:17.201Z",
-          "gmp": 15,
-          "gmpPercent": 18.52
-        },
-        {
-          "t": "2026-12-09T11:52:03.384Z",
-          "gmp": 1,
-          "gmpPercent": 1.23
-        },
-        {
-          "t": "2026-12-10T14:45:24.454Z",
-          "gmp": 1,
-          "gmpPercent": 1.23
-        },
-        {
-          "t": "2026-12-11T15:36:04.042Z",
-          "gmp": 1,
-          "gmpPercent": 1.23
-        },
-        {
-          "t": "2026-12-12T14:59:43.688Z",
-          "gmp": 1,
-          "gmpPercent": 1.23
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": 1.23,
-      "status": "Closed"
-    },
-    "2300": {
-      "name": "Cloud Interiors",
-      "category": "SME",
-      "close": "2026-12-09",
-      "series": [
-        {
-          "t": "2026-12-04T01:21:48.336Z",
-          "gmp": 3,
-          "gmpPercent": 4.55
-        },
-        {
-          "t": "2026-12-08T11:09:17.201Z",
-          "gmp": 3,
-          "gmpPercent": 4.55
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Closed"
     },
     "2308": {
       "name": "Ujin Pharma",
@@ -780,10 +600,15 @@
           "t": "2026-12-12T17:45:37.169Z",
           "gmp": 4,
           "gmpPercent": 2.51
+        },
+        {
+          "t": "2026-12-13T13:44:45.176Z",
+          "gmp": 5,
+          "gmpPercent": 2.79
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 2.51,
+      "lastGmpPercent": 2.79,
       "status": "Open"
     },
     "2343": {
@@ -794,6 +619,11 @@
         {
           "t": "2026-12-12T14:59:43.688Z",
           "gmp": 72,
+          "gmpPercent": 0
+        },
+        {
+          "t": "2026-12-13T13:44:45.176Z",
+          "gmp": 128,
           "gmpPercent": 0
         }
       ],
@@ -824,10 +654,15 @@
           "t": "2026-12-12T14:59:43.688Z",
           "gmp": 5,
           "gmpPercent": 4.55
+        },
+        {
+          "t": "2026-12-13T13:44:45.176Z",
+          "gmp": 9,
+          "gmpPercent": 8.18
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 4.55,
+      "lastGmpPercent": 8.18,
       "status": "Upcoming"
     },
     "2381": {
@@ -884,10 +719,15 @@
           "t": "2026-12-12T17:45:37.169Z",
           "gmp": 60,
           "gmpPercent": 47.24
+        },
+        {
+          "t": "2026-12-13T13:44:45.176Z",
+          "gmp": 65,
+          "gmpPercent": 51.18
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 47.24,
+      "lastGmpPercent": 51.18,
       "status": "Open"
     },
     "2390": {
@@ -921,6 +761,11 @@
         },
         {
           "t": "2026-12-12T14:59:43.688Z",
+          "gmp": 0,
+          "gmpPercent": 0.47
+        },
+        {
+          "t": "2026-12-13T13:44:45.176Z",
           "gmp": 0,
           "gmpPercent": 0.47
         }
