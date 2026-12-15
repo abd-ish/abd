@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-14T18:35:49.429Z",
+  "updatedAt": "2026-12-15T19:46:11.322Z",
   "ipos": {
-    "1614": {
-      "name": "Veritas Finance",
-      "category": "Mainboard",
-      "close": "2026-12-11",
-      "series": [
-        {
-          "t": "2026-12-05T08:15:07.335Z",
-          "gmp": 7,
-          "gmpPercent": 1.99
-        },
-        {
-          "t": "2026-12-06T07:59:50.373Z",
-          "gmp": 5,
-          "gmpPercent": 1.42
-        },
-        {
-          "t": "2026-12-07T08:47:24.144Z",
-          "gmp": 5,
-          "gmpPercent": 1.42
-        },
-        {
-          "t": "2026-12-08T11:09:17.201Z",
-          "gmp": 5,
-          "gmpPercent": 1.42
-        },
-        {
-          "t": "2026-12-09T11:52:03.384Z",
-          "gmp": 3,
-          "gmpPercent": 0.85
-        },
-        {
-          "t": "2026-12-10T14:45:24.454Z",
-          "gmp": 3,
-          "gmpPercent": 0.85
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Closed"
-    },
     "1680": {
       "name": "Dasra Healthcare",
       "category": "SME",
@@ -55,11 +15,16 @@
           "t": "2026-12-14T18:35:49.429Z",
           "gmp": 25,
           "gmpPercent": 12.89
+        },
+        {
+          "t": "2026-12-15T19:46:11.322Z",
+          "gmp": 25,
+          "gmpPercent": 12.89
         }
       ],
       "alertedAbove": true,
       "lastGmpPercent": 12.89,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "1814": {
       "name": "Sillverton Industries",
@@ -90,10 +55,15 @@
           "t": "2026-12-14T18:35:49.429Z",
           "gmp": 9,
           "gmpPercent": 12.5
+        },
+        {
+          "t": "2026-12-15T19:46:11.322Z",
+          "gmp": 10,
+          "gmpPercent": 13.89
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 12.5,
+      "lastGmpPercent": 13.89,
       "status": "Upcoming"
     },
     "1913": {
@@ -113,6 +83,11 @@
         },
         {
           "t": "2026-12-14T14:44:13.850Z",
+          "gmp": 24,
+          "gmpPercent": 2.93
+        },
+        {
+          "t": "2026-12-15T19:46:11.322Z",
           "gmp": 24,
           "gmpPercent": 2.93
         }
@@ -204,50 +179,15 @@
           "t": "2026-12-14T18:35:49.429Z",
           "gmp": 97,
           "gmpPercent": 22.99
+        },
+        {
+          "t": "2026-12-15T19:46:11.322Z",
+          "gmp": 97,
+          "gmpPercent": 22.99
         }
       ],
       "alertedAbove": true,
       "lastGmpPercent": 22.99,
-      "status": "Closed"
-    },
-    "1976": {
-      "name": "Sobo Films Holdings",
-      "category": "SME",
-      "close": "2026-12-11",
-      "series": [
-        {
-          "t": "2026-12-09T11:52:03.384Z",
-          "gmp": 7,
-          "gmpPercent": 8.64
-        },
-        {
-          "t": "2026-12-10T14:45:24.454Z",
-          "gmp": 11,
-          "gmpPercent": 13.58
-        },
-        {
-          "t": "2026-12-11T15:36:04.042Z",
-          "gmp": 1,
-          "gmpPercent": 1.23
-        },
-        {
-          "t": "2026-12-12T14:59:43.688Z",
-          "gmp": 1,
-          "gmpPercent": 1.23
-        },
-        {
-          "t": "2026-12-13T13:44:45.176Z",
-          "gmp": 1,
-          "gmpPercent": 1.23
-        },
-        {
-          "t": "2026-12-14T14:44:13.850Z",
-          "gmp": 1,
-          "gmpPercent": 1.23
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": 1.23,
       "status": "Closed"
     },
     "2002": {
@@ -279,11 +219,16 @@
           "t": "2026-12-14T14:44:13.850Z",
           "gmp": 34,
           "gmpPercent": 19.1
+        },
+        {
+          "t": "2026-12-15T19:46:11.322Z",
+          "gmp": 1,
+          "gmpPercent": 0.56
         }
       ],
-      "alertedAbove": true,
-      "lastGmpPercent": 19.1,
-      "status": "Open"
+      "alertedAbove": false,
+      "lastGmpPercent": 0.56,
+      "status": "Closed"
     },
     "2040": {
       "name": "Anjali Labtech",
@@ -294,81 +239,16 @@
           "t": "2026-12-14T14:44:13.850Z",
           "gmp": 203,
           "gmpPercent": 0
+        },
+        {
+          "t": "2026-12-15T19:46:11.322Z",
+          "gmp": 295,
+          "gmpPercent": 54.73
         }
       ],
-      "alertedAbove": false,
-      "lastGmpPercent": 0,
+      "alertedAbove": true,
+      "lastGmpPercent": 54.73,
       "status": "Upcoming"
-    },
-    "2051": {
-      "name": "InCred Holdings",
-      "category": "Mainboard",
-      "close": "2026-12-11",
-      "series": [
-        {
-          "t": "2026-12-04T14:23:01.552Z",
-          "gmp": 4,
-          "gmpPercent": 3.08
-        },
-        {
-          "t": "2026-12-05T08:15:07.335Z",
-          "gmp": 3,
-          "gmpPercent": 2.31
-        },
-        {
-          "t": "2026-12-06T07:59:50.373Z",
-          "gmp": 2,
-          "gmpPercent": 1.92
-        },
-        {
-          "t": "2026-12-07T08:47:24.144Z",
-          "gmp": 2,
-          "gmpPercent": 1.92
-        },
-        {
-          "t": "2026-12-08T11:09:17.201Z",
-          "gmp": 2,
-          "gmpPercent": 1.54
-        },
-        {
-          "t": "2026-12-08T13:57:50.538Z",
-          "gmp": 2,
-          "gmpPercent": 1.92
-        },
-        {
-          "t": "2026-12-09T11:52:03.384Z",
-          "gmp": 2,
-          "gmpPercent": 1.54
-        },
-        {
-          "t": "2026-12-10T14:45:24.454Z",
-          "gmp": 1,
-          "gmpPercent": 0.96
-        },
-        {
-          "t": "2026-12-11T15:36:04.042Z",
-          "gmp": 0,
-          "gmpPercent": 0.65
-        },
-        {
-          "t": "2026-12-12T14:59:43.688Z",
-          "gmp": 0,
-          "gmpPercent": 0.58
-        },
-        {
-          "t": "2026-12-13T13:44:45.176Z",
-          "gmp": 0,
-          "gmpPercent": 0.38
-        },
-        {
-          "t": "2026-12-14T14:44:13.850Z",
-          "gmp": 0,
-          "gmpPercent": 0.38
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": 0.38,
-      "status": "Closed"
     },
     "2095": {
       "name": "OYO",
@@ -424,11 +304,16 @@
           "t": "2026-12-14T14:44:13.850Z",
           "gmp": 0,
           "gmpPercent": 1.92
+        },
+        {
+          "t": "2026-12-15T19:46:11.322Z",
+          "gmp": 0,
+          "gmpPercent": 0.38
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 1.92,
-      "status": "Open"
+      "lastGmpPercent": 0.38,
+      "status": "Closed"
     },
     "2221": {
       "name": "Harit Industries",
@@ -446,6 +331,11 @@
       "series": [
         {
           "t": "2026-12-14T14:44:13.850Z",
+          "gmp": 5,
+          "gmpPercent": 3.27
+        },
+        {
+          "t": "2026-12-15T19:46:11.322Z",
           "gmp": 5,
           "gmpPercent": 3.27
         }
@@ -518,10 +408,15 @@
           "t": "2026-12-14T18:35:49.429Z",
           "gmp": 2,
           "gmpPercent": 1.26
+        },
+        {
+          "t": "2026-12-15T19:46:11.322Z",
+          "gmp": 1,
+          "gmpPercent": 0.84
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 1.26,
+      "lastGmpPercent": 0.84,
       "status": "Closed"
     },
     "2343": {
@@ -548,10 +443,15 @@
           "t": "2026-12-14T18:35:49.429Z",
           "gmp": 99,
           "gmpPercent": 23.29
+        },
+        {
+          "t": "2026-12-15T19:46:11.322Z",
+          "gmp": 101,
+          "gmpPercent": 23.76
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 23.29,
+      "lastGmpPercent": 23.76,
       "status": "Upcoming"
     },
     "2350": {
@@ -567,10 +467,16 @@
       "name": "Meta Tech Ventures",
       "category": "SME",
       "close": "2026-12-17",
-      "series": [],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Upcoming"
+      "series": [
+        {
+          "t": "2026-12-15T19:46:11.322Z",
+          "gmp": 8,
+          "gmpPercent": 10.39
+        }
+      ],
+      "alertedAbove": true,
+      "lastGmpPercent": 10.39,
+      "status": "Open"
     },
     "2374": {
       "name": "Svatantra Microfin",
@@ -601,10 +507,15 @@
           "t": "2026-12-14T18:35:49.429Z",
           "gmp": 5,
           "gmpPercent": 4.55
+        },
+        {
+          "t": "2026-12-15T19:46:11.322Z",
+          "gmp": 2,
+          "gmpPercent": 1.82
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 4.55,
+      "lastGmpPercent": 1.82,
       "status": "Upcoming"
     },
     "2381": {
@@ -676,11 +587,16 @@
           "t": "2026-12-14T18:35:49.429Z",
           "gmp": 52,
           "gmpPercent": 40.94
+        },
+        {
+          "t": "2026-12-15T19:46:11.322Z",
+          "gmp": 57,
+          "gmpPercent": 44.88
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 40.94,
-      "status": "Open"
+      "lastGmpPercent": 44.88,
+      "status": "Closed"
     },
     "2390": {
       "name": "NDR InvIT Trust InvIT",
@@ -691,46 +607,6 @@
       "lastGmpPercent": null,
       "status": "Upcoming"
     },
-    "2391": {
-      "name": "Aditya Creative Ornaments",
-      "category": "SME",
-      "close": "2026-12-11",
-      "series": [
-        {
-          "t": "2026-12-09T11:52:03.384Z",
-          "gmp": 2,
-          "gmpPercent": 1.89
-        },
-        {
-          "t": "2026-12-10T14:45:24.454Z",
-          "gmp": 2,
-          "gmpPercent": 1.89
-        },
-        {
-          "t": "2026-12-11T15:36:04.042Z",
-          "gmp": 0,
-          "gmpPercent": 0.47
-        },
-        {
-          "t": "2026-12-12T14:59:43.688Z",
-          "gmp": 0,
-          "gmpPercent": 0.47
-        },
-        {
-          "t": "2026-12-13T13:44:45.176Z",
-          "gmp": 0,
-          "gmpPercent": 0.47
-        },
-        {
-          "t": "2026-12-14T14:44:13.850Z",
-          "gmp": 0,
-          "gmpPercent": 0.47
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": 0.47,
-      "status": "Closed"
-    },
     "2404": {
       "name": "Paptech Corp",
       "category": "SME",
@@ -738,7 +614,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "2514": {
       "name": "Alps Digital Devices",
@@ -747,7 +623,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Upcoming"
+      "status": "Open"
     }
   }
 }
