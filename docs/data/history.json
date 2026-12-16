@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-15T22:40:52.966Z",
+  "updatedAt": "2026-12-16T11:52:43.563Z",
   "ipos": {
+    "1629": {
+      "name": "Neptune Holidays",
+      "category": "SME",
+      "close": "2026-12-23",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
+    },
+    "1634": {
+      "name": "Ecofuel Systems India",
+      "category": "SME",
+      "close": "2026-12-23",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
+    },
     "1680": {
       "name": "Dasra Healthcare",
       "category": "SME",
@@ -18,6 +36,11 @@
         },
         {
           "t": "2026-12-15T19:46:11.322Z",
+          "gmp": 25,
+          "gmpPercent": 12.89
+        },
+        {
+          "t": "2026-12-16T11:52:43.563Z",
           "gmp": 25,
           "gmpPercent": 12.89
         }
@@ -60,10 +83,39 @@
           "t": "2026-12-15T19:46:11.322Z",
           "gmp": 10,
           "gmpPercent": 13.89
+        },
+        {
+          "t": "2026-12-16T11:52:43.563Z",
+          "gmp": 6,
+          "gmpPercent": 8.33
         }
       ],
-      "alertedAbove": true,
-      "lastGmpPercent": 13.89,
+      "alertedAbove": false,
+      "lastGmpPercent": 8.33,
+      "status": "Open"
+    },
+    "1863": {
+      "name": "Transline Technologies",
+      "category": "Mainboard",
+      "close": "",
+      "series": [
+        {
+          "t": "2026-12-16T11:52:43.563Z",
+          "gmp": 7,
+          "gmpPercent": 0
+        }
+      ],
+      "alertedAbove": false,
+      "lastGmpPercent": 0,
+      "status": "Upcoming"
+    },
+    "1882": {
+      "name": "Supreet Chemicals",
+      "category": "Mainboard",
+      "close": "2026-12-24",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
       "status": "Upcoming"
     },
     "1913": {
@@ -90,10 +142,15 @@
           "t": "2026-12-15T19:46:11.322Z",
           "gmp": 24,
           "gmpPercent": 2.93
+        },
+        {
+          "t": "2026-12-16T11:52:43.563Z",
+          "gmp": 26,
+          "gmpPercent": 3.17
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 2.93,
+      "lastGmpPercent": 3.17,
       "status": "Upcoming"
     },
     "1918": {
@@ -184,10 +241,15 @@
           "t": "2026-12-15T19:46:11.322Z",
           "gmp": 97,
           "gmpPercent": 22.99
+        },
+        {
+          "t": "2026-12-16T11:52:43.563Z",
+          "gmp": 108,
+          "gmpPercent": 25.59
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 22.99,
+      "lastGmpPercent": 25.59,
       "status": "Closed"
     },
     "2002": {
@@ -224,6 +286,11 @@
           "t": "2026-12-15T19:46:11.322Z",
           "gmp": 1,
           "gmpPercent": 0.56
+        },
+        {
+          "t": "2026-12-16T11:52:43.563Z",
+          "gmp": 1,
+          "gmpPercent": 0.56
         }
       ],
       "alertedAbove": false,
@@ -244,10 +311,24 @@
           "t": "2026-12-15T19:46:11.322Z",
           "gmp": 295,
           "gmpPercent": 54.73
+        },
+        {
+          "t": "2026-12-16T11:52:43.563Z",
+          "gmp": 303,
+          "gmpPercent": 56.22
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 54.73,
+      "lastGmpPercent": 56.22,
+      "status": "Upcoming"
+    },
+    "2091": {
+      "name": "Krishna Buildspace",
+      "category": "Mainboard",
+      "close": "2026-12-24",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
       "status": "Upcoming"
     },
     "2095": {
@@ -312,7 +393,7 @@
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.38,
+      "lastGmpPercent": null,
       "status": "Closed"
     },
     "2221": {
@@ -336,6 +417,11 @@
         },
         {
           "t": "2026-12-15T19:46:11.322Z",
+          "gmp": 5,
+          "gmpPercent": 3.27
+        },
+        {
+          "t": "2026-12-16T11:52:43.563Z",
           "gmp": 5,
           "gmpPercent": 3.27
         }
@@ -413,10 +499,15 @@
           "t": "2026-12-15T19:46:11.322Z",
           "gmp": 1,
           "gmpPercent": 0.84
+        },
+        {
+          "t": "2026-12-16T11:52:43.563Z",
+          "gmp": 2,
+          "gmpPercent": 1.12
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.84,
+      "lastGmpPercent": 1.12,
       "status": "Closed"
     },
     "2343": {
@@ -448,10 +539,15 @@
           "t": "2026-12-15T19:46:11.322Z",
           "gmp": 101,
           "gmpPercent": 23.76
+        },
+        {
+          "t": "2026-12-16T11:52:43.563Z",
+          "gmp": 85,
+          "gmpPercent": 20
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 23.76,
+      "lastGmpPercent": 20,
       "status": "Upcoming"
     },
     "2350": {
@@ -470,6 +566,11 @@
       "series": [
         {
           "t": "2026-12-15T19:46:11.322Z",
+          "gmp": 8,
+          "gmpPercent": 10.39
+        },
+        {
+          "t": "2026-12-16T11:52:43.563Z",
           "gmp": 8,
           "gmpPercent": 10.39
         }
@@ -512,11 +613,16 @@
           "t": "2026-12-15T19:46:11.322Z",
           "gmp": 2,
           "gmpPercent": 1.82
+        },
+        {
+          "t": "2026-12-16T11:52:43.563Z",
+          "gmp": 1,
+          "gmpPercent": 0.91
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 1.82,
-      "status": "Upcoming"
+      "lastGmpPercent": 0.91,
+      "status": "Open"
     },
     "2381": {
       "name": "Atomberg Technologies",
@@ -592,10 +698,15 @@
           "t": "2026-12-15T19:46:11.322Z",
           "gmp": 57,
           "gmpPercent": 44.88
+        },
+        {
+          "t": "2026-12-16T11:52:43.563Z",
+          "gmp": 50,
+          "gmpPercent": 39.37
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 44.88,
+      "lastGmpPercent": 39.37,
       "status": "Closed"
     },
     "2390": {
