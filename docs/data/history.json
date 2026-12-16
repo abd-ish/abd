@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:52:43.563Z",
+  "updatedAt": "2026-12-16T13:58:42.830Z",
   "ipos": {
     "1629": {
       "name": "Neptune Holidays",
@@ -246,10 +246,15 @@
           "t": "2026-12-16T11:52:43.563Z",
           "gmp": 108,
           "gmpPercent": 25.59
+        },
+        {
+          "t": "2026-12-16T13:58:42.830Z",
+          "gmp": 107,
+          "gmpPercent": 25.36
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 25.59,
+      "lastGmpPercent": 25.36,
       "status": "Closed"
     },
     "2002": {
@@ -504,10 +509,15 @@
           "t": "2026-12-16T11:52:43.563Z",
           "gmp": 2,
           "gmpPercent": 1.12
+        },
+        {
+          "t": "2026-12-16T13:58:42.830Z",
+          "gmp": 1,
+          "gmpPercent": 0.89
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 1.12,
+      "lastGmpPercent": 0.89,
       "status": "Closed"
     },
     "2343": {
@@ -544,10 +554,15 @@
           "t": "2026-12-16T11:52:43.563Z",
           "gmp": 85,
           "gmpPercent": 20
+        },
+        {
+          "t": "2026-12-16T13:58:42.830Z",
+          "gmp": 90,
+          "gmpPercent": 21.18
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 20,
+      "lastGmpPercent": 21.18,
       "status": "Upcoming"
     },
     "2350": {
@@ -703,10 +718,15 @@
           "t": "2026-12-16T11:52:43.563Z",
           "gmp": 50,
           "gmpPercent": 39.37
+        },
+        {
+          "t": "2026-12-16T13:58:42.830Z",
+          "gmp": 48,
+          "gmpPercent": 37.8
         }
       ],
       "alertedAbove": true,
-      "lastGmpPercent": 39.37,
+      "lastGmpPercent": 37.8,
       "status": "Closed"
     },
     "2390": {
