@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T13:58:42.830Z",
+  "updatedAt": "2026-12-17T06:24:25.217Z",
   "ipos": {
     "1629": {
       "name": "Neptune Holidays",
@@ -45,9 +45,9 @@
           "gmpPercent": 12.89
         }
       ],
-      "alertedAbove": true,
-      "lastGmpPercent": 12.89,
-      "status": "Open"
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Closing Today"
     },
     "1814": {
       "name": "Sillverton Industries",
@@ -91,7 +91,7 @@
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 8.33,
+      "lastGmpPercent": null,
       "status": "Open"
     },
     "1863": {
@@ -106,7 +106,7 @@
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0,
+      "lastGmpPercent": null,
       "status": "Upcoming"
     },
     "1882": {
@@ -150,8 +150,8 @@
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 3.17,
-      "status": "Upcoming"
+      "lastGmpPercent": null,
+      "status": "Open"
     },
     "1918": {
       "name": "Hotel Polo Towers",
@@ -160,7 +160,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "1929": {
       "name": "Lalbaba Engineering",
@@ -253,9 +253,9 @@
           "gmpPercent": 25.36
         }
       ],
-      "alertedAbove": true,
-      "lastGmpPercent": 25.36,
-      "status": "Closed"
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Listed"
     },
     "2002": {
       "name": "Govindah Nutrition",
@@ -299,7 +299,7 @@
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.56,
+      "lastGmpPercent": null,
       "status": "Closed"
     },
     "2040": {
@@ -323,8 +323,8 @@
           "gmpPercent": 56.22
         }
       ],
-      "alertedAbove": true,
-      "lastGmpPercent": 56.22,
+      "alertedAbove": false,
+      "lastGmpPercent": null,
       "status": "Upcoming"
     },
     "2091": {
@@ -408,7 +408,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "2308": {
       "name": "Ujin Pharma",
@@ -432,8 +432,8 @@
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 3.27,
-      "status": "Upcoming"
+      "lastGmpPercent": null,
+      "status": "Open"
     },
     "2319": {
       "name": "Social Worth Technologies",
@@ -517,8 +517,8 @@
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.89,
-      "status": "Closed"
+      "lastGmpPercent": null,
+      "status": "Listed"
     },
     "2343": {
       "name": "Carlsberg India",
@@ -561,9 +561,9 @@
           "gmpPercent": 21.18
         }
       ],
-      "alertedAbove": true,
-      "lastGmpPercent": 21.18,
-      "status": "Upcoming"
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Open"
     },
     "2350": {
       "name": "Apar Advertisers",
@@ -590,9 +590,9 @@
           "gmpPercent": 10.39
         }
       ],
-      "alertedAbove": true,
-      "lastGmpPercent": 10.39,
-      "status": "Open"
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Closing Today"
     },
     "2374": {
       "name": "Svatantra Microfin",
@@ -636,7 +636,7 @@
         }
       ],
       "alertedAbove": false,
-      "lastGmpPercent": 0.91,
+      "lastGmpPercent": null,
       "status": "Open"
     },
     "2381": {
@@ -725,9 +725,18 @@
           "gmpPercent": 37.8
         }
       ],
-      "alertedAbove": true,
-      "lastGmpPercent": 37.8,
+      "alertedAbove": false,
+      "lastGmpPercent": null,
       "status": "Closed"
+    },
+    "2387": {
+      "name": "Sagar Defence Engineering",
+      "category": "Mainboard",
+      "close": "2026-12-24",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
     },
     "2390": {
       "name": "NDR InvIT Trust InvIT",
@@ -745,7 +754,16 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closing Today"
+    },
+    "2417": {
+      "name": "Maharaja Polyfab",
+      "category": "SME",
+      "close": "2026-12-24",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
     },
     "2514": {
       "name": "Alps Digital Devices",
@@ -754,7 +772,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closing Today"
     }
   }
 }
