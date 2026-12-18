@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:18:19.382Z",
+  "updatedAt": "2026-12-18T05:46:36.973Z",
   "ipos": {
     "1629": {
       "name": "Neptune Holidays",
@@ -47,7 +47,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "1814": {
       "name": "Sillverton Industries",
@@ -92,12 +92,12 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "1863": {
       "name": "Transline Technologies",
       "category": "Mainboard",
-      "close": "",
+      "close": "2026-12-30",
       "series": [
         {
           "t": "2026-12-16T11:52:43.563Z",
@@ -162,101 +162,6 @@
       "lastGmpPercent": null,
       "status": "Open"
     },
-    "1929": {
-      "name": "Lalbaba Engineering",
-      "category": "Mainboard",
-      "close": "2026-12-14",
-      "series": [
-        {
-          "t": "2026-12-07T08:47:24.144Z",
-          "gmp": 26,
-          "gmpPercent": 6.16
-        },
-        {
-          "t": "2026-12-07T12:43:59.175Z",
-          "gmp": 25,
-          "gmpPercent": 5.92
-        },
-        {
-          "t": "2026-12-08T11:09:17.201Z",
-          "gmp": 34,
-          "gmpPercent": 8.06
-        },
-        {
-          "t": "2026-12-08T13:57:50.538Z",
-          "gmp": 42,
-          "gmpPercent": 9.95
-        },
-        {
-          "t": "2026-12-09T11:52:03.384Z",
-          "gmp": 55,
-          "gmpPercent": 13.03
-        },
-        {
-          "t": "2026-12-09T15:58:16.734Z",
-          "gmp": 75,
-          "gmpPercent": 17.77
-        },
-        {
-          "t": "2026-12-10T14:45:24.454Z",
-          "gmp": 77,
-          "gmpPercent": 18.25
-        },
-        {
-          "t": "2026-12-10T17:45:14.980Z",
-          "gmp": 82,
-          "gmpPercent": 19.43
-        },
-        {
-          "t": "2026-12-11T15:36:04.042Z",
-          "gmp": 84,
-          "gmpPercent": 19.91
-        },
-        {
-          "t": "2026-12-11T19:01:55.361Z",
-          "gmp": 80,
-          "gmpPercent": 18.96
-        },
-        {
-          "t": "2026-12-12T14:59:43.688Z",
-          "gmp": 83,
-          "gmpPercent": 19.67
-        },
-        {
-          "t": "2026-12-13T13:44:45.176Z",
-          "gmp": 82,
-          "gmpPercent": 19.43
-        },
-        {
-          "t": "2026-12-14T14:44:13.850Z",
-          "gmp": 100,
-          "gmpPercent": 23.7
-        },
-        {
-          "t": "2026-12-14T18:35:49.429Z",
-          "gmp": 97,
-          "gmpPercent": 22.99
-        },
-        {
-          "t": "2026-12-15T19:46:11.322Z",
-          "gmp": 97,
-          "gmpPercent": 22.99
-        },
-        {
-          "t": "2026-12-16T11:52:43.563Z",
-          "gmp": 108,
-          "gmpPercent": 25.59
-        },
-        {
-          "t": "2026-12-16T13:58:42.830Z",
-          "gmp": 107,
-          "gmpPercent": 25.36
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Listed"
-    },
     "2002": {
       "name": "Govindah Nutrition",
       "category": "SME",
@@ -300,7 +205,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closed"
+      "status": "Listed"
     },
     "2040": {
       "name": "Anjali Labtech",
@@ -325,7 +230,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "2091": {
       "name": "Krishna Buildspace",
@@ -399,7 +304,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closed"
+      "status": "Listed"
     },
     "2221": {
       "name": "Harit Industries",
@@ -434,91 +339,6 @@
       "alertedAbove": false,
       "lastGmpPercent": null,
       "status": "Open"
-    },
-    "2319": {
-      "name": "Social Worth Technologies",
-      "category": "Mainboard",
-      "close": "2026-12-14",
-      "series": [
-        {
-          "t": "2026-12-07T12:43:59.175Z",
-          "gmp": 8,
-          "gmpPercent": 4.75
-        },
-        {
-          "t": "2026-12-08T11:09:17.201Z",
-          "gmp": 8,
-          "gmpPercent": 4.47
-        },
-        {
-          "t": "2026-12-08T13:57:50.538Z",
-          "gmp": 7,
-          "gmpPercent": 3.91
-        },
-        {
-          "t": "2026-12-09T11:52:03.384Z",
-          "gmp": 7,
-          "gmpPercent": 3.91
-        },
-        {
-          "t": "2026-12-10T14:45:24.454Z",
-          "gmp": 2,
-          "gmpPercent": 1.12
-        },
-        {
-          "t": "2026-12-11T15:36:04.042Z",
-          "gmp": 4,
-          "gmpPercent": 2.23
-        },
-        {
-          "t": "2026-12-12T14:59:43.688Z",
-          "gmp": 4,
-          "gmpPercent": 2.65
-        },
-        {
-          "t": "2026-12-12T17:45:37.169Z",
-          "gmp": 4,
-          "gmpPercent": 2.51
-        },
-        {
-          "t": "2026-12-13T13:44:45.176Z",
-          "gmp": 5,
-          "gmpPercent": 2.79
-        },
-        {
-          "t": "2026-12-13T17:03:31.681Z",
-          "gmp": 6,
-          "gmpPercent": 3.35
-        },
-        {
-          "t": "2026-12-14T14:44:13.850Z",
-          "gmp": 2,
-          "gmpPercent": 1.12
-        },
-        {
-          "t": "2026-12-14T18:35:49.429Z",
-          "gmp": 2,
-          "gmpPercent": 1.26
-        },
-        {
-          "t": "2026-12-15T19:46:11.322Z",
-          "gmp": 1,
-          "gmpPercent": 0.84
-        },
-        {
-          "t": "2026-12-16T11:52:43.563Z",
-          "gmp": 2,
-          "gmpPercent": 1.12
-        },
-        {
-          "t": "2026-12-16T13:58:42.830Z",
-          "gmp": 1,
-          "gmpPercent": 0.89
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Listed"
     },
     "2343": {
       "name": "Carlsberg India",
@@ -572,7 +392,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "2363": {
       "name": "Meta Tech Ventures",
@@ -592,7 +412,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "2374": {
       "name": "Svatantra Microfin",
@@ -637,7 +457,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "2381": {
       "name": "Atomberg Technologies",
@@ -727,7 +547,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closed"
+      "status": "Listed"
     },
     "2387": {
       "name": "Sagar Defence Engineering",
@@ -745,7 +565,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "2404": {
       "name": "Paptech Corp",
@@ -754,7 +574,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "2417": {
       "name": "Maharaja Polyfab",
@@ -772,7 +592,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
+      "status": "Closed"
     }
   }
 }
