@@ -1,46 +1,8 @@
 {
-  "generatedAt": "2026-12-18T09:11:37.500Z",
+  "generatedAt": "2026-12-19T05:37:31.452Z",
   "count": 40,
   "threshold": 10,
   "ipos": [
-    {
-      "id": "1814",
-      "name": "Sillverton Industries",
-      "category": "Mainboard",
-      "exchange": "IPO",
-      "status": "Closing Today",
-      "gmp": null,
-      "gmpPercent": null,
-      "price": 72,
-      "lot": 208,
-      "ipoSize": "₹425.00 Cr",
-      "open": "2026-12-16",
-      "close": "2026-12-18",
-      "listing": "2026-12-23",
-      "openDisplay": "16-Dec",
-      "closeDisplay": "18-Dec",
-      "url": "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/",
-      "updatedOn": "18-Dec 14:37"
-    },
-    {
-      "id": "2374",
-      "name": "Svatantra Microfin",
-      "category": "Mainboard",
-      "exchange": "IPO",
-      "status": "Closing Today",
-      "gmp": null,
-      "gmpPercent": null,
-      "price": 110,
-      "lot": 136,
-      "ipoSize": "₹2115.00 Cr",
-      "open": "2026-12-16",
-      "close": "2026-12-18",
-      "listing": "2026-12-23",
-      "openDisplay": "16-Dec",
-      "closeDisplay": "18-Dec",
-      "url": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
-      "updatedOn": "18-Dec 14:37"
-    },
     {
       "id": "2350",
       "name": "Apar Advertisers",
@@ -58,7 +20,7 @@
       "openDisplay": "18-Dec",
       "closeDisplay": "22-Dec",
       "url": "https://www.investorgain.com/gmp/apar-advertisers-ipo/2350/",
-      "updatedOn": "18-Dec 14:37"
+      "updatedOn": "19-Dec 11:02"
     },
     {
       "id": "2390",
@@ -77,7 +39,7 @@
       "openDisplay": "18-Dec",
       "closeDisplay": "22-Dec",
       "url": "https://www.investorgain.com/gmp/ndr-invit-trust-invit/2390/",
-      "updatedOn": "18-Dec 14:34"
+      "updatedOn": "19-Dec 10:58"
     },
     {
       "id": "2040",
@@ -96,7 +58,7 @@
       "openDisplay": "18-Dec",
       "closeDisplay": "22-Dec",
       "url": "https://www.investorgain.com/gmp/anjali-labtech-ipo/2040/",
-      "updatedOn": "18-Dec 14:37"
+      "updatedOn": "19-Dec 11:02"
     },
     {
       "id": "2343",
@@ -115,7 +77,7 @@
       "openDisplay": "17-Dec",
       "closeDisplay": "21-Dec",
       "url": "https://www.investorgain.com/gmp/carlsberg-india-ipo/2343/",
-      "updatedOn": "18-Dec 14:37"
+      "updatedOn": "19-Dec 11:02"
     },
     {
       "id": "1918",
@@ -134,7 +96,7 @@
       "openDisplay": "17-Dec",
       "closeDisplay": "21-Dec",
       "url": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/",
-      "updatedOn": "18-Dec 14:34"
+      "updatedOn": "19-Dec 10:57"
     },
     {
       "id": "2221",
@@ -153,7 +115,7 @@
       "openDisplay": "17-Dec",
       "closeDisplay": "21-Dec",
       "url": "https://www.investorgain.com/gmp/harit-industries-ipo/2221/",
-      "updatedOn": "18-Dec 14:37"
+      "updatedOn": "19-Dec 11:02"
     },
     {
       "id": "2308",
@@ -172,7 +134,7 @@
       "openDisplay": "17-Dec",
       "closeDisplay": "21-Dec",
       "url": "https://www.investorgain.com/gmp/ujin-pharma-ipo/2308/",
-      "updatedOn": "18-Dec 14:37"
+      "updatedOn": "19-Dec 11:02"
     },
     {
       "id": "1913",
@@ -191,7 +153,7 @@
       "openDisplay": "17-Dec",
       "closeDisplay": "21-Dec",
       "url": "https://www.investorgain.com/gmp/appl-containers-ipo/1913/",
-      "updatedOn": "18-Dec 14:37"
+      "updatedOn": "19-Dec 11:02"
     },
     {
       "id": "1863",
@@ -210,7 +172,7 @@
       "openDisplay": "28-Dec",
       "closeDisplay": "30-Dec",
       "url": "https://www.investorgain.com/gmp/transline-technologies-ipo/1863/",
-      "updatedOn": "18-Dec 5:55"
+      "updatedOn": "19-Dec 5:55"
     },
     {
       "id": "2417",
@@ -229,7 +191,7 @@
       "openDisplay": "22-Dec",
       "closeDisplay": "24-Dec",
       "url": "https://www.investorgain.com/gmp/maharaja-polyfab-ipo/2417/",
-      "updatedOn": "18-Dec 14:28"
+      "updatedOn": "19-Dec 10:53"
     },
     {
       "id": "2091",
@@ -248,7 +210,7 @@
       "openDisplay": "22-Dec",
       "closeDisplay": "24-Dec",
       "url": "https://www.investorgain.com/gmp/krishna-buildspace-ipo/2091/",
-      "updatedOn": "18-Dec 14:35"
+      "updatedOn": "19-Dec 11:02"
     },
     {
       "id": "2387",
@@ -267,7 +229,7 @@
       "openDisplay": "22-Dec",
       "closeDisplay": "24-Dec",
       "url": "https://www.investorgain.com/gmp/sagar-defence-engineering-ipo/2387/",
-      "updatedOn": "18-Dec 14:37"
+      "updatedOn": "19-Dec 11:02"
     },
     {
       "id": "1882",
@@ -286,7 +248,7 @@
       "openDisplay": "22-Dec",
       "closeDisplay": "24-Dec",
       "url": "https://www.investorgain.com/gmp/supreet-chemicals-ipo/1882/",
-      "updatedOn": "18-Dec 14:37"
+      "updatedOn": "19-Dec 11:02"
     },
     {
       "id": "1634",
@@ -305,7 +267,7 @@
       "openDisplay": "21-Dec",
       "closeDisplay": "23-Dec",
       "url": "https://www.investorgain.com/gmp/ecofuel-systems-india-ipo/1634/",
-      "updatedOn": "18-Dec 14:37"
+      "updatedOn": "19-Dec 10:58"
     },
     {
       "id": "1629",
@@ -324,7 +286,7 @@
       "openDisplay": "21-Dec",
       "closeDisplay": "23-Dec",
       "url": "https://www.investorgain.com/gmp/neptune-holidays-ipo/1629/",
-      "updatedOn": "18-Dec 14:37"
+      "updatedOn": "19-Dec 10:58"
     },
     {
       "id": "2002",
@@ -669,6 +631,44 @@
       "updatedOn": "11-Dec 9:37"
     },
     {
+      "id": "1814",
+      "name": "Sillverton Industries",
+      "category": "Mainboard",
+      "exchange": "IPO",
+      "status": "Closed",
+      "gmp": null,
+      "gmpPercent": null,
+      "price": 72,
+      "lot": 208,
+      "ipoSize": "₹425.00 Cr",
+      "open": "2026-12-16",
+      "close": "2026-12-18",
+      "listing": "2026-12-23",
+      "openDisplay": "16-Dec",
+      "closeDisplay": "18-Dec",
+      "url": "https://www.investorgain.com/gmp/sillverton-industries-ipo/1814/",
+      "updatedOn": "19-Dec 11:02"
+    },
+    {
+      "id": "2374",
+      "name": "Svatantra Microfin",
+      "category": "Mainboard",
+      "exchange": "IPO",
+      "status": "Closed",
+      "gmp": null,
+      "gmpPercent": null,
+      "price": 110,
+      "lot": 136,
+      "ipoSize": "₹2115.00 Cr",
+      "open": "2026-12-16",
+      "close": "2026-12-18",
+      "listing": "2026-12-23",
+      "openDisplay": "16-Dec",
+      "closeDisplay": "18-Dec",
+      "url": "https://www.investorgain.com/gmp/svatantra-microfin-ipo/2374/",
+      "updatedOn": "19-Dec 11:02"
+    },
+    {
       "id": "2363",
       "name": "Meta Tech Ventures",
       "category": "SME",
@@ -685,7 +685,7 @@
       "openDisplay": "15-Dec",
       "closeDisplay": "17-Dec",
       "url": "https://www.investorgain.com/gmp/meta-tech-ventures-ipo/2363/",
-      "updatedOn": "18-Dec 14:37"
+      "updatedOn": "19-Dec 11:02"
     },
     {
       "id": "1680",
@@ -704,7 +704,7 @@
       "openDisplay": "15-Dec",
       "closeDisplay": "17-Dec",
       "url": "https://www.investorgain.com/gmp/dasra-healthcare-ipo/1680/",
-      "updatedOn": "18-Dec 14:37"
+      "updatedOn": "19-Dec 11:02"
     },
     {
       "id": "2404",
@@ -723,7 +723,7 @@
       "openDisplay": "15-Dec",
       "closeDisplay": "17-Dec",
       "url": "https://www.investorgain.com/gmp/paptech-corp-ipo/2404/",
-      "updatedOn": "18-Dec 14:36"
+      "updatedOn": "19-Dec 10:58"
     },
     {
       "id": "2514",
@@ -742,7 +742,7 @@
       "openDisplay": "15-Dec",
       "closeDisplay": "17-Dec",
       "url": "https://www.investorgain.com/gmp/alps-digital-devices-ipo/2514/",
-      "updatedOn": "18-Dec 14:37"
+      "updatedOn": "19-Dec 11:02"
     },
     {
       "id": "1976",
@@ -761,7 +761,7 @@
       "openDisplay": "9-Dec",
       "closeDisplay": "11-Dec",
       "url": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/",
-      "updatedOn": "18-Dec 5:55"
+      "updatedOn": "19-Dec 5:55"
     }
   ]
 }
