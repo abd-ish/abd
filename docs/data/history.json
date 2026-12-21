@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:01:10.068Z",
+  "updatedAt": "2026-12-21T06:04:31.427Z",
   "ipos": {
     "1629": {
       "name": "Neptune Holidays",
@@ -8,7 +8,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "1634": {
       "name": "Ecofuel Systems India",
@@ -17,37 +17,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Upcoming"
-    },
-    "1680": {
-      "name": "Dasra Healthcare",
-      "category": "SME",
-      "close": "2026-12-17",
-      "series": [
-        {
-          "t": "2026-12-14T14:44:13.850Z",
-          "gmp": 20,
-          "gmpPercent": 10.31
-        },
-        {
-          "t": "2026-12-14T18:35:49.429Z",
-          "gmp": 25,
-          "gmpPercent": 12.89
-        },
-        {
-          "t": "2026-12-15T19:46:11.322Z",
-          "gmp": 25,
-          "gmpPercent": 12.89
-        },
-        {
-          "t": "2026-12-16T11:52:43.563Z",
-          "gmp": 25,
-          "gmpPercent": 12.89
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Closed"
+      "status": "Open"
     },
     "1814": {
       "name": "Sillverton Industries",
@@ -151,7 +121,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "1918": {
       "name": "Hotel Polo Towers",
@@ -160,7 +130,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "2040": {
       "name": "Anjali Labtech",
@@ -203,7 +173,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "2308": {
       "name": "Ujin Pharma",
@@ -228,7 +198,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "2343": {
       "name": "Carlsberg India",
@@ -273,7 +243,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "2350": {
       "name": "Apar Advertisers",
@@ -283,26 +253,6 @@
       "alertedAbove": false,
       "lastGmpPercent": null,
       "status": "Open"
-    },
-    "2363": {
-      "name": "Meta Tech Ventures",
-      "category": "SME",
-      "close": "2026-12-17",
-      "series": [
-        {
-          "t": "2026-12-15T19:46:11.322Z",
-          "gmp": 8,
-          "gmpPercent": 10.39
-        },
-        {
-          "t": "2026-12-16T11:52:43.563Z",
-          "gmp": 8,
-          "gmpPercent": 10.39
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Closed"
     },
     "2374": {
       "name": "Svatantra Microfin",
@@ -367,15 +317,6 @@
       "lastGmpPercent": null,
       "status": "Open"
     },
-    "2404": {
-      "name": "Paptech Corp",
-      "category": "SME",
-      "close": "2026-12-17",
-      "series": [],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Closed"
-    },
     "2417": {
       "name": "Maharaja Polyfab",
       "category": "SME",
@@ -385,14 +326,14 @@
       "lastGmpPercent": null,
       "status": "Upcoming"
     },
-    "2514": {
-      "name": "Alps Digital Devices",
+    "2488": {
+      "name": "Conceptia Technologies",
       "category": "SME",
-      "close": "2026-12-17",
+      "close": "2026-12-30",
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closed"
+      "status": "Upcoming"
     }
   }
 }
