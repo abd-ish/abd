@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:51:47.775Z",
+  "updatedAt": "2026-12-23T06:24:56.962Z",
   "ipos": {
     "1629": {
       "name": "Neptune Holidays",
@@ -8,7 +8,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "1634": {
       "name": "Ecofuel Systems India",
@@ -17,7 +17,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "1863": {
       "name": "Transline Technologies",
@@ -128,7 +128,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "2091": {
       "name": "Krishna Buildspace",
@@ -147,6 +147,15 @@
       "alertedAbove": false,
       "lastGmpPercent": null,
       "status": "Closed"
+    },
+    "2301": {
+      "name": "Utazzo Services",
+      "category": "SME",
+      "close": "2026-12-30",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
     },
     "2308": {
       "name": "Ujin Pharma",
@@ -225,7 +234,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "2387": {
       "name": "Sagar Defence Engineering",
@@ -243,7 +252,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "2417": {
       "name": "Maharaja Polyfab",
