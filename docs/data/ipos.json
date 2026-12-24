@@ -1,52 +1,14 @@
 {
-  "generatedAt": "2026-12-23T09:36:41.667Z",
+  "generatedAt": "2026-12-24T06:35:09.072Z",
   "count": 40,
   "threshold": 10,
   "ipos": [
-    {
-      "id": "1634",
-      "name": "Ecofuel Systems India",
-      "category": "SME",
-      "exchange": "NSE SME",
-      "status": "Closing Today",
-      "gmp": null,
-      "gmpPercent": null,
-      "price": 108,
-      "lot": 1200,
-      "ipoSize": "₹64.83 Cr",
-      "open": "2026-12-21",
-      "close": "2026-12-23",
-      "listing": "2026-12-29",
-      "openDisplay": "21-Dec",
-      "closeDisplay": "23-Dec",
-      "url": "https://www.investorgain.com/gmp/ecofuel-systems-india-ipo/1634/",
-      "updatedOn": "23-Dec 14:37"
-    },
-    {
-      "id": "1629",
-      "name": "Neptune Holidays",
-      "category": "SME",
-      "exchange": "BSE SME",
-      "status": "Closing Today",
-      "gmp": null,
-      "gmpPercent": null,
-      "price": 72,
-      "lot": 1600,
-      "ipoSize": "₹33.18 Cr",
-      "open": "2026-12-21",
-      "close": "2026-12-23",
-      "listing": "2026-12-29",
-      "openDisplay": "21-Dec",
-      "closeDisplay": "23-Dec",
-      "url": "https://www.investorgain.com/gmp/neptune-holidays-ipo/1629/",
-      "updatedOn": "23-Dec 14:29"
-    },
     {
       "id": "1882",
       "name": "Supreet Chemicals",
       "category": "Mainboard",
       "exchange": "IPO",
-      "status": "Open",
+      "status": "Closing Today",
       "gmp": null,
       "gmpPercent": null,
       "price": 142,
@@ -58,14 +20,14 @@
       "openDisplay": "22-Dec",
       "closeDisplay": "24-Dec",
       "url": "https://www.investorgain.com/gmp/supreet-chemicals-ipo/1882/",
-      "updatedOn": "23-Dec 14:37"
+      "updatedOn": "24-Dec 11:02"
     },
     {
       "id": "2417",
       "name": "Maharaja Polyfab",
       "category": "SME",
       "exchange": "BSE SME",
-      "status": "Open",
+      "status": "Closing Today",
       "gmp": null,
       "gmpPercent": null,
       "price": 84,
@@ -77,14 +39,14 @@
       "openDisplay": "22-Dec",
       "closeDisplay": "24-Dec",
       "url": "https://www.investorgain.com/gmp/maharaja-polyfab-ipo/2417/",
-      "updatedOn": "23-Dec 14:35"
+      "updatedOn": "24-Dec 10:59"
     },
     {
       "id": "2091",
       "name": "Krishna Buildspace",
       "category": "Mainboard",
       "exchange": "IPO",
-      "status": "Open",
+      "status": "Closing Today",
       "gmp": null,
       "gmpPercent": null,
       "price": 136,
@@ -96,14 +58,14 @@
       "openDisplay": "22-Dec",
       "closeDisplay": "24-Dec",
       "url": "https://www.investorgain.com/gmp/krishna-buildspace-ipo/2091/",
-      "updatedOn": "23-Dec 14:37"
+      "updatedOn": "24-Dec 11:02"
     },
     {
       "id": "2387",
       "name": "Sagar Defence Engineering",
       "category": "Mainboard",
       "exchange": "IPO",
-      "status": "Open",
+      "status": "Closing Today",
       "gmp": null,
       "gmpPercent": null,
       "price": 98,
@@ -115,7 +77,7 @@
       "openDisplay": "22-Dec",
       "closeDisplay": "24-Dec",
       "url": "https://www.investorgain.com/gmp/sagar-defence-engineering-ipo/2387/",
-      "updatedOn": "23-Dec 14:37"
+      "updatedOn": "24-Dec 11:02"
     },
     {
       "id": "2488",
@@ -134,7 +96,7 @@
       "openDisplay": "28-Dec",
       "closeDisplay": "30-Dec",
       "url": "https://www.investorgain.com/gmp/conceptia-technologies-ipo/2488/",
-      "updatedOn": "23-Dec 14:37"
+      "updatedOn": "24-Dec 11:02"
     },
     {
       "id": "1863",
@@ -153,7 +115,7 @@
       "openDisplay": "28-Dec",
       "closeDisplay": "30-Dec",
       "url": "https://www.investorgain.com/gmp/transline-technologies-ipo/1863/",
-      "updatedOn": "23-Dec 14:37"
+      "updatedOn": "24-Dec 11:02"
     },
     {
       "id": "1942",
@@ -172,7 +134,7 @@
       "openDisplay": "28-Dec",
       "closeDisplay": "30-Dec",
       "url": "https://www.investorgain.com/gmp/oswal-cables-ipo/1942/",
-      "updatedOn": "23-Dec 14:33"
+      "updatedOn": "24-Dec 10:53"
     },
     {
       "id": "1893",
@@ -191,7 +153,7 @@
       "openDisplay": "28-Dec",
       "closeDisplay": "30-Dec",
       "url": "https://www.investorgain.com/gmp/shriram-food-industry-ipo/1893/",
-      "updatedOn": "23-Dec 14:37"
+      "updatedOn": "24-Dec 10:54"
     },
     {
       "id": "2301",
@@ -210,7 +172,102 @@
       "openDisplay": "28-Dec",
       "closeDisplay": "30-Dec",
       "url": "https://www.investorgain.com/gmp/utazzo-services-ipo/2301/",
-      "updatedOn": "23-Dec 14:36"
+      "updatedOn": "24-Dec 10:56"
+    },
+    {
+      "id": "1913",
+      "name": "Appl Containers",
+      "category": "Mainboard",
+      "exchange": "IPO",
+      "status": "Listed",
+      "gmp": null,
+      "gmpPercent": null,
+      "price": 819,
+      "lot": 18,
+      "ipoSize": "₹306.72 Cr",
+      "open": "2026-12-17",
+      "close": "2026-12-21",
+      "listing": "2026-12-24",
+      "openDisplay": "17-Dec",
+      "closeDisplay": "21-Dec",
+      "url": "https://www.investorgain.com/gmp/appl-containers-ipo/1913/",
+      "updatedOn": "24-Dec 9:37"
+    },
+    {
+      "id": "1918",
+      "name": "Hotel Polo Towers",
+      "category": "Mainboard",
+      "exchange": "IPO",
+      "status": "Listed",
+      "gmp": null,
+      "gmpPercent": null,
+      "price": 268,
+      "lot": 55,
+      "ipoSize": "₹418.00 Cr",
+      "open": "2026-12-17",
+      "close": "2026-12-21",
+      "listing": "2026-12-24",
+      "openDisplay": "17-Dec",
+      "closeDisplay": "21-Dec",
+      "url": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/",
+      "updatedOn": "24-Dec 9:29"
+    },
+    {
+      "id": "2343",
+      "name": "Carlsberg India",
+      "category": "Mainboard",
+      "exchange": "IPO",
+      "status": "Listed",
+      "gmp": null,
+      "gmpPercent": null,
+      "price": 425,
+      "lot": 35,
+      "ipoSize": "₹3672.80 Cr",
+      "open": "2026-12-17",
+      "close": "2026-12-21",
+      "listing": "2026-12-24",
+      "openDisplay": "17-Dec",
+      "closeDisplay": "21-Dec",
+      "url": "https://www.investorgain.com/gmp/carlsberg-india-ipo/2343/",
+      "updatedOn": "24-Dec 9:37"
+    },
+    {
+      "id": "2221",
+      "name": "Harit Industries",
+      "category": "SME",
+      "exchange": "NSE SME",
+      "status": "Listed",
+      "gmp": null,
+      "gmpPercent": null,
+      "price": 120,
+      "lot": 1200,
+      "ipoSize": "₹70.00 Cr",
+      "open": "2026-12-17",
+      "close": "2026-12-21",
+      "listing": "2026-12-24",
+      "openDisplay": "17-Dec",
+      "closeDisplay": "21-Dec",
+      "url": "https://www.investorgain.com/gmp/harit-industries-ipo/2221/",
+      "updatedOn": "24-Dec 9:37"
+    },
+    {
+      "id": "2308",
+      "name": "Ujin Pharma",
+      "category": "Mainboard",
+      "exchange": "IPO",
+      "status": "Listed",
+      "gmp": null,
+      "gmpPercent": null,
+      "price": 153,
+      "lot": 90,
+      "ipoSize": "₹293.02 Cr",
+      "open": "2026-12-17",
+      "close": "2026-12-21",
+      "listing": "2026-12-24",
+      "openDisplay": "17-Dec",
+      "closeDisplay": "21-Dec",
+      "url": "https://www.investorgain.com/gmp/ujin-pharma-ipo/2308/",
+      "updatedOn": "24-Dec 9:37"
     },
     {
       "id": "2374",
@@ -593,6 +650,44 @@
       "updatedOn": "14-Dec 9:37"
     },
     {
+      "id": "1634",
+      "name": "Ecofuel Systems India",
+      "category": "SME",
+      "exchange": "NSE SME",
+      "status": "Closed",
+      "gmp": null,
+      "gmpPercent": null,
+      "price": 108,
+      "lot": 1200,
+      "ipoSize": "₹64.83 Cr",
+      "open": "2026-12-21",
+      "close": "2026-12-23",
+      "listing": "2026-12-29",
+      "openDisplay": "21-Dec",
+      "closeDisplay": "23-Dec",
+      "url": "https://www.investorgain.com/gmp/ecofuel-systems-india-ipo/1634/",
+      "updatedOn": "24-Dec 11:02"
+    },
+    {
+      "id": "1629",
+      "name": "Neptune Holidays",
+      "category": "SME",
+      "exchange": "BSE SME",
+      "status": "Closed",
+      "gmp": null,
+      "gmpPercent": null,
+      "price": 72,
+      "lot": 1600,
+      "ipoSize": "₹33.18 Cr",
+      "open": "2026-12-21",
+      "close": "2026-12-23",
+      "listing": "2026-12-29",
+      "openDisplay": "21-Dec",
+      "closeDisplay": "23-Dec",
+      "url": "https://www.investorgain.com/gmp/neptune-holidays-ipo/1629/",
+      "updatedOn": "24-Dec 11:02"
+    },
+    {
       "id": "2350",
       "name": "Apar Advertisers",
       "category": "SME",
@@ -609,7 +704,7 @@
       "openDisplay": "18-Dec",
       "closeDisplay": "22-Dec",
       "url": "https://www.investorgain.com/gmp/apar-advertisers-ipo/2350/",
-      "updatedOn": "23-Dec 14:37"
+      "updatedOn": "24-Dec 11:02"
     },
     {
       "id": "2390",
@@ -628,7 +723,7 @@
       "openDisplay": "18-Dec",
       "closeDisplay": "22-Dec",
       "url": "https://www.investorgain.com/gmp/ndr-invit-trust-invit/2390/",
-      "updatedOn": "23-Dec 14:28"
+      "updatedOn": "24-Dec 11:01"
     },
     {
       "id": "2040",
@@ -647,102 +742,7 @@
       "openDisplay": "18-Dec",
       "closeDisplay": "22-Dec",
       "url": "https://www.investorgain.com/gmp/anjali-labtech-ipo/2040/",
-      "updatedOn": "23-Dec 14:37"
-    },
-    {
-      "id": "1913",
-      "name": "Appl Containers",
-      "category": "Mainboard",
-      "exchange": "IPO",
-      "status": "Closed",
-      "gmp": null,
-      "gmpPercent": null,
-      "price": 819,
-      "lot": 18,
-      "ipoSize": "₹306.72 Cr",
-      "open": "2026-12-17",
-      "close": "2026-12-21",
-      "listing": "2026-12-24",
-      "openDisplay": "17-Dec",
-      "closeDisplay": "21-Dec",
-      "url": "https://www.investorgain.com/gmp/appl-containers-ipo/1913/",
-      "updatedOn": "23-Dec 14:37"
-    },
-    {
-      "id": "1918",
-      "name": "Hotel Polo Towers",
-      "category": "Mainboard",
-      "exchange": "IPO",
-      "status": "Closed",
-      "gmp": null,
-      "gmpPercent": null,
-      "price": 268,
-      "lot": 55,
-      "ipoSize": "₹418.00 Cr",
-      "open": "2026-12-17",
-      "close": "2026-12-21",
-      "listing": "2026-12-24",
-      "openDisplay": "17-Dec",
-      "closeDisplay": "21-Dec",
-      "url": "https://www.investorgain.com/gmp/hotel-polo-towers-ipo/1918/",
-      "updatedOn": "23-Dec 14:29"
-    },
-    {
-      "id": "2343",
-      "name": "Carlsberg India",
-      "category": "Mainboard",
-      "exchange": "IPO",
-      "status": "Closed",
-      "gmp": null,
-      "gmpPercent": null,
-      "price": 425,
-      "lot": 35,
-      "ipoSize": "₹3672.80 Cr",
-      "open": "2026-12-17",
-      "close": "2026-12-21",
-      "listing": "2026-12-24",
-      "openDisplay": "17-Dec",
-      "closeDisplay": "21-Dec",
-      "url": "https://www.investorgain.com/gmp/carlsberg-india-ipo/2343/",
-      "updatedOn": "23-Dec 14:37"
-    },
-    {
-      "id": "2221",
-      "name": "Harit Industries",
-      "category": "SME",
-      "exchange": "NSE SME",
-      "status": "Closed",
-      "gmp": null,
-      "gmpPercent": null,
-      "price": 120,
-      "lot": 1200,
-      "ipoSize": "₹70.00 Cr",
-      "open": "2026-12-17",
-      "close": "2026-12-21",
-      "listing": "2026-12-24",
-      "openDisplay": "17-Dec",
-      "closeDisplay": "21-Dec",
-      "url": "https://www.investorgain.com/gmp/harit-industries-ipo/2221/",
-      "updatedOn": "23-Dec 14:37"
-    },
-    {
-      "id": "2308",
-      "name": "Ujin Pharma",
-      "category": "Mainboard",
-      "exchange": "IPO",
-      "status": "Closed",
-      "gmp": null,
-      "gmpPercent": null,
-      "price": 153,
-      "lot": 90,
-      "ipoSize": "₹293.02 Cr",
-      "open": "2026-12-17",
-      "close": "2026-12-21",
-      "listing": "2026-12-24",
-      "openDisplay": "17-Dec",
-      "closeDisplay": "21-Dec",
-      "url": "https://www.investorgain.com/gmp/ujin-pharma-ipo/2308/",
-      "updatedOn": "23-Dec 14:37"
+      "updatedOn": "24-Dec 11:02"
     },
     {
       "id": "1976",
@@ -761,7 +761,7 @@
       "openDisplay": "9-Dec",
       "closeDisplay": "11-Dec",
       "url": "https://www.investorgain.com/gmp/sobo-films-holdings-ipo/1976/",
-      "updatedOn": "23-Dec 5:55"
+      "updatedOn": "24-Dec 5:55"
     }
   ]
 }

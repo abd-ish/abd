@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:36:41.667Z",
+  "updatedAt": "2026-12-24T06:35:09.072Z",
   "ipos": {
     "1629": {
       "name": "Neptune Holidays",
@@ -8,7 +8,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "1634": {
       "name": "Ecofuel Systems India",
@@ -17,7 +17,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "1863": {
       "name": "Transline Technologies",
@@ -41,7 +41,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "1893": {
       "name": "Shriram Food Industry",
@@ -85,7 +85,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closed"
+      "status": "Listed"
     },
     "1918": {
       "name": "Hotel Polo Towers",
@@ -94,7 +94,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closed"
+      "status": "Listed"
     },
     "1942": {
       "name": "Oswal Cables",
@@ -137,7 +137,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "2221": {
       "name": "Harit Industries",
@@ -146,7 +146,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closed"
+      "status": "Listed"
     },
     "2301": {
       "name": "Utazzo Services",
@@ -180,7 +180,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closed"
+      "status": "Listed"
     },
     "2343": {
       "name": "Carlsberg India",
@@ -225,7 +225,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closed"
+      "status": "Listed"
     },
     "2350": {
       "name": "Apar Advertisers",
@@ -243,7 +243,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "2390": {
       "name": "NDR InvIT Trust InvIT",
@@ -261,7 +261,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Open"
+      "status": "Closing Today"
     },
     "2488": {
       "name": "Conceptia Technologies",
