@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:52:57.203Z",
+  "updatedAt": "2026-12-25T06:47:40.782Z",
   "ipos": {
     "1629": {
       "name": "Neptune Holidays",
@@ -41,7 +41,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "1893": {
       "name": "Shriram Food Industry",
@@ -51,50 +51,6 @@
       "alertedAbove": false,
       "lastGmpPercent": null,
       "status": "Upcoming"
-    },
-    "1913": {
-      "name": "Appl Containers",
-      "category": "Mainboard",
-      "close": "2026-12-21",
-      "series": [
-        {
-          "t": "2026-12-12T14:59:43.688Z",
-          "gmp": 18,
-          "gmpPercent": 2.2
-        },
-        {
-          "t": "2026-12-13T13:44:45.176Z",
-          "gmp": 18,
-          "gmpPercent": 2.2
-        },
-        {
-          "t": "2026-12-14T14:44:13.850Z",
-          "gmp": 24,
-          "gmpPercent": 2.93
-        },
-        {
-          "t": "2026-12-15T19:46:11.322Z",
-          "gmp": 24,
-          "gmpPercent": 2.93
-        },
-        {
-          "t": "2026-12-16T11:52:43.563Z",
-          "gmp": 26,
-          "gmpPercent": 3.17
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Listed"
-    },
-    "1918": {
-      "name": "Hotel Polo Towers",
-      "category": "Mainboard",
-      "close": "2026-12-21",
-      "series": [],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Listed"
     },
     "1942": {
       "name": "Oswal Cables",
@@ -137,16 +93,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
-    },
-    "2221": {
-      "name": "Harit Industries",
-      "category": "SME",
-      "close": "2026-12-21",
-      "series": [],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Listed"
+      "status": "Closed"
     },
     "2301": {
       "name": "Utazzo Services",
@@ -156,76 +103,6 @@
       "alertedAbove": false,
       "lastGmpPercent": null,
       "status": "Upcoming"
-    },
-    "2308": {
-      "name": "Ujin Pharma",
-      "category": "Mainboard",
-      "close": "2026-12-21",
-      "series": [
-        {
-          "t": "2026-12-14T14:44:13.850Z",
-          "gmp": 5,
-          "gmpPercent": 3.27
-        },
-        {
-          "t": "2026-12-15T19:46:11.322Z",
-          "gmp": 5,
-          "gmpPercent": 3.27
-        },
-        {
-          "t": "2026-12-16T11:52:43.563Z",
-          "gmp": 5,
-          "gmpPercent": 3.27
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Listed"
-    },
-    "2343": {
-      "name": "Carlsberg India",
-      "category": "Mainboard",
-      "close": "2026-12-21",
-      "series": [
-        {
-          "t": "2026-12-12T14:59:43.688Z",
-          "gmp": 72,
-          "gmpPercent": 0
-        },
-        {
-          "t": "2026-12-13T13:44:45.176Z",
-          "gmp": 128,
-          "gmpPercent": 0
-        },
-        {
-          "t": "2026-12-14T14:44:13.850Z",
-          "gmp": 112,
-          "gmpPercent": 26.35
-        },
-        {
-          "t": "2026-12-14T18:35:49.429Z",
-          "gmp": 99,
-          "gmpPercent": 23.29
-        },
-        {
-          "t": "2026-12-15T19:46:11.322Z",
-          "gmp": 101,
-          "gmpPercent": 23.76
-        },
-        {
-          "t": "2026-12-16T11:52:43.563Z",
-          "gmp": 85,
-          "gmpPercent": 20
-        },
-        {
-          "t": "2026-12-16T13:58:42.830Z",
-          "gmp": 90,
-          "gmpPercent": 21.18
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Listed"
     },
     "2350": {
       "name": "Apar Advertisers",
@@ -243,7 +120,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "2390": {
       "name": "NDR InvIT Trust InvIT",
@@ -261,7 +138,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "2488": {
       "name": "Conceptia Technologies",
