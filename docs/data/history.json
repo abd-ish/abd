@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:55:25.253Z",
+  "updatedAt": "2026-12-26T06:29:06.972Z",
   "ipos": {
     "1629": {
       "name": "Neptune Holidays",
@@ -61,31 +61,6 @@
       "lastGmpPercent": null,
       "status": "Upcoming"
     },
-    "2040": {
-      "name": "Anjali Labtech",
-      "category": "Mainboard",
-      "close": "2026-12-22",
-      "series": [
-        {
-          "t": "2026-12-14T14:44:13.850Z",
-          "gmp": 203,
-          "gmpPercent": 0
-        },
-        {
-          "t": "2026-12-15T19:46:11.322Z",
-          "gmp": 295,
-          "gmpPercent": 54.73
-        },
-        {
-          "t": "2026-12-16T11:52:43.563Z",
-          "gmp": 303,
-          "gmpPercent": 56.22
-        }
-      ],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Closed"
-    },
     "2091": {
       "name": "Krishna Buildspace",
       "category": "Mainboard",
@@ -104,28 +79,10 @@
       "lastGmpPercent": null,
       "status": "Upcoming"
     },
-    "2350": {
-      "name": "Apar Advertisers",
-      "category": "SME",
-      "close": "2026-12-22",
-      "series": [],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Closed"
-    },
     "2387": {
       "name": "Sagar Defence Engineering",
       "category": "Mainboard",
       "close": "2026-12-24",
-      "series": [],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Closed"
-    },
-    "2390": {
-      "name": "NDR InvIT Trust InvIT",
-      "category": "Mainboard",
-      "close": "2026-12-22",
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
