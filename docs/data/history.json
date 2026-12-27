@@ -1,24 +1,6 @@
 {
-  "updatedAt": "2026-12-26T09:27:49.034Z",
+  "updatedAt": "2026-12-27T06:19:45.706Z",
   "ipos": {
-    "1629": {
-      "name": "Neptune Holidays",
-      "category": "SME",
-      "close": "2026-12-23",
-      "series": [],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Closed"
-    },
-    "1634": {
-      "name": "Ecofuel Systems India",
-      "category": "SME",
-      "close": "2026-12-23",
-      "series": [],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Closed"
-    },
     "1863": {
       "name": "Transline Technologies",
       "category": "Mainboard",
