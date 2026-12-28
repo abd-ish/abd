@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T09:51:03.162Z",
+  "updatedAt": "2026-12-28T07:14:33.051Z",
   "ipos": {
     "1863": {
       "name": "Transline Technologies",
@@ -14,16 +14,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Upcoming"
-    },
-    "1882": {
-      "name": "Supreet Chemicals",
-      "category": "Mainboard",
-      "close": "2026-12-24",
-      "series": [],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Closed"
+      "status": "Open"
     },
     "1893": {
       "name": "Shriram Food Industry",
@@ -32,7 +23,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Upcoming"
+      "status": "Open"
     },
     "1942": {
       "name": "Oswal Cables",
@@ -41,16 +32,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Upcoming"
-    },
-    "2091": {
-      "name": "Krishna Buildspace",
-      "category": "Mainboard",
-      "close": "2026-12-24",
-      "series": [],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Closed"
+      "status": "Open"
     },
     "2301": {
       "name": "Utazzo Services",
@@ -61,24 +43,6 @@
       "lastGmpPercent": null,
       "status": "Upcoming"
     },
-    "2387": {
-      "name": "Sagar Defence Engineering",
-      "category": "Mainboard",
-      "close": "2026-12-24",
-      "series": [],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Closed"
-    },
-    "2417": {
-      "name": "Maharaja Polyfab",
-      "category": "SME",
-      "close": "2026-12-24",
-      "series": [],
-      "alertedAbove": false,
-      "lastGmpPercent": null,
-      "status": "Closed"
-    },
     "2488": {
       "name": "Conceptia Technologies",
       "category": "SME",
@@ -86,7 +50,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Upcoming"
+      "status": "Open"
     }
   }
 }
