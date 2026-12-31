@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:21:01.090Z",
+  "updatedAt": "2026-12-31T07:05:37.202Z",
   "ipos": {
     "1863": {
       "name": "Transline Technologies",
@@ -14,7 +14,7 @@
       ],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "1893": {
       "name": "Shriram Food Industry",
@@ -23,7 +23,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "1942": {
       "name": "Oswal Cables",
@@ -32,12 +32,21 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
+      "status": "Closed"
     },
     "2301": {
       "name": "Utazzo Services",
       "category": "SME",
       "close": "2026-12-30",
+      "series": [],
+      "alertedAbove": false,
+      "lastGmpPercent": null,
+      "status": "Upcoming"
+    },
+    "2439": {
+      "name": "Nexa Defence",
+      "category": "SME",
+      "close": "2027-01-11",
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
@@ -50,7 +59,7 @@
       "series": [],
       "alertedAbove": false,
       "lastGmpPercent": null,
-      "status": "Closing Today"
+      "status": "Closed"
     }
   }
 }
